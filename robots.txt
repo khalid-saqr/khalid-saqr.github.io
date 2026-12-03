@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khalid-saqr.github.io/sitemap.xml
+
+Sitemap: https://khalid-saqr.github.io/sitemap-resources.xml
+Sitemap: https://khalid-saqr.github.io/feed.xml

@@ -1,0 +1,26 @@
+{
+  "primaryName": "Khalid Saqr",
+  "displayRole": "Computational scientist, systems engineer, author and founder",
+  "canonicalUrl": "https://khalid-saqr.github.io/",
+  "basePath": "/",
+  "repository": "khalid-saqr/khalid-saqr",
+  "preferredSummary": "Research and writing across fluid dynamics, living systems, scientific evidence, artificial intelligence, financial markets and innovation.",
+  "autobiographicalThesis": "Science advances when anomalies become new infrastructure.",
+  "alternateNames": [
+    "Khalid M. Saqr",
+    "Khaled Saqr",
+    "K. Saqr",
+    "K.M. Saqr",
+    "خالد صقر"
+  ],
+  "redactionPolicy": {
+    "directEmail": "not published",
+    "phone": "not published",
+    "homeAddress": "not published",
+    "dateOfBirth": "not published",
+    "headshot": "not used",
+    "privateGitHubActivity": "not used"
+  },
+  "lastUpdated": "2026-12-02",
+  "identityDescription": "Khalid Saqr is a computational scientist, systems engineer, author and founder. His research spans fluid dynamics, turbulence, neurovascular haemodynamics, mechanobiology and scientific knowledge systems."
+}

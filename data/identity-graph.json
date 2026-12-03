@@ -1,0 +1,301 @@
+{
+  "nodes": [
+    {
+      "id": "khalid-saqr",
+      "label": "Khalid Saqr",
+      "type": "person",
+      "url": "https://khalid-saqr.github.io/"
+    },
+    {
+      "id": "scholarly",
+      "label": "Scholarly record",
+      "type": "cluster"
+    },
+    {
+      "id": "builder",
+      "label": "Builder record",
+      "type": "cluster"
+    },
+    {
+      "id": "author",
+      "label": "Author record",
+      "type": "cluster"
+    },
+    {
+      "id": "machine",
+      "label": "Machine-readable record",
+      "type": "cluster"
+    },
+    {
+      "id": "orcid",
+      "label": "ORCID",
+      "type": "profile",
+      "url": "https://orcid.org/0000-0002-3058-2705"
+    },
+    {
+      "id": "scholar",
+      "label": "Google Scholar",
+      "type": "profile",
+      "url": "https://scholar.google.com/citations?hl=en&user=uE0_tFwAAAAJ&view_op=list_works&sortby=pubdate"
+    },
+    {
+      "id": "scopus",
+      "label": "Scopus",
+      "type": "profile",
+      "url": "https://www.scopus.com/authid/detail.uri?authorId=23567148300"
+    },
+    {
+      "id": "researchgate",
+      "label": "ResearchGate",
+      "type": "profile",
+      "url": "https://www.researchgate.net/profile/Khalid-Saqr"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "type": "profile",
+      "url": "https://github.com/khalid-saqr"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "type": "profile",
+      "url": "https://www.linkedin.com/in/khalidsaqr"
+    },
+    {
+      "id": "amazon-store",
+      "label": "Amazon Author Store",
+      "type": "profile",
+      "url": "https://www.amazon.com/stores/Khalid-Saqr/author/B0BQH9115V"
+    },
+    {
+      "id": "llms",
+      "label": "llms.txt",
+      "type": "machine_file",
+      "url": "https://khalid-saqr.github.io/llms.txt"
+    },
+    {
+      "id": "facts",
+      "label": "facts.json",
+      "type": "machine_file",
+      "url": "https://khalid-saqr.github.io/data/facts.json"
+    },
+    {
+      "id": "publications",
+      "label": "publications.json",
+      "type": "machine_file",
+      "url": "https://khalid-saqr.github.io/data/publications.json"
+    },
+    {
+      "id": "doi-index",
+      "label": "doi-index.json",
+      "type": "machine_file",
+      "url": "https://khalid-saqr.github.io/data/doi-index.json"
+    },
+    {
+      "id": "knowdyn",
+      "label": "KNOWDYN",
+      "type": "organization",
+      "url": "https://knowdyn.com"
+    },
+    {
+      "id": "thomas-kuhn-foundation",
+      "label": "Thomas Kuhn Foundation",
+      "type": "organization",
+      "url": "https://thomaskuhnfoundation.org"
+    },
+    {
+      "id": "sciencewerx",
+      "label": "ScienceWerx",
+      "type": "organization",
+      "url": "https://sciencewerx.org"
+    },
+    {
+      "id": "person-schema",
+      "label": "Person schema",
+      "type": "machine_file",
+      "url": "https://khalid-saqr.github.io/data/person.schema.json"
+    },
+    {
+      "id": "claims",
+      "label": "Claims",
+      "type": "machine_file",
+      "url": "https://khalid-saqr.github.io/data/claims.json"
+    },
+    {
+      "id": "evidence",
+      "label": "Evidence",
+      "type": "machine_file",
+      "url": "https://khalid-saqr.github.io/data/evidence.json"
+    },
+    {
+      "id": "books",
+      "label": "Books",
+      "type": "machine_file",
+      "url": "https://khalid-saqr.github.io/data/books.json"
+    },
+    {
+      "id": "resources",
+      "label": "Resource catalogue",
+      "type": "machine_file",
+      "url": "https://khalid-saqr.github.io/data/resources.json"
+    },
+    {
+      "id": "aas-affiliate",
+      "label": "African Academy of Sciences affiliate profile",
+      "url": "https://aasciences.africa/affiliates/54",
+      "type": "profile"
+    },
+    {
+      "id": "frontiers-loop",
+      "label": "Frontiers Loop researcher profile",
+      "url": "https://loop.frontiersin.org/people/1114718/overview",
+      "type": "profile"
+    },
+    {
+      "id": "tohoku-roster",
+      "label": "Tohoku University historical faculty roster",
+      "url": "https://www.ifs.tohoku.ac.jp/mito/eng/organization.html",
+      "type": "institutional_record"
+    }
+  ],
+  "edges": [
+    {
+      "source": "khalid-saqr",
+      "target": "scholarly",
+      "relationship": "has_public_record"
+    },
+    {
+      "source": "khalid-saqr",
+      "target": "builder",
+      "relationship": "has_builder_record"
+    },
+    {
+      "source": "khalid-saqr",
+      "target": "author",
+      "relationship": "has_author_record"
+    },
+    {
+      "source": "khalid-saqr",
+      "target": "machine",
+      "relationship": "publishes_machine_record"
+    },
+    {
+      "source": "scholarly",
+      "target": "orcid",
+      "relationship": "has_profile"
+    },
+    {
+      "source": "scholarly",
+      "target": "scholar",
+      "relationship": "has_profile"
+    },
+    {
+      "source": "scholarly",
+      "target": "scopus",
+      "relationship": "has_profile"
+    },
+    {
+      "source": "scholarly",
+      "target": "researchgate",
+      "relationship": "has_profile"
+    },
+    {
+      "source": "builder",
+      "target": "github",
+      "relationship": "has_profile"
+    },
+    {
+      "source": "builder",
+      "target": "linkedin",
+      "relationship": "has_profile"
+    },
+    {
+      "source": "author",
+      "target": "amazon-store",
+      "relationship": "has_profile"
+    },
+    {
+      "source": "machine",
+      "target": "llms",
+      "relationship": "described_by"
+    },
+    {
+      "source": "machine",
+      "target": "facts",
+      "relationship": "described_by"
+    },
+    {
+      "source": "machine",
+      "target": "publications",
+      "relationship": "described_by"
+    },
+    {
+      "source": "machine",
+      "target": "doi-index",
+      "relationship": "described_by"
+    },
+    {
+      "source": "khalid-saqr",
+      "target": "knowdyn",
+      "relationship": "founder_of",
+      "source_record": "data/ventures.json"
+    },
+    {
+      "source": "khalid-saqr",
+      "target": "thomas-kuhn-foundation",
+      "relationship": "founder_of",
+      "source_record": "data/ventures.json"
+    },
+    {
+      "source": "khalid-saqr",
+      "target": "sciencewerx",
+      "relationship": "board_advisor_to",
+      "source_record": "data/ventures.json"
+    },
+    {
+      "source": "machine",
+      "target": "person-schema",
+      "relationship": "described_by"
+    },
+    {
+      "source": "machine",
+      "target": "claims",
+      "relationship": "described_by"
+    },
+    {
+      "source": "machine",
+      "target": "evidence",
+      "relationship": "described_by"
+    },
+    {
+      "source": "machine",
+      "target": "books",
+      "relationship": "described_by"
+    },
+    {
+      "source": "machine",
+      "target": "resources",
+      "relationship": "described_by"
+    },
+    {
+      "source": "khalid-saqr",
+      "target": "aas-affiliate",
+      "relationship": "has_profile",
+      "evidence_id": "profile-aas-affiliate"
+    },
+    {
+      "source": "khalid-saqr",
+      "target": "frontiers-loop",
+      "relationship": "has_profile",
+      "evidence_id": "profile-frontiers-loop"
+    },
+    {
+      "source": "khalid-saqr",
+      "target": "tohoku-roster",
+      "relationship": "documented_by",
+      "evidence_id": "institution-tohoku-roster"
+    }
+  ],
+  "lastUpdated": "2026-11-28"
+}
