@@ -180,3 +180,43 @@ html[lang=ar] .flagship-eyebrow{letter-spacing:0;text-transform:none}
 html[lang=ar] .flagship-route h3{letter-spacing:0;line-height:1.45}
 @media(max-width:800px){html body.edition.publication-home .publication-hero{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:30px}.flagship-route-grid{grid-template-columns:1fr}html body.edition.publication-home .atlas-library .human-book{grid-template-columns:90px minmax(0,1fr)}}
 @media print{html body.edition.publication-home .authority-feature{display:none}.flagship-route{break-inside:avoid}}
+
+/* Homepage knowledge map: align both columns and gutters in either reading direction. */
+html body.edition.publication-home .semantic-field .semantic-toolbar{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px;
+}
+html body.edition.publication-home .semantic-field .semantic-toolbar label{
+  display:flex;flex-direction:column;gap:6px;min-width:0;
+}
+html body.edition.publication-home .semantic-field .semantic-toolbar select{
+  width:100%;margin:0;box-sizing:border-box;
+}
+html body.edition.publication-home .semantic-field .semantic-layout{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:stretch;
+}
+html body.edition.publication-home .semantic-field :is(.semantic-map,.semantic-inspector){
+  padding:16px;box-sizing:border-box;min-width:0;
+}
+html body.edition.publication-home .semantic-field .semantic-map svg{
+  display:block;width:100%;height:auto;max-width:100%;margin-inline:auto;
+}
+html body.edition.publication-home .semantic-field .semantic-inspector{
+  border:0;border-inline-start:1px solid var(--line);
+}
+@container (max-width:760px){
+  html body.edition.publication-home .semantic-field .semantic-layout{grid-template-columns:minmax(0,1fr)}
+  html body.edition.publication-home .semantic-field :is(.semantic-map,.semantic-inspector){padding:12px}
+  html body.edition.publication-home .semantic-field .semantic-inspector{border-inline-start:0;border-top:1px solid var(--line)}
+}
+@container (max-width:430px){
+  html body.edition.publication-home .semantic-field .semantic-toolbar{grid-template-columns:minmax(0,1fr);gap:10px}
+}
+@media(max-width:760px){
+  html body.edition.publication-home .semantic-field .semantic-layout{grid-template-columns:minmax(0,1fr)}
+  html body.edition.publication-home .semantic-field .semantic-inspector{border-inline-start:0;border-top:1px solid var(--line)}
+}
+@media(max-width:430px){
+  html body.edition.publication-home .semantic-field .semantic-toolbar{grid-template-columns:minmax(0,1fr);gap:10px}
+}
