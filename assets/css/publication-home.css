@@ -220,3 +220,11 @@ html body.edition.publication-home .semantic-field .semantic-inspector{
 @media(max-width:430px){
   html body.edition.publication-home .semantic-field .semantic-toolbar{grid-template-columns:minmax(0,1fr);gap:10px}
 }
+
+/* RTL homepage: mirror asymmetric gutters without mirroring scientific coordinates. */
+html[lang=ar] body.edition.publication-home .atlas-search.search-entry{padding-inline:13px 6px}
+html[lang=ar] body.edition.publication-home .atlas-progress{margin-left:0;margin-inline-start:7px}
+html[lang=ar] body.edition.publication-home .atlas-domain{direction:rtl;text-align:start}
+html[lang=ar] body.edition.publication-home :is(.publication-hero-copy,.atlas-question,.atlas-path,.authority-summary,.brand-cluster,.flagship-route,.semantic-inspector){text-align:start}
+html[lang=ar] body.edition.publication-home :is(.authority-summary,.atlas-intro){line-height:1.65}
+html[lang=ar] body.edition.publication-home .semantic-map svg{direction:ltr}
