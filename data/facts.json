@@ -1,0 +1,119 @@
+{
+  "subject": "Khalid Saqr",
+  "canonicalUrl": "https://khalid-saqr.github.io/",
+  "coreIdentitySentence": "Khalid Saqr is a computational scientist, systems engineer, author and founder. His research spans fluid dynamics, turbulence, neurovascular haemodynamics, mechanobiology and scientific knowledge systems.",
+  "plainLanguageSummary": "Khalid Saqr builds systems that turn scientific research, simulation output, evidence, and intellectual property into records machines can read and humans can trust.",
+  "publicationRecord": {
+    "source": "Scopus BibTeX export provided by the user",
+    "source_export_date": "2026-06-25",
+    "records": 86,
+    "doi_linked_records": 70,
+    "records_without_doi": 16,
+    "year_range": "2007–2026"
+  },
+  "publicIdentityAnchors": {
+    "canonical_site": "https://khalid-saqr.github.io/",
+    "github": "https://github.com/khalid-saqr",
+    "orcid": "https://orcid.org/0000-0002-3058-2705",
+    "google_scholar": "https://scholar.google.com/citations?hl=en&user=uE0_tFwAAAAJ&view_op=list_works&sortby=pubdate",
+    "scopus": "https://www.scopus.com/authid/detail.uri?authorId=23567148300",
+    "researchgate": "https://www.researchgate.net/profile/Khalid-Saqr",
+    "linkedin": "https://www.linkedin.com/in/khalidsaqr",
+    "amazon_author_store": "https://www.amazon.com/stores/Khalid-Saqr/author/B0BQH9115V",
+    "amazon_author_us_legacy": "https://www.amazon.com/kindle-dbs/author?ref=dbs_G_A_C&asin=B0BQH9115V&dplnkId=a0affd8d-2585-48fe-977f-fe881bc9f7df",
+    "amazon_author_japan": "https://www.amazon.co.jp/kindle-dbs/author?ref=dbs_G_A_C&asin=B0BQH9115V&dplnkId=8878ef28-8b74-4983-8d0a-c6f949d86e1c",
+    "african_academy_of_sciences": "https://aasciences.africa/affiliates/54",
+    "frontiers_loop": "https://loop.frontiersin.org/people/1114718/overview"
+  },
+  "identifiers": {
+    "orcid": "0000-0002-3058-2705",
+    "google_scholar_user": "uE0_tFwAAAAJ",
+    "scopus_author_id": "23567148300",
+    "amazon_author_id": "B0BQH9115V",
+    "github_username": "khalid-saqr"
+  },
+  "notPublic": [
+    "direct email",
+    "phone number",
+    "home address",
+    "date of birth",
+    "private GitHub activity",
+    "private repository names unless explicitly approved"
+  ],
+  "lastUpdated": "2026-12-02",
+  "biographyBibliography": {
+    "studies": 82,
+    "doiLinkedStudies": 67,
+    "books": 5,
+    "entries": 87,
+    "inlineCitationLinks": 45,
+    "distinctInlineCitedEntries": 41,
+    "scope": "Selected bibliography, not the full Scopus export or a complete author bibliography."
+  },
+  "bookRecord": {
+    "knownTitlesAcrossPublicRecords": 7,
+    "scope": "Seven historical indexed book titles; see the books page for additional titles and editions. Unresolved publisher and edition dates are marked."
+  },
+  "researchImpact": {
+    "googleScholar": {
+      "citations": 3807,
+      "hIndex": 37,
+      "reportedDate": "2026-11-27",
+      "source": "Owner-reported Google Scholar figures",
+      "profileUrl": "https://scholar.google.com/citations?hl=en&user=uE0_tFwAAAAJ&view_op=list_works&sortby=pubdate",
+      "retrievalStatus": "Direct profile access unavailable on 2026-12-02; prior owner-reported snapshot retained."
+    },
+    "stanfordTopTwoPercent": {
+      "years": [
+        2022,
+        2023,
+        2025
+      ],
+      "source": "Owner-reported list inclusion"
+    },
+    "verificationStatus": "Owner-reported; not independently verified",
+    "scopus": {
+      "documents": 87,
+      "doiLinked": 71,
+      "citations": 2222,
+      "hIndex": 29,
+      "reportedDate": "2026-12-02",
+      "source": "Owner-supplied Scopus exports",
+      "snapshot": "data/scopus-snapshot-2026-12-02.json",
+      "profileUrl": "https://www.scopus.com/authid/detail.uri?authorId=23567148300"
+    }
+  },
+  "education": [
+    {
+      "degree": "B.Sc.",
+      "field": "Mechanical engineering",
+      "institution": "Alexandria University",
+      "year": 2004,
+      "evidenceId": "profile-aas-affiliate"
+    },
+    {
+      "degree": "Ph.D.",
+      "field": "Mechanical engineering",
+      "institution": "Universiti Teknologi Malaysia",
+      "year": 2011,
+      "evidenceId": "profile-aas-affiliate"
+    }
+  ],
+  "institutionalRecords": [
+    {
+      "organization": "African Academy of Sciences",
+      "role": "Affiliate",
+      "startYear": 2018,
+      "endYear": 2022,
+      "evidenceId": "profile-aas-affiliate"
+    },
+    {
+      "organization": "Tohoku University, Institute of Fluid Science",
+      "role": "Visiting Associate Professor",
+      "startDate": "2018-10-11",
+      "endDate": "2019-01-31",
+      "scope": "Documented historical appointment, not the complete CV interval",
+      "evidenceId": "institution-tohoku-roster"
+    }
+  ]
+}

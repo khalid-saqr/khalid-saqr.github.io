@@ -1,0 +1,34 @@
+[
+  {
+    "id": "project-xpeerd",
+    "title": "xPeerd",
+    "type": "research-system",
+    "status": "public-research-system",
+    "summary": "AI-assisted peer-review simulation with a registered human-reference benchmark. The deposited material supports evaluation of the system; it does not establish replacement of human review or independent scientific correctness.",
+    "domains": [
+      "AI-assisted research systems",
+      "knowledge engineering"
+    ],
+    "public": true,
+    "evidenceIds": [
+      "dataset-xpeerd-benchmark",
+      "project-xpeerd-evaluation"
+    ]
+  },
+  {
+    "id": "project-canonical-identity-console",
+    "title": "Research and ideas website",
+    "type": "public-identity-infrastructure",
+    "status": "current-public-site",
+    "summary": "A public research biography, guides, publication catalogue and subject relationships.",
+    "domains": [
+      "Research communication",
+      "Knowledge engineering"
+    ],
+    "public": true,
+    "evidenceIds": [
+      "machine-data-identity-graph-json",
+      "machine-llms-txt"
+    ]
+  }
+]
