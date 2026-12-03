@@ -97,12 +97,19 @@ def main():
                 rotation_page.mouse.move(0,0)
                 rotation_page.goto(base)
                 rotation_page.locator("#inquiry-rotation").wait_for(state="visible")
+                def leave_inquiry():
+                    # Move to a real point outside the inquiry while retaining its visibility.
+                    # The larger homepage can place viewport (0,0) inside the inquiry.
+                    rotation_page.evaluate("window.scrollTo(0,0)")
+                    rotation_page.locator(".site-header .wordmark").hover()
+                    assert rotation_page.evaluate("!document.querySelector('#inquiry').matches(':hover')")
+                    assert rotation_page.locator("#inquiry").evaluate("(e)=>{const r=e.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight}")
                 initial=rotation_page.locator("#inquiry-title").inner_text()
                 assert rotation_page.locator("#inquiry-rotation").get_attribute("data-state")=="paused"
                 rotation_page.clock.fast_forward(10000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==initial,"question changed without consent"
                 rotation_page.locator("#rotation-toggle").click()
-                rotation_page.mouse.move(0,0)
+                leave_inquiry()
                 rotation_page.wait_for_function("document.querySelector('#inquiry-rotation').dataset.state==='running'")
                 rotation_page.clock.fast_forward(5001)
                 second=rotation_page.locator("#inquiry-title").inner_text()
@@ -110,21 +117,21 @@ def main():
                 rotation_page.locator("#inquiry-title").hover()
                 rotation_page.clock.fast_forward(10000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==second,"rotation while hovering"
-                rotation_page.mouse.move(0,0)
+                leave_inquiry()
                 rotation_page.clock.fast_forward(5001)
                 third=rotation_page.locator("#inquiry-title").inner_text()
                 assert third not in (initial,second),"question repeated before full cycle"
                 rotation_page.locator("#rotation-toggle").click()
-                rotation_page.mouse.move(0,0)
+                leave_inquiry()
                 rotation_page.clock.fast_forward(10000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==third,"pause failed"
                 rotation_page.locator("#rotation-toggle").click()
-                rotation_page.mouse.move(0,0)
+                leave_inquiry()
                 rotation_page.clock.fast_forward(5001)
                 fourth=rotation_page.locator("#inquiry-title").inner_text()
                 assert fourth not in (initial,second,third),"resume failed"
                 rotation_page.locator("#question-index summary").click()
-                rotation_page.mouse.move(0,0)
+                leave_inquiry()
                 rotation_page.clock.fast_forward(10000)
                 assert rotation_page.locator("#inquiry-title").inner_text()==fourth,"active inquiry was interrupted"
                 assert rotation_page.locator("#inquiry-rotation").get_attribute("data-state")in ("held","paused")
