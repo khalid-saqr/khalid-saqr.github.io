@@ -1,0 +1,83 @@
+name: Prepare root website migration
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/prepare-root-migration.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: root-migration
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Copy immutable source snapshot and history
+        shell: bash
+        run: |
+          set -euo pipefail
+          git remote add source https://github.com/khalid-saqr/khalid-saqr.git
+          git fetch source refs/heads/design/editorial-authority
+          git cat-file -e 5551ab1008ab8435a2f73b6264ddb8244d85d660^{commit}
+          git switch -c migration/root-site 5551ab1008ab8435a2f73b6264ddb8244d85d660
+      - name: Translate project URL paths to root paths
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess,re
+          files=subprocess.check_output(['git','ls-files','-z']).decode().split('\0')
+          changed=[]
+          for n in filter(None,files):
+              p=Path(n)
+              raw=p.read_bytes()
+              try: s=raw.decode('utf-8')
+              except UnicodeDecodeError: continue
+              # Never alter the old repository's GitHub URL or attribution.
+              s2=s.replace('https://khalid-saqr.github.io/khalid-saqr/','https://khalid-saqr.github.io/')
+              s2=s2.replace('https://khalid-saqr.github.io/khalid-saqr"','https://khalid-saqr.github.io/"')
+              # Root-relative public paths, but not github.com/owner/repository links.
+              s2=re.sub(r'(?<![A-Za-z0-9./_-])/khalid-saqr/', '/', s2)
+              # Escaped slash form in JavaScript regex literals, if present.
+              s2=s2.replace(r'\/khalid-saqr\/',r'\/')
+              if n in ('tools/check_browser.py','tools/check_release.py'):
+                  s2=s2.replace('Path(tmp,"khalid-saqr").symlink_to(ROOT,target_is_directory=True)','')
+                  s2=s2.replace('directory=tmp','directory=str(ROOT)')
+              if n=='robots.txt':
+                  s2=s2.replace('# Project-level discovery reference; crawler policy is read from the host root /robots.txt.\n','')
+              if s2!=s:
+                  p.write_bytes(s2.encode('utf-8'));changed.append(n)
+          print('Translated',len(changed),'text files; binary assets preserved.')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Migrate canonical site paths to GitHub Pages user root"
+      - name: Preserve migration branch before tests
+        run: git push origin HEAD:refs/heads/migration/root-site
+      - name: Validate source and discovery
+        run: |
+          python tools/validate.py
+          python tools/check_site.py
+          python tools/check_discovery.py
+          python tools/test_search_metrics.py
+          node tools/check_v9_models.cjs
+      - name: Install browser test dependencies
+        run: |
+          pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+          npm install --no-save --package-lock=false axe-core@4.10.3
+      - name: Browser checks
+        run: python tools/check_browser.py
+      - name: Release checks
+        if: always()
+        run: python tools/check_release.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: migration-previews
+          path: release-previews/
