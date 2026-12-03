@@ -32,7 +32,7 @@ html[lang=ar] .site-header,html[lang=ar] .site-header .nav-inner,html[lang=ar] .
 html[lang=ar] .wordmark>span:not(.monogram){unicode-bidi:plaintext}
 
 /* Atlas platform: consistent navigation and a reading/search workspace, not the previous card shell. */
-body.edition:not(.atlas-home):not(.crossings-home){--ink:#253439;--paper:#f6f4ee;--muted:#53685e;--teal:#315f4b;--line:#ccd7cf;--accent:#326850;--dark:#101c2b;--max:1320px}
+body.edition:not(.atlas-home):not(.crossings-home){--max:1240px}
 .edition:not(.atlas-home):not(.crossings-home) .site-header{background:#101c2b;color:#f7f5ed;border:0}
 .edition:not(.atlas-home):not(.crossings-home) .site-header .wordmark,.edition:not(.atlas-home):not(.crossings-home) .site-header nav a{color:#e7ede9}
 .edition:not(.atlas-home):not(.crossings-home) .wordmark small{color:#c1d1ca}
@@ -249,3 +249,37 @@ html body.edition .site-footer .appearance-control select{background:#21143f;col
 html body.edition .site-footer :is(a,button,select):focus-visible{outline:3px solid #65f4d5;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){html body.edition{scroll-behavior:auto}html body.edition .brand-question,html body.edition .story-card{transition:none}}
 @media(forced-colors:active){html body.edition :focus-visible{outline:2px solid Highlight;outline-offset:3px}}
+
+/* Sitewide palette reconciliation: all interior surfaces consume the same theme tokens. */
+html body.edition:not(.publication-home):not(.atlas-home){
+ --paper:var(--adaptive-paper);--white:var(--adaptive-surface);
+ --ink:var(--adaptive-ink);--muted:var(--adaptive-muted);
+ --line:var(--adaptive-line);--teal:var(--adaptive-link);
+ --blue:var(--adaptive-link);--accent:var(--adaptive-link);
+ --dark:var(--brand-midnight);--max:1240px;
+ background:var(--paper);color:var(--ink);
+}
+html body.edition:not(.publication-home) .site-header{
+ background:var(--paper);color:var(--ink);
+ border-bottom:2px solid transparent;border-image:var(--brand-spectrum) 1;
+}
+html body.edition:not(.publication-home) .site-header :is(.wordmark,nav a){color:var(--ink)}
+html body.edition:not(.publication-home) .site-header .wordmark small,
+html body.edition:not(.publication-home) .site-header .appearance-control{color:var(--muted)}
+html body.edition:not(.publication-home) .site-header nav .lang{border-color:var(--line)}
+html body.edition:not(.publication-home) .site-header .appearance-control select{
+ background:var(--white);color:var(--ink);border:1px solid var(--line);min-height:36px;
+}
+html body.edition:not(.publication-home) .site-header .nav-inner{min-height:68px}
+html body.edition:not(.publication-home) .article-head{
+ padding-block:clamp(22px,3vw,42px) 24px;margin-bottom:24px;
+}
+html body.edition:not(.publication-home) .article-head h1{
+ font-size:clamp(2rem,4vw,3.65rem);max-width:34ch;line-height:1.14;
+}
+html body.edition:not(.publication-home) .article-head .standfirst{max-width:76ch;margin-top:16px}
+html body.edition:not(.publication-home) .site-footer :is(label,.appearance-control,.footer-name,small){color:#edf1f7}
+html body.edition:not(.publication-home) .site-footer .appearance-control select{color:#fff;background:#21143f}
+html body.edition:not(.publication-home) :is(main,section,article,aside){min-width:0}
+@media(max-width:800px){html body.edition:not(.publication-home) .site-header .nav-inner{min-height:0}}
+@media(max-width:480px){html body.edition:not(.publication-home) .article-head{padding-block:20px}html body.edition:not(.publication-home) .article-head h1{font-size:clamp(1.9rem,8vw,2.5rem)}}
