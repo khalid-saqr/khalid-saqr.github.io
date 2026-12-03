@@ -23,12 +23,12 @@ body.edition:not(.epistemic-home){--paper:#f1efe7;--ink:#1b2929;--line:#c9cec4;-
 .edition:not(.human-home) .story-card{border-radius:0;box-shadow:none;background:transparent;border:0;border-bottom:1px solid var(--line)}.edition:not(.human-home) .story-card .story-copy{padding-inline:0}.edition:not(.human-home) .story-card .card-art{border-radius:0}.edition .explorer-record{box-shadow:none;border-radius:0}.edition .article-head .inline-links{gap:8px 16px}.edition .site-header nav a{font-weight:550}
 
 /* Arabic text direction is independent of the physical page layout. */
-html[lang=ar][dir=ltr] body{direction:ltr}
-html[lang=ar] :is(h1,h2,h3,h4,h5,h6,p,summary,figcaption,caption,th,td,label):not([dir=ltr]):not([lang=en]):not([lang=en] *):not([dir=ltr]:not(html) *){direction:rtl;unicode-bidi:isolate;text-align:left}
+html[lang=ar] body{direction:rtl;text-align:start}
+html[lang=ar] :is(h1,h2,h3,h4,h5,h6,p,summary,figcaption,caption,th,td,label):not([dir=ltr]):not([lang=en]):not([lang=en] *):not([dir=ltr]:not(html) *){direction:rtl;unicode-bidi:isolate;text-align:start}
 html[lang=ar] :is(a,button,small):not([dir=ltr]):not([lang=en]):not([lang=en] *):not([dir=ltr]:not(html) *){unicode-bidi:plaintext}
-html[lang=ar] :is(li,dt,dd):not([lang=en] *):not([dir=ltr]:not(html) *){unicode-bidi:plaintext;text-align:left}
+html[lang=ar] :is(li,dt,dd):not([lang=en] *):not([dir=ltr]:not(html) *){unicode-bidi:plaintext;text-align:start}
 html[lang=ar] [lang=en],html[lang=ar] [dir=ltr]:not(html){direction:ltr;unicode-bidi:isolate}
-html[lang=ar] .site-header,html[lang=ar] .site-header .nav-inner,html[lang=ar] .site-header nav{direction:ltr}
+html[lang=ar] .site-header,html[lang=ar] .site-header .nav-inner,html[lang=ar] .site-header nav{direction:rtl}
 html[lang=ar] .wordmark>span:not(.monogram){unicode-bidi:plaintext}
 
 /* Atlas platform: consistent navigation and a reading/search workspace, not the previous card shell. */
@@ -283,3 +283,23 @@ html body.edition:not(.publication-home) .site-footer .appearance-control select
 html body.edition:not(.publication-home) :is(main,section,article,aside){min-width:0}
 @media(max-width:800px){html body.edition:not(.publication-home):not(.atlas-home) .site-header .nav-inner{min-height:0}}
 @media(max-width:480px){html body.edition:not(.publication-home) .article-head{padding-block:20px}html body.edition:not(.publication-home) .article-head h1{font-size:clamp(1.9rem,8vw,2.5rem)}}
+
+/* Arabic editorial direction: logical layout, readable prose and isolated Latin evidence. */
+html[lang=ar] body.edition{direction:rtl;text-align:start}
+html[lang=ar] body.edition :is(.site-header,.site-header .nav-inner,.site-header nav,main,.site-footer){direction:rtl;text-align:start}
+html[lang=ar] body.edition :is(h1,h2,h3,h4,h5,h6,label,summary,figcaption,caption,th,td,li,dt,dd):not([dir=ltr]):not([lang=en]):not([dir=ltr]:not(html) *):not([lang=en] *){text-align:start;letter-spacing:normal}
+html[lang=ar] body.edition :is(.prose,.content-panel,.article-head,.brand-question,.story-copy,.portfolio-entry,.semantic-inspector,.flagship-route,.research-directory,.connection-grid,.human-about,.human-reading,.human-book) p:not([dir=ltr]):not([lang=en]):not([dir=ltr]:not(html) *):not([lang=en] *){direction:rtl;text-align:justify;text-align-last:start;line-height:1.85;letter-spacing:normal}
+html[lang=ar] body.edition :is(.article-head .eyebrow,.brand-eyebrow,.brand-domain,.brand-evidence,.authority-kicker,.flagship-eyebrow,.authority-journal,.research-meta,.portfolio-role,.semantic-method){text-align:start;text-align-last:auto;letter-spacing:normal;text-transform:none}
+html[lang=ar] body.edition :is(ul,ol):not([dir=ltr]):not([lang=en]):not([dir=ltr]:not(html) *):not([lang=en] *){padding-inline-start:1.5em;padding-inline-end:0}
+html[lang=ar] body.edition :is(.guide-research ul,.guide-connections ul,.semantic-inspector ul,.atlas-path ul,.source-list ul,.atlas-reading-rail ul){padding-inline-start:0}
+html[lang=ar] body.edition :is(.prose .direct-answer,.technical-page .lead){padding-inline-start:18px;padding-inline-end:0}
+html[lang=ar] body.edition :is(.atlas-explore-rail button,.semantic-inspector li button,.atlas-record-buttons button){text-align:start}
+html[lang=ar] body.edition .skip{left:auto;right:16px}
+html[lang=ar] body.edition .site-header .appearance-control{margin-inline-start:auto;margin-inline-end:0}
+html[lang=ar] body.edition :is(input,textarea,select){text-align:start}
+html[lang=ar] body.edition :is(input[type=search],input[type=url],input[type=email],textarea){unicode-bidi:plaintext}
+html[lang=ar] body.edition :is([lang=en],[dir=ltr]:not(html),code,pre,kbd,samp,.doi,.research-doi,math){direction:ltr;unicode-bidi:isolate}
+html[lang=ar] body.edition :is(p,li,ol,ul,div,section,article,figure,table,th,td)[dir=ltr],html[lang=ar] body.edition :is(p,li,ol,ul,div,section,article,figure,table,th,td)[lang=en]{direction:ltr;text-align:left;text-align-last:auto}
+html[lang=ar] body.edition :is(.semantic-map svg,.hero-visual svg,.publication-figure svg){direction:ltr}
+html[lang=ar] body.edition :is(.article-head h1,.brand-section-head h2){margin-inline-start:0;margin-inline-end:auto}
+@media(max-width:480px){html[lang=ar] body.edition :is(.prose,.content-panel,.article-head,.brand-question,.story-copy,.portfolio-entry,.semantic-inspector,.flagship-route) p:not([lang=en]):not([dir=ltr]){text-align:start;text-align-last:auto}}
