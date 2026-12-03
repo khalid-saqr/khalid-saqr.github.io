@@ -13,4 +13,7 @@ with tempfile.TemporaryDirectory() as tmp:
     assert data["current"]["nonbranded"]["top3_average_position_candidates"]==2
     assert data["current"]["nonbranded"]["relevant_top3_reviewed_count"]==1
     assert data["branded_page_impression_ratio"]==2
+    assert data["current"]["nonbranded"]["top10_average_position_candidates"]==2
+    assert data["current"]["nonbranded"]["relevant_top10_reviewed_count"]==1
+    assert data["nonbranded_page_impression_ratio"]==91/25
 print("Search-metrics synthetic regression passed")
