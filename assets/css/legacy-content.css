@@ -21,3 +21,42 @@ html body.edition .book-cover-feature{max-width:min(100%,260px)}
 html body.edition .book-cover-feature img{box-shadow:0 12px 28px #0b092622}
 html body.edition :is(.catalogue-page,.technical-page) .wide-inline{background:var(--adaptive-soft);border:1px solid var(--line);border-radius:var(--brand-radius);padding:var(--space-5)}
 html[lang=ar] body.edition :is(.legacy-bio,.catalogue-page,.technical-page) h2{letter-spacing:0;line-height:1.5}
+
+/* Reconciled catalogue grid: consistent gutters, aligned controls and equal card tracks. */
+html body.edition .catalogue-page .research-controls{
+ grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 20px;
+ padding:24px;background:var(--adaptive-surface);color:var(--adaptive-ink);
+ border:1px solid var(--adaptive-line);border-radius:var(--brand-radius);align-items:start;
+}
+html body.edition .catalogue-page .research-controls[hidden]{display:none}
+html body.edition .catalogue-page .research-controls label{color:var(--adaptive-ink);min-width:0}
+html body.edition .catalogue-page .research-controls :is(input:not([type=checkbox]),select){
+ box-sizing:border-box;width:100%;height:44px;background:var(--adaptive-paper);
+ color:var(--adaptive-ink);border:1px solid var(--adaptive-line);padding-inline:12px;
+}
+html body.edition .catalogue-page .research-controls input::placeholder{color:var(--adaptive-muted)}
+html body.edition .catalogue-page .research-controls label:has(input[type=checkbox]){
+ grid-column:1/-1;display:flex;align-items:center;gap:10px;min-height:32px;
+}
+html body.edition .catalogue-page .research-controls input[type=checkbox]{margin:0;flex:none}
+html body.edition .catalogue-page :is(.connection-grid,.research-directory,.research-stats,.facts){gap:16px;align-items:stretch}
+html body.edition .catalogue-page .connection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+html body.edition .catalogue-page .research-directory{grid-template-columns:repeat(4,minmax(0,1fr))}
+html body.edition .catalogue-page :is(.connection-grid,.research-directory)>article{
+ min-width:0;display:flex;flex-direction:column;align-items:stretch;
+ background:var(--adaptive-surface);color:var(--adaptive-ink);
+ border:1px solid var(--adaptive-line);padding:20px;
+}
+html body.edition .catalogue-page .connection-grid>article h3{margin:0 0 10px;line-height:1.4}
+html body.edition .catalogue-page .connection-grid>article p{margin:0;color:var(--adaptive-muted)}
+html body.edition .catalogue-page :is(.connection-grid,.research-directory) a{color:var(--adaptive-link)}
+html body.edition .catalogue-page .research-directory>article strong{display:block;line-height:1.45}
+html body.edition .catalogue-page .research-directory>article br{display:none}
+html body.edition .catalogue-page .research-bar{margin-top:auto;margin-bottom:0;background:var(--adaptive-soft)}
+html body.edition .catalogue-page .research-bar span{max-width:100%;background:var(--adaptive-link)}
+html body.edition .catalogue-page :is(.research-stat,.fact){background:var(--adaptive-surface);color:var(--adaptive-ink);padding:20px}
+html body.edition .catalogue-page :is(.research-stat small,.fact span){color:var(--adaptive-muted)}
+html body.edition .catalogue-page .record-nav{gap:10px 20px;align-items:center}
+@media(max-width:1000px){html body.edition .catalogue-page .research-directory{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){html body.edition .catalogue-page :is(.research-controls,.research-directory){grid-template-columns:repeat(2,minmax(0,1fr))}html body.edition .catalogue-page .research-controls{padding:16px}}
+@media(max-width:480px){html body.edition .catalogue-page :is(.research-controls,.connection-grid,.research-directory){grid-template-columns:minmax(0,1fr)}html body.edition .catalogue-page :is(.connection-grid,.research-directory)>article{padding:16px}}
