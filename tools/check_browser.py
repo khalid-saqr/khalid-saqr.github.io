@@ -84,7 +84,9 @@ def main():
                     page.goto(base+"research/?country=Japan")
                     assert page.locator("#paper-country").input_value()=="Japan"
                     page.goto(base+"ar/")
-                    assert page.locator("html").get_attribute("dir")=="ltr"
+                    assert page.locator("html").get_attribute("dir")=="rtl"
+                    assert page.locator("body").evaluate("(e)=>getComputedStyle(e).direction")== "rtl"
+                    assert page.locator(".site-header nav").evaluate("(e)=>getComputedStyle(e).direction")== "rtl"
                     page.locator("#inquiry-rotation").wait_for(state="visible")
                     assert page.locator("#inquiry-choices a").count()==20
                     assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
