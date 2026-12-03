@@ -241,3 +241,11 @@ html body.edition .brand-limit{color:var(--muted);font-size:.85rem;border-inline
 html[lang=ar] body.edition .brand-connections :is(h2,h3,h4,.brand-eyebrow){letter-spacing:0;line-height:1.45}
 @media(max-width:760px){html body.edition .brand-clusters{grid-template-columns:1fr}}
 @media print{html body.edition .brand-cluster{break-inside:avoid}}
+
+/* Pass 07: accessible appearance controls on the dark footer and keyboard focus. */
+html body.edition .site-footer .appearance-control,
+html body.edition .site-footer label{color:#edf1f7}
+html body.edition .site-footer .appearance-control select{background:#21143f;color:#fff;border-color:#a98aff}
+html body.edition .site-footer :is(a,button,select):focus-visible{outline:3px solid #65f4d5;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html body.edition{scroll-behavior:auto}html body.edition .brand-question,html body.edition .story-card{transition:none}}
+@media(forced-colors:active){html body.edition :focus-visible{outline:2px solid Highlight;outline-offset:3px}}
