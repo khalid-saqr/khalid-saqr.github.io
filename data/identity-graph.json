@@ -170,6 +170,18 @@
       "label": "VascuQuest public knowledge graph",
       "type": "machine_file",
       "url": "https://knowdyn.github.io/VascuQuest/knowledge-graph.jsonld"
+    },
+    {
+      "id": "adjoint-thinking-book",
+      "label": "Adjoint Thinking",
+      "type": "book",
+      "url": "https://www.amazon.com/dp/B0H3DWP3SP"
+    },
+    {
+      "id": "adjoint-thinking-website",
+      "label": "Adjoint Thinking official website",
+      "type": "website",
+      "url": "https://adjointthinking.com/"
     }
   ],
   "edges": [
@@ -331,6 +343,24 @@
       "source": "vascuquest",
       "target": "vascuquest-graph",
       "relationship": "described_by"
+    },
+    {
+      "source": "khalid-saqr",
+      "target": "adjoint-thinking-book",
+      "relationship": "author_of",
+      "source_record": "data/books.json"
+    },
+    {
+      "source": "adjoint-thinking-book",
+      "target": "adjoint-thinking-website",
+      "relationship": "official_website",
+      "source_record": "data/books.json"
+    },
+    {
+      "source": "knowdyn",
+      "target": "adjoint-thinking-book",
+      "relationship": "publisher_of",
+      "source_record": "data/books.json"
     }
   ],
   "lastUpdated": "2026-12-08"

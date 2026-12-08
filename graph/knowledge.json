@@ -116,6 +116,11 @@
           "@type": "WebPage",
           "name": "Tohoku University historical faculty roster",
           "url": "https://www.ifs.tohoku.ac.jp/mito/eng/organization.html"
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://adjointthinking.com/khalid-saqr/#webpage",
+          "url": "https://adjointthinking.com/khalid-saqr/"
         }
       ]
     },
@@ -341,12 +346,25 @@
         "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
       "datePublished": "2026",
-      "url": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "url": "https://adjointthinking.com/book/",
       "isbn": "9798199140843",
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "ASIN",
         "value": "B0H3DWP3SP"
+      },
+      "sameAs": [
+        "https://www.amazon.com/dp/B0H3DWP3SP",
+        "https://khalid-saqr.github.io/works/adjoint-thinking/"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://knowdyn.com/",
+        "name": "KNOWDYN LTD",
+        "url": "https://knowdyn.com/"
+      },
+      "subjectOf": {
+        "@id": "https://adjointthinking.com/book/#webpage"
       }
     },
     {
@@ -5044,10 +5062,19 @@
       }
     },
     {
-      "@type": "Book",
+      "@type": "CreativeWork",
       "@id": "https://www.researchgate.net/publication/408580943_Adjoint_Thinking_How_to_think_with_machines_without_losing_your_mind",
       "name": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
-      "url": "https://www.researchgate.net/publication/408580943_Adjoint_Thinking_How_to_think_with_machines_without_losing_your_mind"
+      "url": "https://www.researchgate.net/publication/408580943_Adjoint_Thinking_How_to_think_with_machines_without_losing_your_mind",
+      "genre": "Conceptual paper",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.13140/RG.2.2.13712.37129"
+      }
     },
     {
       "@type": "WebPage",
@@ -5537,6 +5564,18 @@
       "@id": "https://knowdyn.com/worldview",
       "name": "Project WorldView",
       "url": "https://knowdyn.com/worldview"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://adjointthinking.com/#website",
+      "url": "https://adjointthinking.com/",
+      "name": "Adjoint Thinking",
+      "publisher": {
+        "@id": "https://knowdyn.com/"
+      },
+      "about": {
+        "@id": "https://www.amazon.com/dp/B0H3DWP3SP"
+      }
     }
   ]
 }

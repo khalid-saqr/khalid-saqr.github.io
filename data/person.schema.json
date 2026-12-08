@@ -91,12 +91,25 @@
       "@type": "Book",
       "@id": "https://www.amazon.com/dp/B0H3DWP3SP",
       "name": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
-      "url": "https://www.amazon.com/dp/B0H3DWP3SP",
+      "url": "https://adjointthinking.com/book/",
       "datePublished": "2026",
       "author": {
         "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
-      "isbn": "9798199140843"
+      "isbn": "9798199140843",
+      "sameAs": [
+        "https://www.amazon.com/dp/B0H3DWP3SP",
+        "https://khalid-saqr.github.io/works/adjoint-thinking/"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://knowdyn.com/",
+        "name": "KNOWDYN LTD",
+        "url": "https://knowdyn.com/"
+      },
+      "subjectOf": {
+        "@id": "https://adjointthinking.com/book/#webpage"
+      }
     },
     {
       "@type": "SoftwareApplication",
