@@ -146,6 +146,16 @@
       "@id": "https://adjointthinking.com/#website",
       "name": "Adjoint Thinking",
       "url": "https://adjointthinking.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://khalid-saqr.github.io/cerebro/#website",
+      "name": "Cerebro — Thinking in public",
+      "url": "https://khalid-saqr.github.io/cerebro/",
+      "description": "Independent intellectual publication by Khalid Saqr.",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      }
     }
   ],
   "about": {

@@ -1,2 +1,0 @@
-# Cerebro
-## Thinking in Public
