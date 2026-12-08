@@ -32,7 +32,7 @@ def unique(items, name):
     counts = Counter(items)
     check(all(v == 1 for v in counts.values()), f"Duplicate {name}: {[k for k,v in counts.items() if v > 1]}")
 
-CEREBRO_PROJECT_URLS = frozenset(["https://khalid-saqr.github.io/cerebro/","https://khalid-saqr.github.io/cerebro/scholarly/","https://khalid-saqr.github.io/cerebro/connections/","https://khalid-saqr.github.io/cerebro/articles/the-ai-mistake-i-see-smart-people-making/","https://khalid-saqr.github.io/cerebro/articles/why-ai-is-making-us-worse-at-thinking/","https://khalid-saqr.github.io/cerebro/articles/ai-will-never-save-science-from-fraud/","https://khalid-saqr.github.io/cerebro/articles/einsteins-make-terrible-edisons/","https://khalid-saqr.github.io/cerebro/articles/science-without-scientists/","https://khalid-saqr.github.io/cerebro/articles/science-in-the-crossfire/"])
+CEREBRO_PROJECT_URLS = frozenset(["https://khalid-saqr.github.io/cerebro/","https://khalid-saqr.github.io/cerebro/scholarly/","https://khalid-saqr.github.io/cerebro/connections/","https://khalid-saqr.github.io/cerebro/sitemap.xml","https://khalid-saqr.github.io/cerebro/articles/the-ai-mistake-i-see-smart-people-making/","https://khalid-saqr.github.io/cerebro/articles/why-ai-is-making-us-worse-at-thinking/","https://khalid-saqr.github.io/cerebro/articles/ai-will-never-save-science-from-fraud/","https://khalid-saqr.github.io/cerebro/articles/einsteins-make-terrible-edisons/","https://khalid-saqr.github.io/cerebro/articles/science-without-scientists/","https://khalid-saqr.github.io/cerebro/articles/science-in-the-crossfire/"])
 
 def local_path(url):
     if url in CEREBRO_PROJECT_URLS:
