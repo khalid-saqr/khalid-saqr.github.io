@@ -38,8 +38,12 @@ class Page(HTMLParser):
             try:self.schema.append(json.loads(self.buffer))
             except ValueError:issues.append(str(self.path)+": malformed JSON-LD")
             self.buffer=None
+CEREBRO_PROJECT_URLS = frozenset(["https://khalid-saqr.github.io/cerebro/","https://khalid-saqr.github.io/cerebro/scholarly/","https://khalid-saqr.github.io/cerebro/connections/","https://khalid-saqr.github.io/cerebro/articles/the-ai-mistake-i-see-smart-people-making/","https://khalid-saqr.github.io/cerebro/articles/why-ai-is-making-us-worse-at-thinking/","https://khalid-saqr.github.io/cerebro/articles/ai-will-never-save-science-from-fraud/","https://khalid-saqr.github.io/cerebro/articles/einsteins-make-terrible-edisons/","https://khalid-saqr.github.io/cerebro/articles/science-without-scientists/","https://khalid-saqr.github.io/cerebro/articles/science-in-the-crossfire/"])
+
 def resolve(url,base):
-    u=urlsplit(urljoin(base,url))
+    absolute=urljoin(base,url)
+    if absolute in CEREBRO_PROJECT_URLS:return None
+    u=urlsplit(absolute)
     if u.scheme not in ("http","https") or u.netloc!="khalid-saqr.github.io" or not u.path.startswith(PREFIX):return None
     rel=unquote(u.path[len(PREFIX):])
     path=ROOT/(rel+"index.html" if not rel or rel.endswith("/") else rel)

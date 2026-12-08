@@ -32,7 +32,11 @@ def unique(items, name):
     counts = Counter(items)
     check(all(v == 1 for v in counts.values()), f"Duplicate {name}: {[k for k,v in counts.items() if v > 1]}")
 
+CEREBRO_PROJECT_URLS = frozenset(["https://khalid-saqr.github.io/cerebro/","https://khalid-saqr.github.io/cerebro/scholarly/","https://khalid-saqr.github.io/cerebro/connections/","https://khalid-saqr.github.io/cerebro/articles/the-ai-mistake-i-see-smart-people-making/","https://khalid-saqr.github.io/cerebro/articles/why-ai-is-making-us-worse-at-thinking/","https://khalid-saqr.github.io/cerebro/articles/ai-will-never-save-science-from-fraud/","https://khalid-saqr.github.io/cerebro/articles/einsteins-make-terrible-edisons/","https://khalid-saqr.github.io/cerebro/articles/science-without-scientists/","https://khalid-saqr.github.io/cerebro/articles/science-in-the-crossfire/"])
+
 def local_path(url):
+    if url in CEREBRO_PROJECT_URLS:
+        return None
     u = urlsplit(url)
     if u.scheme and u.scheme not in ("http", "https"):
         return None
@@ -184,6 +188,12 @@ def main():
     software_id = "https://knowdyn.github.io/VascuQuest/#software"
     software = next(n for n in load("data/person.schema.json")["mentions"] if n.get("@id") == software_id)
     check(software["author"] == {"@id": SITE + "#khalid-saqr"}, "VascuQuest author ID")
+    cerebro = next(n for n in load("data/person.schema.json")["mentions"] if n.get("@id") == SITE + "cerebro/#website")
+    check(cerebro["@type"] == "WebSite" and cerebro["author"] == {"@id": SITE + "#khalid-saqr"}, "Cerebro canonical identity")
+    check(all('href="'+url+'"' in (ROOT / "knowledge/ai-and-critical-thinking/index.html").read_text() for url in ["https://khalid-saqr.github.io/cerebro/articles/the-ai-mistake-i-see-smart-people-making/","https://khalid-saqr.github.io/cerebro/articles/why-ai-is-making-us-worse-at-thinking/"]), "Cerebro contextual links: knowledge/ai-and-critical-thinking/index.html")
+    check(all('href="'+url+'"' in (ROOT / "connections/model-validity/index.html").read_text() for url in ["https://khalid-saqr.github.io/cerebro/articles/ai-will-never-save-science-from-fraud/"]), "Cerebro contextual links: connections/model-validity/index.html")
+    check(all('href="'+url+'"' in (ROOT / "connections/knowledge-capital-ip/index.html").read_text() for url in ["https://khalid-saqr.github.io/cerebro/articles/einsteins-make-terrible-edisons/","https://khalid-saqr.github.io/cerebro/articles/science-without-scientists/"]), "Cerebro contextual links: connections/knowledge-capital-ip/index.html")
+    check(all('href="'+url+'"' in (ROOT / "connections/scientific-paradigm-shifts/index.html").read_text() for url in ["https://khalid-saqr.github.io/cerebro/articles/science-in-the-crossfire/"]), "Cerebro contextual links: connections/scientific-paradigm-shifts/index.html")
     check(any(n.get("schema_id") == software_id for n in graph["nodes"]), "VascuQuest graph node")
     for path, targets in {"index.html":[""],"biography/index.html":[""],"knowledge/arterial-flow-physics/index.html":["vascular-mechanics/","kinematics/","mechanical-closure/"],"knowledge/womersley-flow/index.html":["cardioacoustics/","spectral-analysis/"],"connections/model-validity/index.html":["scientific-integrity/","virtual-disease/"]}.items():
         html = read(path)
