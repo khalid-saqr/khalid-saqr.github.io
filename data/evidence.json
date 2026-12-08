@@ -1904,5 +1904,21 @@
     "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
     "evidence_level": "bibliographic listing",
     "supports_claim_ids": []
+  },
+  {
+    "id": "software-vascuquest-release",
+    "kind": "software_release",
+    "label": "VascuQuest 1.0.0 official release",
+    "url": "https://github.com/KNOWDYN/VascuQuest/releases/tag/v1.0.0",
+    "evidence_level": "primary-software-record",
+    "supports_claim_ids": []
+  },
+  {
+    "id": "software-vascuquest-citation",
+    "kind": "software_citation",
+    "label": "VascuQuest repository citation record",
+    "url": "https://github.com/KNOWDYN/VascuQuest/blob/main/CITATION.cff",
+    "evidence_level": "primary-software-record",
+    "supports_claim_ids": []
   }
 ]

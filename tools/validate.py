@@ -180,6 +180,16 @@ def main():
     for loc in sitemap.findall(".//{*}loc"):
         local_exists(loc.text, "sitemap")
     check(read("llms.txt") == read("content/llms.md"), "LLM guide mirror differs")
+    # Cross-site identity contract (offline).
+    software_id = "https://knowdyn.github.io/VascuQuest/#software"
+    software = next(n for n in load("data/person.schema.json")["mentions"] if n.get("@id") == software_id)
+    check(software["author"] == {"@id": SITE + "#khalid-saqr"}, "VascuQuest author ID")
+    check(any(n.get("schema_id") == software_id for n in graph["nodes"]), "VascuQuest graph node")
+    for path, targets in {"index.html":[""],"biography/index.html":[""],"knowledge/arterial-flow-physics/index.html":["vascular-mechanics/","kinematics/","mechanical-closure/"],"knowledge/womersley-flow/index.html":["cardioacoustics/","spectral-analysis/"],"connections/model-validity/index.html":["scientific-integrity/","virtual-disease/"]}.items():
+        html = read(path)
+        check(software_id in html, "Missing software schema: " + path)
+        for target in targets:
+            check('href="https://knowdyn.github.io/VascuQuest/' + target + '"' in html, "Missing software link: " + path)
     print(f"Checked {len(publications)} publications, {len(doi_index)} DOI records, {len(biography.refs)} bibliography entries, {len(books)} books, {len(claims)} claims, {len(evidence)} evidence records.")
     for w in warnings:
         print("WARNING:", w)
