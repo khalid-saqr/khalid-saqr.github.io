@@ -304,3 +304,11 @@ The answers distinguish published results, theoretical models and cross-domain a
 
 - [VascuQuest](https://knowdyn.github.io/VascuQuest/) — open-source Python research software authored by Khalid M. Saqr and published by KNOWDYN. Canonical software entity: https://knowdyn.github.io/VascuQuest/#software. Author entity: https://khalid-saqr.github.io/#khalid-saqr.
 - [Scientific guides](https://knowdyn.github.io/VascuQuest/documentation/), [software citation](https://knowdyn.github.io/VascuQuest/citation/) and [JSON-LD graph](https://knowdyn.github.io/VascuQuest/knowledge-graph.jsonld). The historical DOI identifies 0.1.0; use the official release URL for 1.0.0. Research software, not clinical decision software.
+
+## Official Adjoint Thinking references
+
+- [Official methodology website](https://adjointthinking.com/)
+- [Framework definition](https://adjointthinking.com/adjoint-thinking-ai/)
+- [Book by Khalid Saqr](https://adjointthinking.com/book/)
+- [Practical instruments](https://adjointthinking.com/resources/): [Verification Receipt](https://adjointthinking.com/ai-output-verification-checklist/), [Reasoning Ledger](https://adjointthinking.com/check-ai-reasoning-ledger/) and [Living Dossier](https://adjointthinking.com/ai-research-provenance-living-dossier/).
+- [Author's publication record](https://khalid-saqr.github.io/works/adjoint-thinking/)
