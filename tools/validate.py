@@ -15,6 +15,9 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://khalid-saqr.github.io/"
 PREFIX = "/"
+# The independently deployed Cerebro GitHub Pages project owns these three URLs.
+# They are checked against its live deployment before the discovery bridge is merged.
+CEREBRO_PROJECT_URLS = frozenset({"https://khalid-saqr.github.io/cerebro/", "https://khalid-saqr.github.io/cerebro/scholarly/", "https://khalid-saqr.github.io/cerebro/connections/"})
 errors = []
 warnings = []
 
@@ -33,6 +36,8 @@ def unique(items, name):
     check(all(v == 1 for v in counts.values()), f"Duplicate {name}: {[k for k,v in counts.items() if v > 1]}")
 
 def local_path(url):
+    if url in CEREBRO_PROJECT_URLS:
+        return None
     u = urlsplit(url)
     if u.scheme and u.scheme not in ("http", "https"):
         return None

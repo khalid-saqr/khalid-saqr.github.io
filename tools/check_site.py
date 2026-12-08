@@ -9,6 +9,9 @@ import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 BASE="https://khalid-saqr.github.io/"
 PREFIX="/"
+# The independently deployed Cerebro GitHub Pages project owns these three URLs.
+# They are checked against its live deployment before the discovery bridge is merged.
+CEREBRO_PROJECT_URLS = frozenset({"https://khalid-saqr.github.io/cerebro/", "https://khalid-saqr.github.io/cerebro/scholarly/", "https://khalid-saqr.github.io/cerebro/connections/"})
 issues=[]
 def check(ok,msg):
     if not ok: issues.append(msg)
@@ -39,7 +42,9 @@ class Page(HTMLParser):
             except ValueError:issues.append(str(self.path)+": malformed JSON-LD")
             self.buffer=None
 def resolve(url,base):
-    u=urlsplit(urljoin(base,url))
+    absolute=urljoin(base,url)
+    if absolute in CEREBRO_PROJECT_URLS:return None
+    u=urlsplit(absolute)
     if u.scheme not in ("http","https") or u.netloc!="khalid-saqr.github.io" or not u.path.startswith(PREFIX):return None
     rel=unquote(u.path[len(PREFIX):])
     path=ROOT/(rel+"index.html" if not rel or rel.endswith("/") else rel)
