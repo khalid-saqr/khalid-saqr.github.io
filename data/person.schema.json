@@ -130,6 +130,16 @@
       },
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
       "releaseNotes": "https://github.com/KNOWDYN/VascuQuest/releases/tag/v1.0.0"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://khalid-saqr.github.io/cerebro/#website",
+      "name": "Cerebro — Thinking in public",
+      "url": "https://khalid-saqr.github.io/cerebro/",
+      "description": "Independent intellectual publication by Khalid Saqr.",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      }
     }
   ],
   "about": {

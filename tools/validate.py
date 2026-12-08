@@ -184,6 +184,9 @@ def main():
     software_id = "https://knowdyn.github.io/VascuQuest/#software"
     software = next(n for n in load("data/person.schema.json")["mentions"] if n.get("@id") == software_id)
     check(software["author"] == {"@id": SITE + "#khalid-saqr"}, "VascuQuest author ID")
+    cerebro = next(n for n in load("data/person.schema.json")["mentions"] if n.get("@id") == SITE + "cerebro/#website")
+    check(cerebro["@type"] == "WebSite" and cerebro["author"] == {"@id": SITE + "#khalid-saqr"}, "Cerebro canonical identity")
+    check('href="https://khalid-saqr.github.io/cerebro/connections/"' in (ROOT / "index.html").read_text(), "Cerebro visible discovery link")
     check(any(n.get("schema_id") == software_id for n in graph["nodes"]), "VascuQuest graph node")
     for path, targets in {"index.html":[""],"biography/index.html":[""],"knowledge/arterial-flow-physics/index.html":["vascular-mechanics/","kinematics/","mechanical-closure/"],"knowledge/womersley-flow/index.html":["cardioacoustics/","spectral-analysis/"],"connections/model-validity/index.html":["scientific-integrity/","virtual-disease/"]}.items():
         html = read(path)
