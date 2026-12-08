@@ -53,6 +53,20 @@
     <link href="https://khalid-saqr.github.io/biography/" />
   </entry>
   <entry>
+    <title>التحقق من صلاحية النماذج: لماذا قد تخطئ المحاكاة والذكاء الاصطناعي رغم الدقة؟ | خالد صقر</title>
+    <id>https://khalid-saqr.github.io/ar/connections/model-validity/</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>الفروق بين التحقق الحسابي والصدق التجريبي وكفاية النموذج لاتخاذ القرار.</summary>
+    <link href="https://khalid-saqr.github.io/ar/connections/model-validity/" />
+  </entry>
+  <entry>
+    <title>خالد صقر | مهندس محاكاة حاسوبية وباحث في الأنظمة المعقدة</title>
+    <id>https://khalid-saqr.github.io/ar/</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>خالد صقر، مهندس محاكاة حاسوبية ومؤلف ومؤسس. استكشف الأبحاث الأصلية والأسئلة التي تربط فيزياء الموائع والطب والذكاء الاصطناعي والأسواق والطاقة.</summary>
+    <link href="https://khalid-saqr.github.io/ar/" />
+  </entry>
+  <entry>
     <title>Interdisciplinary research questions and evidence — Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/connections/</id>
     <link href="https://khalid-saqr.github.io/connections/" />
@@ -65,13 +79,6 @@
     <link href="https://khalid-saqr.github.io/ar/connections/" />
     <updated>2026-12-03T14:25:00+02:00</updated>
     <summary>26 سؤالاً وإجابة تستند إلى الأبحاث المنشورة والكتب، مع روابط إلى الأدلة الأصلية.</summary>
-  </entry>
-  <entry>
-    <title>خالد صقر — البحث العلمي والأفكار</title>
-    <id>https://khalid-saqr.github.io/ar/</id>
-    <link href="https://khalid-saqr.github.io/ar/" />
-    <updated>2026-12-03T14:25:00+02:00</updated>
-    <summary>مختارات محدثة من الأسئلة البحثية وإجاباتها المرتبطة بالأدلة.</summary>
   </entry>
   <entry>
     <title>Khalid Saqr — research and interdisciplinary ideas</title>
@@ -282,12 +289,5 @@
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Numerical simulation of the flow around a subsea pipeline with different protection methods. Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85017518630/" />
-  </entry>
-  <entry>
-    <title>Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85015370407/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition. Ocean Engineering, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85015370407/" />
   </entry>
 </feed>
