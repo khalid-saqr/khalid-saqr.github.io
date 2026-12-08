@@ -98,8 +98,7 @@
       },
       "isbn": "9798199140843",
       "sameAs": [
-        "https://www.amazon.com/dp/B0H3DWP3SP",
-        "https://khalid-saqr.github.io/works/adjoint-thinking/"
+        "https://www.amazon.com/dp/B0H3DWP3SP"
       ],
       "publisher": {
         "@type": "Organization",
@@ -107,9 +106,14 @@
         "name": "KNOWDYN LTD",
         "url": "https://knowdyn.com/"
       },
-      "subjectOf": {
-        "@id": "https://adjointthinking.com/book/#webpage"
-      }
+      "subjectOf": [
+        {
+          "@id": "https://adjointthinking.com/book/#webpage"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/adjoint-thinking/#page"
+        }
+      ]
     },
     {
       "@type": "SoftwareApplication",
@@ -130,6 +134,18 @@
       },
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
       "releaseNotes": "https://github.com/KNOWDYN/VascuQuest/releases/tag/v1.0.0"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://adjointthinking.com/#brand",
+      "name": "Adjoint Thinking",
+      "url": "https://adjointthinking.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://adjointthinking.com/#website",
+      "name": "Adjoint Thinking",
+      "url": "https://adjointthinking.com/"
     }
   ],
   "about": {
