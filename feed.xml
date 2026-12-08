@@ -39,11 +39,25 @@
     <link href="https://khalid-saqr.github.io/knowledge/arterial-flow-physics/" />
   </entry>
   <entry>
+    <title>What is a scientific paradigm shift? Thomas Kuhn, anomalies and evidence | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/connections/scientific-paradigm-shifts/</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>Thomas Kuhn, anomalies in scientific models and the challenge of studying scientific change with computational methods.</summary>
+    <link href="https://khalid-saqr.github.io/connections/scientific-paradigm-shifts/" />
+  </entry>
+  <entry>
     <title>Model validation: why accurate simulations and AI answers can still be wrong | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/connections/model-validity/</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>How verification, validation and decision adequacy differ in engineering, vascular research and artificial intelligence.</summary>
     <link href="https://khalid-saqr.github.io/connections/model-validity/" />
+  </entry>
+  <entry>
+    <title>Research commercialisation: how scientific ideas become economic value | Khalid Saqr</title>
+    <id>https://khalid-saqr.github.io/connections/knowledge-capital-ip/</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>How research, intellectual property, evidence and technology transfer connect scientific work to usable capabilities.</summary>
+    <link href="https://khalid-saqr.github.io/connections/knowledge-capital-ip/" />
   </entry>
   <entry>
     <title>Khalid Saqr | Computer Simulation Engineer, Author and Research Biography</title>
@@ -275,19 +289,5 @@
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Numerical Study for a Marine Current Turbine Blade Performance under Varying Angle of Attack. Energy Procedia, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85029513880/" />
-  </entry>
-  <entry>
-    <title>Exergy analysis of Garri “2” 180 MW combined cycle power plant | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85019608741/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Exergy analysis of Garri “2” 180 MW combined cycle power plant. Renewable and Sustainable Energy Reviews, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85019608741/" />
-  </entry>
-  <entry>
-    <title>Numerical simulation of the flow around a subsea pipeline with different protection methods | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85017518630/</id>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary>Numerical simulation of the flow around a subsea pipeline with different protection methods. Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85017518630/" />
   </entry>
 </feed>
