@@ -4,7 +4,7 @@
   "@id": "https://khalid-saqr.github.io/#profile",
   "url": "https://khalid-saqr.github.io/",
   "name": "Khalid Saqr — Ideas across disciplines",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-08",
   "mentions": [
     {
       "@type": "ScholarlyArticle",
@@ -97,6 +97,26 @@
         "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
       "isbn": "9798199140843"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://knowdyn.github.io/VascuQuest/#software",
+      "name": "VascuQuest",
+      "url": "https://knowdyn.github.io/VascuQuest/",
+      "description": "Open-source Python software for in silico vascular research: virtual cardiovascular populations, mechanistic disease models, haemodynamics and reproducible scientific analysis.",
+      "softwareVersion": "1.0.0",
+      "applicationCategory": "Scientific research software",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://knowdyn.github.io/VascuQuest/#organization",
+        "name": "KNOWDYN",
+        "url": "https://knowdyn.com/"
+      },
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "releaseNotes": "https://github.com/KNOWDYN/VascuQuest/releases/tag/v1.0.0"
     }
   ],
   "about": {

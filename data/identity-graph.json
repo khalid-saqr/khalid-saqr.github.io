@@ -157,6 +157,19 @@
       "label": "Tohoku University historical faculty roster",
       "url": "https://www.ifs.tohoku.ac.jp/mito/eng/organization.html",
       "type": "institutional_record"
+    },
+    {
+      "id": "vascuquest",
+      "label": "VascuQuest",
+      "type": "research_system",
+      "url": "https://knowdyn.github.io/VascuQuest/",
+      "schema_id": "https://knowdyn.github.io/VascuQuest/#software"
+    },
+    {
+      "id": "vascuquest-graph",
+      "label": "VascuQuest public knowledge graph",
+      "type": "machine_file",
+      "url": "https://knowdyn.github.io/VascuQuest/knowledge-graph.jsonld"
     }
   ],
   "edges": [
@@ -295,7 +308,30 @@
       "target": "tohoku-roster",
       "relationship": "documented_by",
       "evidence_id": "institution-tohoku-roster"
+    },
+    {
+      "source": "khalid-saqr",
+      "target": "vascuquest",
+      "relationship": "author_of",
+      "source_record": "data/projects.json"
+    },
+    {
+      "source": "builder",
+      "target": "vascuquest",
+      "relationship": "has_project",
+      "source_record": "data/projects.json"
+    },
+    {
+      "source": "knowdyn",
+      "target": "vascuquest",
+      "relationship": "publisher_of",
+      "source_record": "data/projects.json"
+    },
+    {
+      "source": "vascuquest",
+      "target": "vascuquest-graph",
+      "relationship": "described_by"
     }
   ],
-  "lastUpdated": "2026-11-28"
+  "lastUpdated": "2026-12-08"
 }

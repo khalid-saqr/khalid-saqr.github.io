@@ -299,3 +299,8 @@ The answers distinguish published results, theoretical models and cross-domain a
 - [How does shear-thinning viscosity affect the energy cascade in carotid blood flow?](https://khalid-saqr.github.io/connections/#question-shear-thinning)
 - [Why can swirl improve mixing while increasing thermodynamic losses?](https://khalid-saqr.github.io/connections/#question-swirl-entropy)
 - [How much wind-turbine power can sandstorms reduce in a CFD–BEM neural-network model?](https://khalid-saqr.github.io/connections/#question-wind-loss)
+
+## Authored scientific software
+
+- [VascuQuest](https://knowdyn.github.io/VascuQuest/) — open-source Python research software authored by Khalid M. Saqr and published by KNOWDYN. Canonical software entity: https://knowdyn.github.io/VascuQuest/#software. Author entity: https://khalid-saqr.github.io/#khalid-saqr.
+- [Scientific guides](https://knowdyn.github.io/VascuQuest/documentation/), [software citation](https://knowdyn.github.io/VascuQuest/citation/) and [JSON-LD graph](https://knowdyn.github.io/VascuQuest/knowledge-graph.jsonld). The historical DOI identifies 0.1.0; use the official release URL for 1.0.0. Research software, not clinical decision software.
