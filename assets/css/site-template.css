@@ -809,3 +809,16 @@ body.edition .semantic-field[data-knowledge-map] .km-directory .km-record{width:
 body.edition .semantic-field[data-knowledge-map] .km-record:hover{border-color:var(--nav-active-edge)}
 body.edition .semantic-field[data-knowledge-map] .km-inspector-actions a{overflow-wrap:anywhere;max-width:100%}
 }
+
+@media screen{
+body.edition .semantic-field[data-knowledge-map]:fullscreen{
+ width:100%;height:100%;max-width:none;margin:0;padding:clamp(16px,3vw,40px);
+ background:var(--adaptive-paper);color:var(--ink);overflow:auto;overscroll-behavior:contain;
+ border:0;border-radius:0;
+}
+body.edition .semantic-field[data-knowledge-map]:fullscreen .semantic-heading,
+body.edition .semantic-field[data-knowledge-map]:fullscreen .semantic-interactive{
+ max-width:1240px;margin-inline:auto;
+}
+body.edition .semantic-field[data-knowledge-map]:fullscreen::backdrop{background:var(--adaptive-paper)}
+}
