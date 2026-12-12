@@ -683,3 +683,142 @@ html[lang=ar] body.edition :is(.article-head h1,.editorial-home-content .atlas-i
  body.edition .story-card .card-art svg,body.edition .atlas-orbit,body.edition .publication-figure{display:none!important}
  .editorial-home-shell,.editorial-home-content{display:block;width:100%;max-width:none}
 }
+
+/* Knowledge map: full-width, named relationship navigation. Scoped to the upgraded widget.
+   All data and scientific relationships originate in existing indexes. */
+@media screen {
+body.edition .semantic-field[data-knowledge-map]{
+ --km-canvas:#f5f9fa;--km-node:#fff;--km-node-border:#81979d;--km-node-title:#18282e;
+ --km-node-muted:#486068;--km-edge:#718e94;--km-hub:#e1eeed;--km-selected:#d6eae8;
+ --km-selected-edge:#135f62;--km-focus:#135f62;
+ container-type:inline-size; padding:clamp(12px,2vw,24px);border-radius:17px;min-width:0;
+}
+:root[data-appearance=dark] body.edition .semantic-field[data-knowledge-map]{
+ --km-canvas:#18252b;--km-node:#26363d;--km-node-border:#829ba3;--km-node-title:#eff5f7;
+ --km-node-muted:#becdd2;--km-edge:#789ca2;--km-hub:#31434b;--km-selected:#344d53;
+ --km-selected-edge:#a3e2d9;--km-focus:#a3e2d9;
+}
+@media(prefers-color-scheme:dark){
+ :root:not([data-appearance]) body.edition .semantic-field[data-knowledge-map],
+ :root[data-appearance=system] body.edition .semantic-field[data-knowledge-map]{
+ --km-canvas:#18252b;--km-node:#26363d;--km-node-border:#829ba3;--km-node-title:#eff5f7;
+ --km-node-muted:#becdd2;--km-edge:#789ca2;--km-hub:#31434b;--km-selected:#344d53;
+ --km-selected-edge:#a3e2d9;--km-focus:#a3e2d9;
+ }}
+body.edition .semantic-field[data-knowledge-map] .km-overview{display:grid;gap:12px;margin-block:20px 16px}
+body.edition .semantic-field[data-knowledge-map] .km-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+body.edition .semantic-field[data-knowledge-map] button{margin:0;min-height:44px;padding:8px 12px;border:1px solid var(--edge);border-radius:9px;background:var(--adaptive-surface);color:var(--ink);font:550 .85rem/1.4 var(--sans);cursor:pointer}
+body.edition .semantic-field[data-knowledge-map] button:not(:disabled):hover{background:var(--nav-hover)}
+body.edition .semantic-field[data-knowledge-map] button[aria-pressed=true]{background:var(--nav-active);border-color:var(--nav-active-edge);color:var(--ink)}
+body.edition .semantic-field[data-knowledge-map] button:disabled{opacity:.52;cursor:default}
+body.edition .semantic-field[data-knowledge-map] button:focus-visible,body.edition .semantic-field[data-knowledge-map] a:focus-visible,body.edition .semantic-field[data-knowledge-map] input:focus-visible{outline:2px solid var(--adaptive-link);outline-offset:3px}
+body.edition .semantic-field[data-knowledge-map] .km-count{display:grid;gap:3px;text-align:start;padding:12px;min-height:76px}
+body.edition .semantic-field[data-knowledge-map] .km-count strong{font:600 clamp(1.4rem,3vw,1.9rem)/1 var(--sans);font-variant-numeric:tabular-nums;color:var(--adaptive-link)}
+body.edition .semantic-field[data-knowledge-map] .km-count span,.km-summary,.km-status{font-size:.8rem;color:var(--muted)}
+body.edition .semantic-field[data-knowledge-map] .km-summary{padding:8px 12px;background:var(--adaptive-soft);border-radius:8px}
+body.edition .semantic-field[data-knowledge-map] .semantic-toolbar{margin:0 0 12px;gap:12px}
+body.edition .semantic-field[data-knowledge-map] .semantic-toolbar label,.km-search label{font:600 .84rem/1.4 var(--sans);color:var(--ink)}
+body.edition .semantic-field[data-knowledge-map] .km-search{position:relative;display:grid;gap:6px;margin-block:12px}
+body.edition .semantic-field[data-knowledge-map] input[type=search]{width:100%;min-width:0;min-height:44px;padding:10px 12px;border:1px solid var(--edge);border-radius:10px;color:var(--ink);background:var(--adaptive-surface);font:400 .9rem/1.4 var(--sans)}
+body.edition .semantic-field[data-knowledge-map] .km-search-results{position:relative;z-index:2;display:grid;gap:4px;border:1px solid var(--line);border-radius:12px;padding:8px;max-height:300px;overflow:auto;background:var(--adaptive-surface)}
+body.edition .semantic-field[data-knowledge-map] .km-search-results button,.km-record{display:grid;gap:4px;text-align:start}
+body.edition .semantic-field[data-knowledge-map] .km-search-results button span,.km-record span{font-size:.78rem;font-weight:400;color:var(--muted)}
+body.edition .semantic-field[data-knowledge-map] .km-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+body.edition .semantic-field[data-knowledge-map] .km-share{margin-inline-start:auto;font-size:.85rem}
+body.edition .semantic-field[data-knowledge-map] .km-status{margin:8px 0 12px;overflow-wrap:anywhere}
+body.edition .semantic-field[data-knowledge-map] .semantic-layout{display:block;overflow:visible;border:1px solid var(--material-divider);border-radius:14px;background:var(--adaptive-surface)}
+body.edition .semantic-field[data-knowledge-map] .semantic-map{display:flex;flex-direction:column;gap:12px;padding:clamp(10px,2vw,18px);border-radius:14px 14px 0 0;background:var(--adaptive-surface)}
+body.edition .semantic-field[data-knowledge-map] .semantic-map>div{display:block;padding:0}
+body.edition .semantic-field[data-knowledge-map] .semantic-map .km-graph-header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center}
+body.edition .semantic-field[data-knowledge-map] .km-graph-header h3{margin:0;font:650 1.25rem/1.3 var(--serif)}
+body.edition .semantic-field[data-knowledge-map] .km-graph-header p{grid-column:1;margin:0;font-size:.83rem;color:var(--muted)}
+body.edition .semantic-field[data-knowledge-map] .km-view-tools{grid-column:2;grid-row:1/3;display:flex;align-items:center;gap:4px}
+body.edition .semantic-field[data-knowledge-map] .km-view-tools button{min-width:44px}
+body.edition .semantic-field[data-knowledge-map] .km-zoom{font-size:.78rem;font-variant-numeric:tabular-nums;min-width:38px;text-align:center}
+body.edition .semantic-field[data-knowledge-map] .semantic-map .km-viewport{overflow:auto;border:1px solid var(--km-node-border);border-radius:12px;background:var(--km-canvas);overscroll-behavior-inline:contain}
+body.edition .semantic-field[data-knowledge-map] .km-viewport .km-graph{display:block;width:100%;min-width:700px;height:auto;aspect-ratio:auto;background:var(--km-canvas);border:0;border-radius:0;user-select:none;color-scheme:inherit}
+body.edition .semantic-field[data-knowledge-map] .km-graph text{font-family:var(--sans);stroke:none;paint-order:normal;fill:var(--km-node-title);font-size:14px;font-weight:600;pointer-events:none}
+body.edition .semantic-field[data-knowledge-map] .km-graph .km-node-type{fill:var(--km-node-muted);font-size:10px;font-weight:650;letter-spacing:.4px}
+body.edition .semantic-field[data-knowledge-map] .km-graph .km-node-meta{fill:var(--km-node-muted);font-size:11px;font-weight:500}
+body.edition .semantic-field[data-knowledge-map] .km-graph .km-edge{stroke:var(--km-edge);opacity:.82}
+body.edition .semantic-field[data-knowledge-map] .km-node{cursor:pointer;outline:none}
+body.edition .semantic-field[data-knowledge-map] .km-node-box{fill:var(--km-node);stroke:var(--km-node-border);stroke-width:1.25}
+body.edition .semantic-field[data-knowledge-map] .km-hub .km-node-box{fill:var(--km-hub);stroke:var(--km-selected-edge);stroke-width:2}
+body.edition .semantic-field[data-knowledge-map] .km-node[aria-pressed=true] .km-node-box,.km-node:hover .km-node-box{fill:var(--km-selected);stroke:var(--km-selected-edge);stroke-width:2.5}
+body.edition .semantic-field[data-knowledge-map] .km-node:focus-visible .km-node-box{stroke:var(--km-focus);stroke-width:3.5;stroke-dasharray:5 3}
+body.edition .semantic-field[data-knowledge-map] .km-dragging{cursor:grabbing}
+body.edition .semantic-field[data-knowledge-map] .semantic-map .km-legend{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;color:var(--muted);font-size:.78rem}
+body.edition .semantic-field[data-knowledge-map] .km-legend button{margin-inline-start:auto}
+body.edition .semantic-field[data-knowledge-map] .semantic-map .km-directory{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:14px}
+body.edition .semantic-field[data-knowledge-map] .km-directory-title,.km-pagination{display:flex;align-items:center;justify-content:space-between;gap:8px}
+body.edition .semantic-field[data-knowledge-map] .km-directory-title h4{margin:0;font-size:.95rem}
+body.edition .semantic-field[data-knowledge-map] .km-directory-title span,.km-pagination span{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+body.edition .semantic-field[data-knowledge-map] .semantic-map .atlas-record-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;max-height:none;overflow:visible;margin:0;padding:0;border:0}
+body.edition .semantic-field[data-knowledge-map] .atlas-record-buttons .km-record{display:grid;gap:4px;min-height:64px;padding:10px;border:1px solid var(--line);border-radius:9px;background:var(--adaptive-surface);color:var(--ink);text-align:start}
+body.edition .semantic-field[data-knowledge-map] .atlas-record-buttons .km-record[aria-pressed=true]{background:var(--nav-active);border-color:var(--nav-active-edge)}
+body.edition .semantic-field[data-knowledge-map] .km-record strong{font-weight:600;font-size:.85rem}
+body.edition .semantic-field[data-knowledge-map] .semantic-inspector{display:block;padding:clamp(14px,2.2vw,24px);border:0;border-top:1px solid var(--line);border-radius:0 0 14px 14px;background:var(--adaptive-paper)}
+body.edition .semantic-field[data-knowledge-map] .semantic-inspector .km-eyebrow{font-size:.75rem;font-weight:650;color:var(--adaptive-link);margin:0 0 4px;text-transform:uppercase;letter-spacing:.04em}
+body.edition .semantic-field[data-knowledge-map] .semantic-inspector h3{font:650 clamp(1.3rem,2.3vw,1.75rem)/1.3 var(--serif);margin:0 0 12px;overflow-wrap:anywhere}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-block:12px}
+body.edition .semantic-field[data-knowledge-map] .km-primary-link{display:inline-flex;min-height:44px;align-items:center;padding:8px 14px;background:var(--adaptive-button);color:var(--adaptive-button-text);border-radius:999px;text-decoration:none;font-weight:600;font-size:.85rem}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-section{border-top:1px solid var(--line);margin-top:16px;padding-top:12px}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-section h4{margin:0 0 8px;font-size:.95rem}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-entry{padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-entry:last-child{border-bottom:0}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-entry button{min-height:44px;text-align:start;padding:8px 0;border:0;background:transparent;text-decoration:underline;text-underline-offset:3px;color:var(--adaptive-link);font-weight:600}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-entry p{font-size:.8rem;margin:3px 0}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-entry details{border:0;margin:4px 0;padding:0}
+body.edition .semantic-field[data-knowledge-map] .km-shared-record{display:block;font-size:.82rem;padding:5px 0}
+@container(max-width:550px){
+ body.edition .semantic-field[data-knowledge-map] .km-count{padding:8px;min-height:65px}
+ body.edition .semantic-field[data-knowledge-map] .km-count span{font-size:.72rem}
+ body.edition .semantic-field[data-knowledge-map] .semantic-map .km-graph-header{grid-template-columns:minmax(0,1fr)}
+ body.edition .semantic-field[data-knowledge-map] .km-view-tools{grid-column:1;grid-row:auto}
+ body.edition .semantic-field[data-knowledge-map] .semantic-map .atlas-record-buttons{grid-template-columns:minmax(0,1fr)}
+ body.edition .semantic-field[data-knowledge-map] .km-share{margin-inline-start:0}
+}
+@media(forced-colors:active){body.edition .semantic-field[data-knowledge-map] .km-node-box{fill:Canvas;stroke:CanvasText}body.edition .semantic-field[data-knowledge-map] .km-graph text{fill:CanvasText}body.edition .semantic-field[data-knowledge-map] .km-node[aria-pressed=true] .km-node-box{stroke:Highlight;stroke-width:4}}
+}
+
+
+/* Named atlas: evidence inspector beside the directory, below the entire canvas. */
+@media screen{
+body.edition .semantic-field[data-knowledge-map] .semantic-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:"canvas canvas" "directory inspector";align-items:start}
+body.edition .semantic-field[data-knowledge-map] .semantic-map{grid-area:canvas}
+body.edition .semantic-field[data-knowledge-map] .semantic-layout>.km-directory{grid-area:directory;display:grid;gap:10px;padding:16px;border-top:1px solid var(--line);min-width:0}
+body.edition .semantic-field[data-knowledge-map] .semantic-inspector{grid-area:inspector;border-inline-start:1px solid var(--line);border-radius:0 0 14px 0;min-width:0}
+body.edition .semantic-field[data-knowledge-map] .atlas-record-buttons{display:grid;grid-template-columns:1fr;gap:6px;max-height:none;overflow:visible;padding:0;margin:0;border:0}
+body.edition .semantic-field[data-knowledge-map] .km-viewport .km-graph{min-width:0}
+body.edition .semantic-field[data-knowledge-map] .km-arrow{fill:var(--km-edge)}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-section{max-width:100%}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-entry details[open]{max-height:260px;overflow:auto;overscroll-behavior:contain}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-entry details summary{position:sticky;top:0;background:var(--adaptive-paper)}
+body.edition .semantic-field[data-knowledge-map] .km-viewport.km-dragging{touch-action:none}
+@container(max-width:620px){
+body.edition .semantic-field[data-knowledge-map] .semantic-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"canvas" "inspector" "directory"}
+body.edition .semantic-field[data-knowledge-map] .semantic-inspector{border-inline-start:0;border-radius:0}
+body.edition .semantic-field[data-knowledge-map] .semantic-layout>.km-directory{padding:12px}
+}
+}
+
+@media screen{
+body.edition .semantic-field[data-knowledge-map] .km-index-label,body.edition .semantic-field[data-knowledge-map] .km-search-count{font-size:.78rem;color:var(--muted);margin:0}
+body.edition .semantic-field[data-knowledge-map] .km-viewport:focus-visible{outline:2px solid var(--adaptive-link);outline-offset:3px}
+body.edition .semantic-field[data-knowledge-map] .km-directory .km-record{width:100%;text-align:start;min-width:0;overflow-wrap:anywhere}
+body.edition .semantic-field[data-knowledge-map] .km-record:hover{border-color:var(--nav-active-edge)}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-actions a{overflow-wrap:anywhere;max-width:100%}
+}
+
+@media screen{
+body.edition .semantic-field[data-knowledge-map]:fullscreen{
+ width:100%;height:100%;max-width:none;margin:0;padding:clamp(16px,3vw,40px);
+ background:var(--adaptive-paper);color:var(--ink);overflow:auto;overscroll-behavior:contain;
+ border:0;border-radius:0;
+}
+body.edition .semantic-field[data-knowledge-map]:fullscreen .semantic-heading,
+body.edition .semantic-field[data-knowledge-map]:fullscreen .semantic-interactive{
+ max-width:1240px;margin-inline:auto;
+}
+body.edition .semantic-field[data-knowledge-map]:fullscreen::backdrop{background:var(--adaptive-paper)}
+}
