@@ -1,3 +1,5 @@
+@import url("./site-template.css");
+@layer existing-layout {
 @font-face{font-family:"Inter";src:url("../fonts/inter.ttf") format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
 @font-face{font-family:"STIX Two Text";src:url("../fonts/stix-text.ttf") format("truetype");font-weight:400 700;font-style:normal;font-display:swap}
 @font-face{font-family:"STIX Two Text";src:url("../fonts/stix-text-italic.ttf") format("truetype");font-weight:400 700;font-style:italic;font-display:swap}
@@ -367,3 +369,5 @@ html[lang=ar] body.edition :is(header.site-header.site-shell[data-shell] .wordma
 }
 @media(forced-colors:active){html body.edition header.site-header.site-shell[data-shell]{border-image:none;border-bottom:2px solid CanvasText}}
 @media print{html body.edition header.site-header.site-shell[data-shell],html body.edition footer.site-footer.site-shell[data-shell]{background:#fff;color:#111;border-color:#aaa;border-image:none}html body.edition footer.site-footer.site-shell[data-shell] :is(a,p,.footer-name,.shell-heading){color:#111!important}html body.edition header.site-header.site-shell[data-shell] .appearance-control{display:none}}
+
+}

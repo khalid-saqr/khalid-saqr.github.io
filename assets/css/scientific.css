@@ -1,3 +1,4 @@
+@layer existing-layout {
 /* Scientific reading and exploration */
 :root{--scientific-paper:#f5f5f2;--scientific-ink:#17191c;--scientific-blue:#1746a2;--scientific-muted:#525b66;--scientific-line:#d0d4d9}
 body.edition.scientific-home,body.edition.scientific-guide,body.edition.scientific-observatory{--paper:var(--scientific-paper);--ink:var(--scientific-ink);--teal:var(--scientific-blue);--muted:var(--scientific-muted);--line:var(--scientific-line);--accent:var(--scientific-blue);--dark:#101318;--sans:"Inter",Arial,sans-serif;--serif:"STIX Two Text",Georgia,serif;background:var(--paper);color:var(--ink)}
@@ -140,3 +141,5 @@ html body.edition .semantic-search-panel{background:var(--white);color:var(--ink
 html body.edition .intelligence-jump a{color:var(--teal)}
 html body.edition .semantic-map .atlas-map-controls button{border-radius:var(--brand-radius)}
 html[lang=ar] body.edition .semantic-heading h2{letter-spacing:0;line-height:1.45}
+
+}
