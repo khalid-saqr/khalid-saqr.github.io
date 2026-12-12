@@ -1,0 +1,5 @@
+# Pass 2 — universal presentation migration
+The baseline's 215 canonical HTML files and all application JavaScript, data, graphs, identity assets, metadata, links, and content remain byte-identical. No new public route.
+The shared foundations and component rules are imported through editorial.css (and main.css compatibility). The ten original stylesheets retain structural rules in one explicit legacy cascade layer. The unlayered component contract owns geometry, material surfaces, UI controls and canonical shell; obsolete spectral brand token block is removed. Selected legacy presentation literals are reconciled, excluding scientific SVG and data mark selectors. No graph coordinates, chart data encodings or JS hooks are changed.
+The existing static header retains all destinations and link ordering, with a compact tactile material treatment. Original document order, responsive structural grid, reading and analytical roles remain. No new visual motif or content.
+The legacy structural layer is retained deliberately until regression checks prove safe deletion; it is not a claim that all old selectors are removed.
