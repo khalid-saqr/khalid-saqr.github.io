@@ -28,7 +28,7 @@ const relation=e=>e.relation==="bibliographicCoupling"?L("Shared references","م
 const nameCount=(q,p)=>ar?p+" بحث · "+q+" صلة":p+" paper"+(p===1?"":"s")+" · "+q+" guide"+(q===1?"":"s");
 const meta=(x,k)=>{if(k==="topic"){const m=memberships.get(x.slug);return nameCount(m.q.length,m.p.length)}if(k==="paper"){const b=bib.get(x.id);return [x.year,b?.venue].filter(Boolean).join(" · ")}return (ar?x.arDescription:x.description)||""};
 const searchRecords=Object.entries(records).flatMap(([k,rows])=>rows.map(x=>({k,x,hay:norm([title(x,k),x.en,x.ar,x.title,x.doi,x.year,x.description,x.arDescription,bib.get(x.id)?.venue,...(x.topics||[]).map(s=>bt.get(s)?.en||s)].filter(Boolean).join(" "))})));
-const params=new URLSearchParams(location.search),PAGE=8;
+const params=new URLSearchParams(location.search);
 for(const [instance,host] of hosts.entries()){
  const controls=host.querySelector(".semantic-interactive"),topic=host.querySelector("[data-field-topic]"),scale=host.querySelector("[data-field-scale]"),map=host.querySelector("[data-field-map]"),inspector=host.querySelector("[data-field-inspector]"),list=host.querySelector("[data-field-list]"),method=host.querySelector(".semantic-method");
  if(!controls||!topic||!scale||!map||!inspector||!list||!method)continue;
@@ -36,7 +36,7 @@ for(const [instance,host] of hosts.entries()){
  for(const t of ts){const o=el("option",label(t));o.value=t.slug;topic.append(o)}
  topic.value=bt.has(params.get("topic"))?params.get("topic"):bt.has(host.dataset.topic)?host.dataset.topic:initial?.topics[0]||ts[0].slug;
  if(modeKind[params.get("view")])scale.value=params.get("view");
- let state={topic:topic.value,mode:scale.value,record:null,page:0,all:false},history=[],filter="",zoom=1,pan={x:0,y:0},lastFocus=null;
+ let compact=host.clientWidth<690,pageSize=compact?4:8;let state={topic:topic.value,mode:scale.value,record:null,page:0,all:false,network:false},history=[],filter="",zoom=1,pan={x:0,y:0},lastFocus=null;
  const initialRecord=params.get("record");if(initialRecord&&lookup[modeKind[state.mode]].has(initialRecord)){const r=lookup[modeKind[state.mode]].get(initialRecord);if(state.mode==="topics"||r.topics.includes(state.topic))state.record=initialRecord}
  const toolbar=host.querySelector(".semantic-toolbar");
  const overview=el("div",undefined,"km-overview"),counts=el("div",undefined,"km-counts");
@@ -51,7 +51,7 @@ for(const [instance,host] of hosts.entries()){
  const fit=button(L("Fit","ملاءمة"),()=>{resetView();setView()});const minus=button("−",()=>changeZoom(-.25));minus.setAttribute("aria-label",L("Zoom out","تصغير"));const plus=button("+",()=>changeZoom(.25));plus.setAttribute("aria-label",L("Zoom in","تكبير"));const zoomLabel=el("span","100%","km-zoom");viewTools.append(minus,zoomLabel,plus,fit);graphHeader.append(graphTitle,graphSub,viewTools);
  const viewport=el("div",undefined,"km-viewport");viewport.setAttribute("aria-label",L("Relationship map, drag empty space to pan","خريطة العلاقات، اسحب المساحة الفارغة للتحريك"));const legend=el("div",undefined,"km-legend");const directory=el("div",undefined,"km-directory");const dirTitle=el("div",undefined,"km-directory-title"),dirLabel=el("h4"),dirStatus=el("span");dirStatus.setAttribute("role","status");dirTitle.append(dirLabel,dirStatus);
  const dirFilter=el("input");dirFilter.type="search";dirFilter.placeholder=L("Filter this view…","تصفية هذا العرض…");dirFilter.setAttribute("aria-label",L("Filter this view","تصفية هذا العرض"));const buttons=el("div",undefined,"atlas-record-buttons");const pagination=el("div",undefined,"km-pagination");const prevPage=button(L("Previous","السابق"),()=>changePage(-1));const pageLabel=el("span");const nextPage=button(L("Next","التالي"),()=>changePage(1));pagination.append(prevPage,pageLabel,nextPage);directory.append(dirTitle,dirFilter,buttons,pagination);
- map.replaceChildren(graphHeader,viewport,legend,directory);
+ map.replaceChildren(graphHeader,viewport,legend);map.parentElement.append(directory);
  const status=el("p",undefined,"km-status");status.setAttribute("role","status");actions.after(status);
  let graph=null,W=960,H=440,nodeRefs=new Map();
  function resetView(){zoom=1;pan={x:0,y:0}}
@@ -61,18 +61,22 @@ for(const [instance,host] of hosts.entries()){
  viewport.addEventListener("pointermove",e=>{if(!drag||e.pointerId!==drag.id)return;const r=graph.getBoundingClientRect();pan={x:drag.px-(e.clientX-drag.x)*W/(r.width*zoom),y:drag.py-(e.clientY-drag.y)*H/(r.height*zoom)};setView()});
  for(const event of ["pointerup","pointercancel","lostpointercapture"])viewport.addEventListener(event,()=>{drag=null;viewport.classList.remove("km-dragging")});
  viewport.addEventListener("wheel",e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();changeZoom(e.deltaY<0?.25:-.25)},{passive:false});
- function navigate(patch,opt={}){history.push({...state});if(history.length>50)history.shift();state={...state,...patch};filter="";dirFilter.value="";resetView();render();if(opt.focus==="mode")scale.focus();else if(opt.focus==="inspector")inspector.querySelector("h3")?.focus({preventScroll:true})}
- function currentItems(){const k=modeKind[state.mode],m=memberships.get(state.topic);
+ function navigate(patch,opt={}){history.push({...state});if(history.length>50)history.shift();state={...state,network:false,...patch};filter="";dirFilter.value="";resetView();render();if(opt.focus==="mode")scale.focus();else if(opt.focus==="inspector")focusDetails()}
+ function focusDetails(){inspector.querySelector("h3")?.focus({preventScroll:true});inspector.scrollIntoView({block:"nearest",behavior:"instant"})}
+ function networkEdges(a,b){return (byEdge.get(a)||[]).filter(e=>(e.sourcePublicationId===a&&e.targetPublicationId===b)||(e.targetPublicationId===a&&e.sourcePublicationId===b))}
+ function networkLabel(a,b){const ee=networkEdges(a,b);return [...new Set(ee.map(e=>e.relation==="bibliographicCoupling"?L("Shared references","مراجع مشتركة"):e.sourcePublicationId===a?L("Outgoing citation","استشهاد صادر"):L("Incoming citation","استشهاد وارد")))].join(" · ")}
+ function trace(x){const t=x.topics.includes(state.topic)?state.topic:x.topics.find(v=>bt.has(v));if(!t)return;navigate({topic:t,mode:"papers",record:x.id,page:0,all:false,network:true},{focus:"inspector"})}
+ function currentItems(){const k=modeKind[state.mode],m=memberships.get(state.topic);if(state.network){const a=state.record;return [...new Set((byEdge.get(a)||[]).map(e=>e.sourcePublicationId===a?e.targetPublicationId:e.sourcePublicationId))].filter(id=>id!==a&&bp.has(id)).map(id=>bp.get(id)).sort((a,b)=>b.year-a.year||a.title.localeCompare(b.title))}
   if(k==="topic")return state.all?[...ts].sort((a,b)=>a.slug===state.topic?-1:b.slug===state.topic?1:label(a).localeCompare(label(b))):neighbors.get(state.topic).map(v=>v.x);
   return k==="question"?m.q:[...m.p].sort((a,b)=>b.year-a.year||a.title.localeCompare(b.title));
  }
  function filteredItems(){const k=modeKind[state.mode];return currentItems().filter(x=>!filter||norm([title(x,k),meta(x,k),x.doi].filter(Boolean).join(" ")).includes(filter))}
  function changePage(d){state.page=Math.max(0,state.page+d);resetView();render();(d>0?nextPage:prevPage).focus()}
  function openRecord(k,x){if(k==="topic"){navigate({topic:x.slug,mode:"topics",record:null,page:0,all:false},{focus:"inspector"});return}
-  const t=x.topics.includes(state.topic)?state.topic:x.topics.find(s=>bt.has(s));if(!t)return;const mode=k==="question"?"questions":"papers",m=memberships.get(t),items=k==="question"?m.q:[...m.p].sort((a,b)=>b.year-a.year||a.title.localeCompare(b.title));navigate({topic:t,mode,record:key(x,k),page:Math.max(0,Math.floor(items.indexOf(x)/PAGE)),all:false},{focus:"inspector"})
+  const t=x.topics.includes(state.topic)?state.topic:x.topics.find(s=>bt.has(s));if(!t)return;const mode=k==="question"?"questions":"papers",m=memberships.get(t),items=k==="question"?m.q:[...m.p].sort((a,b)=>b.year-a.year||a.title.localeCompare(b.title));navigate({topic:t,mode,record:key(x,k),page:Math.max(0,Math.floor(items.indexOf(x)/pageSize)),all:false},{focus:"inspector"})
  }
- function selectRecord(x,k){if(k==="topic"&&x.slug!==state.topic){openRecord(k,x);return}state.record=key(x,k);updateSelection();show(x,k);updateShare()}
- function updateShare(){const u=new URL(location.href);u.searchParams.set("topic",state.topic);u.searchParams.set("view",state.mode);if(state.record)u.searchParams.set("record",state.record);else u.searchParams.delete("record");if(state.all)u.searchParams.set("scope","all");else u.searchParams.delete("scope");share.href=u.pathname+u.search}
+ function selectRecord(x,k){if(state.network&&k==="paper"){trace(x);return}if(k==="topic"&&x.slug!==state.topic){openRecord(k,x);return}state.record=key(x,k);updateSelection();show(x,k);updateShare();focusDetails()}
+ function updateShare(){const u=new URL(location.href);u.searchParams.set("topic",state.topic);u.searchParams.set("view",state.mode);if(state.record)u.searchParams.set("record",state.record);else u.searchParams.delete("record");if(state.all)u.searchParams.set("scope","all");else u.searchParams.delete("scope");if(state.network)u.searchParams.set("network","1");else u.searchParams.delete("network");share.href=u.pathname+u.search}
  function updateSelection(){for(const [id,refs] of nodeRefs){const on=id===(state.record||"topic:"+state.topic);for(const v of refs)v.setAttribute("aria-pressed",String(on))}}
  function section(name){const s=el("section",undefined,"km-inspector-section");s.append(el("h4",name));inspector.append(s);return s}
  function entry(parent,name,detail,action,destination){const row=el("div",undefined,"km-inspector-entry");const a=action?button(name,action):link(name,destination);row.append(a);if(detail)row.append(el("p",detail));parent.append(row);return row}
@@ -87,8 +91,8 @@ for(const [instance,host] of hosts.entries()){
   if(k==="question"){inspector.append(el("p",ar?x.arDescription:x.description));const b=bs.get(x.key);if(b){const p=el("p",b.relationship,"km-inspector-meta");p.lang="en";inspector.append(p);const s=section(L("Scope and limitations","النطاق والحدود"));const lim=el("p",b.limitations);lim.lang="en";s.append(lim)}
    const s=section(L("Supporting sources","المصادر الداعمة"));for(const e of x.evidence)entry(s,e.title,e.type,null,e.url);
   }
-  if(k==="paper"){const b=bib.get(x.id);inspector.append(el("p",[x.year,b?.venue].filter(Boolean).join(" · "),"km-inspector-meta"));if(b?.authors?.length)inspector.append(el("p",b.authors.join("; ")));if(x.doi)primary.append(link("DOI "+x.doi,"https://doi.org/"+x.doi));const s=section(L("Recorded citation and reference relationships","علاقات الاستشهاد والمراجع المسجلة"));s.append(el("p",L("Conservative title/year or DOI matches and shared references; not a comprehensive citation index.","مطابقات محافظة للعناوين والسنوات أو معرفات DOI ومراجع مشتركة؛ ليست فهرس استشهادات شاملاً.")));
-   const edges=byEdge.get(x.id)||[];for(const e of edges){const outgoing=e.sourcePublicationId===x.id,other=bp.get(outgoing?e.targetPublicationId:e.sourcePublicationId),dest=outgoing?e.target:e.source,external=ext.get(String(dest).replace(/^https?:\/\/doi\.org\//,""));const direction=e.relation==="bibliographicCoupling"?"":outgoing?L(" · outgoing"," · صادر"):L(" · incoming"," · وارد");entry(s,other?.title||external?.title||dest,relation(e)+direction,other?()=>openRecord("paper",other):null,other?.url||dest)}
+  if(k==="paper"){const b=bib.get(x.id);inspector.append(el("p",[x.year,b?.venue].filter(Boolean).join(" · "),"km-inspector-meta"));if(b?.authors?.length)inspector.append(el("p",b.authors.join("; ")));if(x.doi)primary.append(link("DOI "+x.doi,"https://doi.org/"+x.doi));const canTrace=(byEdge.get(x.id)||[]).some(e=>bp.has(e.sourcePublicationId===x.id?e.targetPublicationId:e.sourcePublicationId));if(!state.network){const tr=button(L("Trace citation network","تتبع شبكة الاستشهادات"),()=>trace(x));tr.disabled=!canTrace;primary.append(tr)}else primary.append(button(L("Return to subject evidence","العودة إلى أدلة الموضوع"),()=>openRecord("paper",x)));const s=section(L("Recorded citation and reference relationships","علاقات الاستشهاد والمراجع المسجلة"));s.append(el("p",L("Conservative title/year or DOI matches and shared references; not a comprehensive citation index.","مطابقات محافظة للعناوين والسنوات أو معرفات DOI ومراجع مشتركة؛ ليست فهرس استشهادات شاملاً.")));
+   const edges=byEdge.get(x.id)||[];for(const e of edges){const outgoing=e.sourcePublicationId===x.id,other=bp.get(outgoing?e.targetPublicationId:e.sourcePublicationId),dest=outgoing?e.target:e.source,external=ext.get(String(dest).replace(/^https?:\/\/doi\.org\//,""));const direction=e.relation==="bibliographicCoupling"?"":outgoing?L(" · outgoing"," · صادر"):L(" · incoming"," · وارد");entry(s,other?.title||external?.title||dest,relation(e)+direction,other?()=>state.network?trace(other):openRecord("paper",other):null,other?.url||dest)}
    if(!edges.length)s.append(el("p",L("No relationship recorded in this index.","لا علاقة مسجلة في هذا الفهرس.")));
   }
   if(k!=="topic"){const s=section(L("Indexed subjects","الموضوعات المفهرسة"));for(const slug of x.topics){const t=bt.get(slug);if(t)entry(s,label(t),null,()=>openRecord("topic",t))}}
@@ -96,23 +100,33 @@ for(const [instance,host] of hosts.entries()){
  }
  function lines(text,max=24,limit=3){const out=[];let line="";for(const w of String(text).split(/\s+/)){if(line&&line.length+w.length+1>max){out.push(line);line=w}else line+=(line?" ":"")+w}if(line)out.push(line);if(out.length>limit){out.length=limit;out[limit-1]=out[limit-1].replace(/…$/,"")+"…"}return out}
  function addRef(id,g){if(!nodeRefs.has(id))nodeRefs.set(id,[]);nodeRefs.get(id).push(g)}
- function graphNode(x,k,pos,isHub=false,detail=""){const id=isHub?"topic:"+x.slug:key(x,k),name=title(x,k),g=svg("g",{role:"button",tabindex:0,"aria-label":name+(detail?", "+detail:""),"aria-pressed":"false","data-node-key":key(x,k),class:"km-node"+(isHub?" km-hub":"")});const width=isHub?254:242,height=isHub?116:88;
+ function graphNode(x,k,pos,isHub=false,detail=""){const id=isHub&&k==="topic"?"topic:"+x.slug:key(x,k),name=title(x,k),g=svg("g",{role:"button",tabindex:0,"aria-label":name+(detail?", "+detail:""),"aria-pressed":"false","data-node-key":key(x,k),class:"km-node"+(isHub?" km-hub":"")});const width=isHub?254:242,height=isHub?116:88;
   g.append(svg("title",{},name+(detail?" — "+detail:"")),svg("rect",{x:pos.x-width/2,y:pos.y-height/2,width,height,rx:12,class:"km-node-box"}));
-  const type=svg("text",{x:pos.x,y:pos.y-height/2+16,"text-anchor":"middle",class:"km-node-type"},isHub?L("FOCUS SUBJECT","الموضوع المحوري"):kindName(k));g.append(type);
+  const type=svg("text",{x:pos.x,y:pos.y-height/2+16,"text-anchor":"middle",class:"km-node-type"},isHub?(k==="paper"?L("FOCUS PUBLICATION","البحث المحوري"):L("FOCUS SUBJECT","الموضوع المحوري")):kindName(k));g.append(type);
   const ll=lines(name,isHub?25:28,isHub?3:2),start=pos.y-(ll.length-1)*9+(isHub?-2:-1);
   const t=svg("text",{x:pos.x,y:start,"text-anchor":"middle",class:"km-node-title",direction:ar&&k!=="paper"?"rtl":"ltr"});ll.forEach((v,i)=>t.append(svg("tspan",{x:pos.x,dy:i?18:0},v)));g.append(t);
-  const note=isHub?meta(x,"topic"):detail|| (k==="paper"?String(x.year):"");if(note)g.append(svg("text",{x:pos.x,y:pos.y+height/2-12,"text-anchor":"middle",class:"km-node-meta"},note));
-  const choose=()=>{if(isHub){state.record=null;show(x,"topic");updateSelection();updateShare()}else selectRecord(x,k)};g.addEventListener("click",choose);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();choose()}});
+  const note=isHub?(k==="paper"?String(x.year):meta(x,"topic")):detail|| (k==="paper"?String(x.year):"");if(note)g.append(svg("text",{x:pos.x,y:pos.y+height/2-12,"text-anchor":"middle",class:"km-node-meta"},note));
+  const choose=()=>{if(isHub){state.record=k==="paper"?x.id:null;show(x,k);updateSelection();updateShare();focusDetails()}else selectRecord(x,k)};g.addEventListener("click",choose);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();choose()}});
   addRef(id,g);return g
  }
- function draw(t,k,visible){nodeRefs=new Map();const half=Math.ceil(visible.length/2),rows=Math.max(1,half,visible.length-half);H=Math.max(350,rows*104+48);W=960;
+ function draw(t,k,visible){nodeRefs=new Map();const half=Math.ceil(visible.length/2),rows=Math.max(1,half,visible.length-half);
+  W=compact?340:960;H=compact?Math.max(200,174+visible.length*104):Math.max(350,rows*104+48);
   graph=svg("svg",{viewBox:"0 0 "+W+" "+H,role:"group","aria-label":L("Named scientific relationship map","خريطة العلاقات العلمية المسماة"),"data-atlas-scale":state.mode,class:"km-graph"});
-  const center={x:480,y:H/2};const points=visible.map((x,i)=>({x:i<half?143:817,y:((i<half?i:i-half)+.5)*104+(H-rows*104)/2}));
-  const edges=svg("g",{"aria-hidden":"true",class:"km-edges"});visible.forEach((x,i)=>{const p=points[i],s=k==="topic"?shared(t.slug,x.slug):null;if(k==="topic"&&!s.n)return;
-    const left=p.x<center.x,from=center.x+(left?-127:127),to=p.x+(left?121:-121);edges.append(svg("path",{d:"M"+from+" "+center.y+" C"+(from+(left?-34:34))+" "+center.y+" "+(to+(left?34:-34))+" "+p.y+" "+to+" "+p.y,fill:"none",class:"km-edge","stroke-width":k==="topic"?1.2+3*s.score:1.5}));
+  const center=compact?{x:180,y:70}:{x:480,y:H/2};
+  const points=visible.map((x,i)=>compact?{x:196,y:174+i*104}:{x:i<half?143:817,y:((i<half?i:i-half)+.5)*104+(H-rows*104)/2});
+  const hub=state.network?bp.get(state.record):t,hk=state.network?"paper":"topic";
+  const edges=svg("g",{"aria-hidden":"true",class:"km-edges"});
+  const defs=svg("defs"),markerId="km-arrow-"+instance;
+  const marker=svg("marker",{id:markerId,viewBox:"0 0 10 10",refX:9,refY:5,markerWidth:6,markerHeight:6,orient:"auto-start-reverse"});marker.append(svg("path",{d:"M0 0L10 5L0 10Z",class:"km-arrow"}));defs.append(marker);graph.append(defs);
+  visible.forEach((x,i)=>{const p=points[i],s=k==="topic"?shared(t.slug,x.slug):null;if(k==="topic"&&!s.n)return;
+   const left=p.x<center.x,from=center.x+(left?-127:127),to=p.x+(left?121:-121);
+   const d=compact?"M53 "+center.y+" H18 V"+p.y+" H75":"M"+from+" "+center.y+" C"+(from+(left?-34:34))+" "+center.y+" "+(to+(left?34:-34))+" "+p.y+" "+to+" "+p.y;
+   const attrs={d,fill:"none",class:"km-edge","stroke-width":k==="topic"?1.2+3*s.score:1.5};
+   if(state.network){const ee=networkEdges(hub.id,x.id),out=ee.some(e=>e.relation!=="bibliographicCoupling"&&e.sourcePublicationId===hub.id),inc=ee.some(e=>e.relation!=="bibliographicCoupling"&&e.targetPublicationId===hub.id);if(out)attrs["marker-end"]="url(#"+markerId+")";if(inc)attrs["marker-start"]="url(#"+markerId+")";if(!out&&!inc)attrs["stroke-dasharray"]="5 5";attrs["stroke-width"]=2}
+   const edge=svg("path",attrs);if(state.network)edge.append(svg("title",{},networkLabel(hub.id,x.id)));edges.append(edge);
   });graph.append(edges);
-  const hubs=graphNode(t,"topic",center,true);graph.append(hubs);
-  visible.forEach((x,i)=>{const s=k==="topic"?shared(t.slug,x.slug):null;graph.append(graphNode(x,k,points[i],false,k==="topic"?nameCount(s.q.length,s.p.length):k==="paper"?String(x.year):""))});
+  graph.append(graphNode(hub,hk,center,true));
+  visible.forEach((x,i)=>{const s=k==="topic"?shared(t.slug,x.slug):null;graph.append(graphNode(x,k,points[i],false,state.network?networkLabel(hub.id,x.id):k==="topic"?nameCount(s.q.length,s.p.length):k==="paper"?String(x.year):""))});
   viewport.replaceChildren(graph);setView()
  }
  function render(){
@@ -120,26 +134,28 @@ for(const [instance,host] of hosts.entries()){
   const t=bt.get(state.topic),k=modeKind[state.mode],m=memberships.get(t.slug);
   summary.textContent=label(t)+" · "+nameCount(m.q.length,m.p.length);
   for(const b of counts.querySelectorAll("button"))b.setAttribute("aria-pressed",String(b.dataset.mode===k));
-  const raw=filteredItems(),items=k==="topic"?raw.filter(x=>x.slug!==t.slug):raw;const maxPage=Math.max(0,Math.ceil(items.length/PAGE)-1);state.page=Math.min(state.page,maxPage);const start=state.page*PAGE,visible=items.slice(start,start+PAGE);
-  graphTitle.textContent=k==="topic"?L("Subject relationships","علاقات الموضوعات"):k==="question"?L("Research connections","الصلات البحثية"):L("Publication evidence","الأدلة البحثية");
-  graphSub.textContent=k==="topic"?L("Select a named subject to follow its evidence.","اختر موضوعاً باسمه لتتبع أدلته."):L("Select a record to examine its sources and context.","اختر سجلاً لفحص مصادره وسياقه.");
+  const raw=filteredItems(),items=k==="topic"?raw.filter(x=>x.slug!==t.slug):raw;const maxPage=Math.max(0,Math.ceil(items.length/pageSize)-1);state.page=Math.min(state.page,maxPage);const start=state.page*pageSize,visible=items.slice(start,start+pageSize);
+  graphTitle.textContent=state.network?L("Publication citation network","شبكة استشهادات البحث"):k==="topic"?L("Subject relationships","علاقات الموضوعات"):k==="question"?L("Research connections","الصلات البحثية"):L("Publication evidence","الأدلة البحثية");
+  graphSub.textContent=state.network?L("Follow a linked publication to trace its own recorded relationships.","اتبع بحثاً مرتبطاً لتتبع علاقاته المسجلة."):k==="topic"?L("Select a named subject to follow its evidence.","اختر موضوعاً باسمه لتتبع أدلته."):L("Select a record to examine its sources and context.","اختر سجلاً لفحص مصادره وسياقه.");
   draw(t,k,visible);
   legend.replaceChildren(el("span",L("● Focus subject","● الموضوع المحوري")),el("span",k==="topic"?L("Line = shared indexed papers or guides","الخط = أبحاث أو أدلة مشتركة"):L("Line = indexed subject membership","الخط = انتماء إلى موضوع مفهرس")));
+  if(state.network){legend.replaceChildren(el("span",L("Arrow = recorded citation direction","السهم = اتجاه الاستشهاد المسجل")),el("span",L("Dashed line = shared references","خط متقطع = مراجع مشتركة")),el("span",L("Internal indexed publications only; external references are in the inspector.","الأبحاث الداخلية المفهرسة فقط؛ المراجع الخارجية في العارض.")))}
   if(k==="topic"){const toggle=button(state.all?L("Related only","المرتبط فقط"):L("All subjects","كل الموضوعات"),()=>navigate({all:!state.all,page:0,record:null}));legend.append(toggle)}
-  dirLabel.textContent=modeName(k);dirStatus.textContent=(items.length?start+1:0)+"–"+Math.min(start+PAGE,items.length)+" / "+items.length;
-  buttons.replaceChildren();for(const x of visible){const id=key(x,k),b=button("",()=>selectRecord(x,k),"km-record");b.setAttribute("aria-pressed","false");b.append(el("strong",title(x,k)),el("span",k==="topic"?nameCount(shared(t.slug,x.slug).q.length,shared(t.slug,x.slug).p.length):meta(x,k)));addRef(id,b);buttons.append(b)}
+  dirLabel.textContent=modeName(k);dirStatus.textContent=(items.length?start+1:0)+"–"+Math.min(start+pageSize,items.length)+" / "+items.length;
+  buttons.replaceChildren();for(const x of visible){const id=key(x,k),b=button("",()=>selectRecord(x,k),"km-record");b.setAttribute("aria-pressed","false");b.append(el("strong",title(x,k)),el("span",state.network?networkLabel(state.record,x.id):k==="topic"?nameCount(shared(t.slug,x.slug).q.length,shared(t.slug,x.slug).p.length):meta(x,k)));addRef(id,b);buttons.append(b)}
   if(!visible.length)buttons.append(el("p",L("No matching records in this view. Choose another subject or clear the filter.","لا سجلات مطابقة في هذا العرض. اختر موضوعاً آخر أو امسح التصفية.")));
   prevPage.disabled=state.page===0;nextPage.disabled=state.page>=maxPage;pageLabel.textContent=(state.page+1)+" / "+(maxPage+1);
   list.replaceChildren();for(const x of raw){const li=el("li");li.append(link(title(x,k),url(x,k)));list.append(li)}
-  const chosen=state.record&&lookup[k].get(state.record);if(chosen&&(k==="topic"||chosen.topics.includes(t.slug)))show(chosen,k);else{state.record=null;show(t,"topic")}
+  const chosen=state.record&&lookup[k].get(state.record);if(chosen&&(state.network||k==="topic"||chosen.topics.includes(t.slug)))show(chosen,k);else{state.record=null;show(t,"topic")}
   updateSelection();updateShare();method.textContent=L("Connections are based on indexed records and subject membership, not causal influence. The publication inspector distinguishes citations from shared references.","تستند الصلات إلى السجلات المفهرسة والانتماء الموضوعي، ولا تعني التأثير السببي. يميز عارض الأبحاث بين الاستشهادات والمراجع المشتركة.")
  }
  topic.addEventListener("change",()=>navigate({topic:topic.value,record:null,page:0,all:false}));scale.addEventListener("change",()=>navigate({mode:scale.value,record:null,page:0,all:false}));dirFilter.addEventListener("input",()=>{filter=norm(dirFilter.value);state.page=0;resetView();render()});
  search.addEventListener("input",()=>{const q=norm(search.value),words=q.split(/\s+/).filter(Boolean);hits.replaceChildren();hits.hidden=!q;if(!q)return;const matches=searchRecords.filter(r=>words.every(w=>r.hay.includes(w))).sort((a,b)=>Number(norm(title(b.x,b.k)).startsWith(q))-Number(norm(title(a.x,a.k)).startsWith(q))).slice(0,10);for(const r of matches){const b=button("",()=>{search.value="";hits.hidden=true;openRecord(r.k,r.x)});b.append(el("strong",title(r.x,r.k)),el("span",kindName(r.k)+" · "+meta(r.x,r.k)));hits.append(b)}if(!matches.length)hits.append(el("p",L("No matching records.","لا سجلات مطابقة.")))});
  search.addEventListener("keydown",e=>{if(e.key==="Escape")hits.hidden=true;else if(e.key==="Enter"){e.preventDefault();hits.querySelector("button")?.click()}else if(e.key==="ArrowDown"){e.preventDefault();hits.querySelector("button")?.focus()}});searchBox.addEventListener("focusout",()=>queueMicrotask(()=>{if(!searchBox.contains(document.activeElement))hits.hidden=true}));search.addEventListener("focus",()=>{if(search.value.trim()&&hits.childElementCount)hits.hidden=false});
  if(params.get("scope")==="all"&&state.mode==="topics")state.all=true;
- if(state.record){const all=currentItems();const i=all.findIndex(x=>key(x,modeKind[state.mode])===state.record);if(i>=0)state.page=Math.floor(i/PAGE)}
- render();controls.hidden=false;const fallback=host.querySelector("[data-field-fallback]");if(fallback)fallback.hidden=true;
+ if(params.get("network")==="1"&&state.mode==="papers"&&bp.has(state.record))state.network=true;
+ if(state.record){const all=currentItems();const i=all.findIndex(x=>key(x,modeKind[state.mode])===state.record);if(i>=0)state.page=Math.floor(i/pageSize)}
+ render();controls.hidden=false;if(typeof ResizeObserver!=="undefined")new ResizeObserver(()=>{const next=host.clientWidth<690;if(next!==compact){const offset=state.page*pageSize;compact=next;pageSize=compact?4:8;state.page=Math.floor(offset/pageSize);resetView();render()}}).observe(host);const fallback=host.querySelector("[data-field-fallback]");if(fallback)fallback.hidden=true;
 }
 }).catch(e=>{console.warn("Knowledge map unavailable; static links remain available.",e)});
 })();

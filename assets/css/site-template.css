@@ -780,3 +780,24 @@ body.edition .semantic-field[data-knowledge-map] .km-shared-record{display:block
 }
 @media(forced-colors:active){body.edition .semantic-field[data-knowledge-map] .km-node-box{fill:Canvas;stroke:CanvasText}body.edition .semantic-field[data-knowledge-map] .km-graph text{fill:CanvasText}body.edition .semantic-field[data-knowledge-map] .km-node[aria-pressed=true] .km-node-box{stroke:Highlight;stroke-width:4}}
 }
+
+
+/* Named atlas: evidence inspector beside the directory, below the entire canvas. */
+@media screen{
+body.edition .semantic-field[data-knowledge-map] .semantic-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:"canvas canvas" "directory inspector";align-items:start}
+body.edition .semantic-field[data-knowledge-map] .semantic-map{grid-area:canvas}
+body.edition .semantic-field[data-knowledge-map] .semantic-layout>.km-directory{grid-area:directory;display:grid;gap:10px;padding:16px;border-top:1px solid var(--line);min-width:0}
+body.edition .semantic-field[data-knowledge-map] .semantic-inspector{grid-area:inspector;border-inline-start:1px solid var(--line);border-radius:0 0 14px 0;min-width:0}
+body.edition .semantic-field[data-knowledge-map] .atlas-record-buttons{display:grid;grid-template-columns:1fr;gap:6px;max-height:none;overflow:visible;padding:0;margin:0;border:0}
+body.edition .semantic-field[data-knowledge-map] .km-viewport .km-graph{min-width:0}
+body.edition .semantic-field[data-knowledge-map] .km-arrow{fill:var(--km-edge)}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-section{max-width:100%}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-entry details[open]{max-height:260px;overflow:auto;overscroll-behavior:contain}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-entry details summary{position:sticky;top:0;background:var(--adaptive-paper)}
+body.edition .semantic-field[data-knowledge-map] .km-viewport.km-dragging{touch-action:none}
+@container(max-width:620px){
+body.edition .semantic-field[data-knowledge-map] .semantic-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"canvas" "inspector" "directory"}
+body.edition .semantic-field[data-knowledge-map] .semantic-inspector{border-inline-start:0;border-radius:0}
+body.edition .semantic-field[data-knowledge-map] .semantic-layout>.km-directory{padding:12px}
+}
+}
