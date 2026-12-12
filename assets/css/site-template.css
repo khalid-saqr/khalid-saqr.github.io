@@ -801,3 +801,11 @@ body.edition .semantic-field[data-knowledge-map] .semantic-inspector{border-inli
 body.edition .semantic-field[data-knowledge-map] .semantic-layout>.km-directory{padding:12px}
 }
 }
+
+@media screen{
+body.edition .semantic-field[data-knowledge-map] .km-index-label,body.edition .semantic-field[data-knowledge-map] .km-search-count{font-size:.78rem;color:var(--muted);margin:0}
+body.edition .semantic-field[data-knowledge-map] .km-viewport:focus-visible{outline:2px solid var(--adaptive-link);outline-offset:3px}
+body.edition .semantic-field[data-knowledge-map] .km-directory .km-record{width:100%;text-align:start;min-width:0;overflow-wrap:anywhere}
+body.edition .semantic-field[data-knowledge-map] .km-record:hover{border-color:var(--nav-active-edge)}
+body.edition .semantic-field[data-knowledge-map] .km-inspector-actions a{overflow-wrap:anywhere;max-width:100%}
+}

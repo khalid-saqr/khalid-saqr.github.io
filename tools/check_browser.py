@@ -154,6 +154,32 @@ def main():
                 reduced_page.locator("#rotation-next").click()
                 assert reduced_page.locator("#inquiry-title").inner_text()!=first_ar
                 reduced_page.close()
+                # Verify new knowledge-map navigation against a genuine recorded relationship.
+                atlas=json.loads((ROOT/"data/atlas-view.json").read_text())
+                graph=json.loads((ROOT/"graph/citations.json").read_text())
+                papers={p["id"]:p for p in atlas["papers"]}
+                edge=next(e for e in graph["edges"] if e.get("sourcePublicationId") in papers and e.get("targetPublicationId") in papers)
+                paper=papers[edge["sourcePublicationId"]]
+                for width in (1440,390):
+                    atlas_page=browser.new_page(viewport={"width":width,"height":900},color_scheme="dark")
+                    atlas_page.on("pageerror",lambda error:errors.append(str(error)))
+                    atlas_page.goto(base+"explore/?topic="+paper["topics"][0]+"&view=papers&record="+paper["id"]+"&network=1")
+                    atlas_page.locator(".km-graph").wait_for(state="visible")
+                    assert atlas_page.locator(".km-graph-header h3").inner_text()=="Publication citation network"
+                    assert atlas_page.locator(".km-hub").get_attribute("data-node-key")==paper["id"]
+                    assert atlas_page.locator(".km-edges path").count()>0
+                    atlas_page.locator(".km-node:not(.km-hub)").first.focus()
+                    atlas_page.keyboard.press("Enter")
+                    assert atlas_page.locator(".km-hub").get_attribute("data-node-key")!=paper["id"]
+                    atlas_page.locator(".km-back").click()
+                    assert atlas_page.locator(".km-hub").get_attribute("data-node-key")==paper["id"]
+                    assert "network=1" in atlas_page.locator(".km-share").get_attribute("href")
+                    atlas_page.locator(".km-search input").fill("fluid mechanics")
+                    atlas_page.locator(".km-search-results button").first.wait_for(state="visible")
+                    atlas_page.keyboard.press("Escape")
+                    assert not atlas_page.locator(".km-search-results").is_visible()
+                    assert atlas_page.evaluate("document.documentElement.scrollWidth<=document.documentElement.clientWidth+2")
+                    atlas_page.close()
                 appearance_page=browser.new_page(viewport={"width":390,"height":844},color_scheme="dark")
                 appearance_page.goto(base)
                 appearance_page.locator("#site-appearance").wait_for()
