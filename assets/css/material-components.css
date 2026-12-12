@@ -17,7 +17,7 @@ body.edition a:hover{text-decoration-thickness:2px}
 body.edition :is(a,button,input,select,textarea,summary,[tabindex="0"]):focus-visible{
  outline:2px solid var(--ui-focus);outline-offset:3px
 }
-body.edition :is(button,input,select,textarea){font-family:var(--sans);font-size:inherit}
+body.edition :is(button,input,select,textarea){font-family:var(--sans)}
 body.edition :is(button,input[type=submit],input[type=button],.button,.atlas-read,.read-link,.profile-links a,.identity-links a){
  min-height:var(--brand-touch);border:1px solid var(--ui-edge);border-radius:var(--control-radius);
  background:var(--ui-control);color:var(--ink);box-shadow:var(--ui-shadow);text-decoration:none;
@@ -88,8 +88,8 @@ body.edition .article-head .standfirst{font:400 clamp(1.08rem,1.8vw,1.35rem)/1.5
 body.edition :is(.article-head .eyebrow,.brand-eyebrow,.flagship-eyebrow,.research-meta,.breadcrumb,.small){color:var(--muted)}
 body.edition :is(.legacy-bio,.technical-page)>.content-panel{max-width:min(100%,900px)}
 body.edition :is(.legacy-bio,.technical-page) .content-panel{background:transparent;box-shadow:none;border:0;padding:0}
-body.edition :is(.legacy-bio,.technical-page,.reading) :is(.content-panel,.prose) :is(p,ul,ol,blockquote):not(.reference-list):not(.bibliography-list):not(.subject-tags){max-inline-size:var(--brand-measure)}
-body.edition :is(.legacy-bio,.technical-page,.reading) :is(.content-panel,.prose) p{font-size:clamp(1.04rem,1.4vw,1.16rem);line-height:1.72}
+body.edition :is(.legacy-bio,.technical-page,.reading) :is(.content-panel,.prose) > :is(p,ul,ol,blockquote):not(.reference-list):not(.bibliography-list):not(.subject-tags),body.edition :is(.legacy-bio,.technical-page) .content-panel>section>:is(p,ul,ol,blockquote):not(.reference-list):not(.bibliography-list):not(.subject-tags){max-inline-size:var(--brand-measure)}
+body.edition :is(.legacy-bio,.technical-page,.reading) :is(.content-panel,.prose)>p,body.edition :is(.legacy-bio,.technical-page) .content-panel>section>p{font-size:clamp(1.04rem,1.4vw,1.16rem);line-height:1.72}
 body.edition :is(.legacy-bio,.technical-page,.catalogue-page,.reading) h2{font-family:var(--serif);font-weight:600;line-height:1.22;letter-spacing:-.02em}
 body.edition :is(.legacy-bio,.technical-page) .content-panel>section{padding-block:var(--space-4);border-block-end:1px solid var(--line);margin-block:var(--space-4)}
 body.edition :is(.prose blockquote,.direct-answer,.connection-bridge,.calc-equation,.evidence-path,.wide-inline){
@@ -184,7 +184,7 @@ html[lang=ar] body.edition :is(.legacy-bio,.technical-page,.reading) :is(.conten
  body.edition header.site-header.site-shell[data-shell] .appearance-control{font-size:.72rem}
  body.edition header.site-header.site-shell[data-shell] .appearance-control select{padding-inline:7px}
  body.edition :is(.semantic-layout,.research-intelligence,.computational-lab,.science-calculator){min-width:0}
- body.edition :is(.legacy-bio,.technical-page,.reading) :is(.content-panel,.prose) p{font-size:1.04rem}
+ body.edition :is(.legacy-bio,.technical-page,.reading) :is(.content-panel,.prose)>p,body.edition :is(.legacy-bio,.technical-page) .content-panel>section>p{font-size:1.04rem}
  body.edition .semantic-map .atlas-record-buttons{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body.edition *{transition:none!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
@@ -193,5 +193,37 @@ html[lang=ar] body.edition :is(.legacy-bio,.technical-page,.reading) :is(.conten
  body.edition :is(button[aria-pressed=true],a[aria-current]){outline:2px solid Highlight;outline-offset:2px}
  body.edition :is(a,button,input,select,textarea,summary):focus-visible{outline:3px solid Highlight}
  body.edition header.site-header.site-shell[data-shell],body.edition footer.site-footer.site-shell[data-shell]{border-image:none;border-color:CanvasText}
+}
+}
+
+/* Pass 3 source review: narrow editorial scope, repair small controls and fixed-surface contrast.
+   Quantitative marks, backgrounds and positions remain the original scientific encodings. */
+@media screen{
+body.edition .publication-hero-band .atlas-search input{color-scheme:light}
+body.edition .publication-hero-band .atlas-search input::placeholder{color:#4e5d55}
+body.edition .publication-hero-band .atlas-search button{min-width:44px;min-height:44px;flex:none}
+body.edition .atlas-controls button{width:44px;height:44px;flex:none;font-size:1.05rem}
+body.edition .atlas-domain{min-height:44px}
+body.edition .atlas-domain span:first-child{background:var(--ui-selected-edge);box-shadow:none}
+body.edition .semantic-map svg [role=button]:focus-visible{outline-color:#235f59}
+body.edition .atlas-record-buttons button:focus-visible{outline-offset:-2px}
+body.edition :is(.research-directory,.connection-grid,.semantic-layout,.read-grid,.atlas-workspace)>*{min-width:0}
+body.edition :is(.atlas-search,.research-controls,.explorer-controls,.calc-inputs,.semantic-toolbar) label{min-width:0}
+body.edition :is(.research-paper,.citation-record,.semantic-index-entry,.story-card,.connection-grid>article) a{overflow-wrap:anywhere}
+body.edition .research-paper h3 a,body.edition .story-copy h3 a{color:var(--ink);text-decoration:underline}
+body.edition :is(.research-paper h3 a,.story-copy h3 a):hover{color:var(--adaptive-link)}
+body.edition .site-header .appearance-control{white-space:normal}
+body.edition .site-header .appearance-control select{width:auto;min-width:0}
+body.edition .site-header .wordmark{white-space:normal}
+body.edition .semantic-map .atlas-record-buttons{scrollbar-gutter:stable}
+body.edition .site-footer a{overflow-wrap:anywhere}
+body.edition .skip:focus{z-index:1000;background:var(--adaptive-surface);color:var(--ink)}
+@media(max-width:360px){
+ body.edition header.site-header.site-shell[data-shell] .nav-inner{gap:4px 6px}
+ body.edition header.site-header.site-shell[data-shell] .wordmark{font-size:1.08rem}
+ body.edition header.site-header.site-shell[data-shell] .appearance-control{gap:3px;font-size:.68rem}
+ body.edition header.site-header.site-shell[data-shell] nav a{padding-inline:7px}
+ body.edition .atlas-controls:not([hidden]){flex-wrap:wrap}
+ body.edition .atlas-search.search-entry{gap:4px}
 }
 }
