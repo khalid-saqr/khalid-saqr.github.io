@@ -1,5 +1,4 @@
-/* Legacy structural compatibility; material tokens and universal components own presentation. */
-@layer legacy {
+@layer existing-layout {
 /* Research catalogue: scoped to the new pages; inherits the biography's palette. */
 .research-catalogue .research-stats {display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:20px 0}
 .research-catalogue .research-stat {border:1px solid var(--ink);padding:14px;background:var(--paper);min-width:0}

@@ -1,5 +1,4 @@
-/* Legacy structural compatibility; material tokens and universal components own presentation. */
-@layer legacy {
+@layer existing-layout {
 /* Human reading: one question, quiet controls, generous space. */
 .epistemic-home{--paper:#f5f2ea;--ink:#1e2c30;--teal:#225e55;--dark:#102326;--line:#d1d3c6}
 .human-home .site-header{background:var(--paper);border:0}.human-home .nav-inner{min-height:78px}.human-home .wordmark{font-family:Georgia,serif;font-size:1.35rem;font-weight:400;letter-spacing:-.045em}.human-home .site-header nav{gap:clamp(12px,2.5vw,36px)}.human-home .site-header nav a{font-size:.83rem;font-weight:500}

@@ -1,5 +1,4 @@
-/* Legacy structural compatibility; material tokens and universal components own presentation. */
-@layer legacy {
+@layer existing-layout {
 
 /* The atlas is a standalone interface; existing article content is not its layout template. */
 body.atlas-home{--paper:#101c2b;--ink:#f7f5ed;--muted:#b4c0d1;--teal:#c6e6db;--line:#ffffff26;--dark:#101c2b;--serif:"STIX Two Text",Georgia,serif;--sans:"Inter",Arial,sans-serif;--max:1440px;background:#101c2b;color:#f7f5ed}

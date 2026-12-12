@@ -1,5 +1,0 @@
-# Pass 3 — source refinement and release gate
-Source review corrected over-broad editorial selectors, 44px instrument controls, focus on calibrated white scientific canvases, fixed-surface search, long labels, small-width navigation and overflow protection.
-Verified via Git tree comparison before this commit: 350 baseline blobs; all 340 non-CSS baseline blobs unchanged, including 215 canonical HTML files, scientific JS, graph/data and SEO. Only ten original CSS files changed in Pass 2. The immutable manifest enforces this in CI.
-The full material matrix renders every existing canonical route at 1440, 768, 390 and 320px in light and dark (1,720 page renders), checks material coverage, document overflow and runtime exceptions, runs axe at desktop in both modes, tests prototype focus/disclosure, checks appearance persistence and captures representative screenshots. Existing website checks remain independent. These are qualification requirements, not claims that browser execution already passed. Human visual review, assistive technology and real-user performance still require independent validation.
-No production merge or deployment authorised by this branch.

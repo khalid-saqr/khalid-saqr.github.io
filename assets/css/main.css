@@ -1,7 +1,5 @@
-@import url("./material-foundations.css");
-@import url("./material-components.css");
-/* Legacy structural compatibility; material tokens and universal components own presentation. */
-@layer legacy {
+@import url("./site-template.css");
+@layer existing-layout {
 :root {
   color-scheme: light;
   --paper: #ffffff;

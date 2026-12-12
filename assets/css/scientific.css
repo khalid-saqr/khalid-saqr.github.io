@@ -1,5 +1,4 @@
-/* Legacy structural compatibility; material tokens and universal components own presentation. */
-@layer legacy {
+@layer existing-layout {
 /* Scientific reading and exploration */
 :root{--scientific-paper:#f5f5f2;--scientific-ink:#17191c;--scientific-blue:#1746a2;--scientific-muted:#525b66;--scientific-line:#d0d4d9}
 body.edition.scientific-home,body.edition.scientific-guide,body.edition.scientific-observatory{--paper:var(--scientific-paper);--ink:var(--scientific-ink);--teal:var(--scientific-blue);--muted:var(--scientific-muted);--line:var(--scientific-line);--accent:var(--scientific-blue);--dark:#101318;--sans:"Inter",Arial,sans-serif;--serif:"STIX Two Text",Georgia,serif;background:var(--paper);color:var(--ink)}

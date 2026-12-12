@@ -1,5 +1,4 @@
-/* Legacy structural compatibility; material tokens and universal components own presentation. */
-@layer legacy {
+@layer existing-layout {
 /* Scoped language adaptations; original English styles remain untouched. */
 html[lang="ar"] { --sans: "Noto Sans Arabic", Tahoma, Arial, system-ui, sans-serif; --mono: var(--sans); }
 html[lang="ar"] body { line-height: 1.8; }
