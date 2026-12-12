@@ -822,3 +822,58 @@ body.edition .semantic-field[data-knowledge-map]:fullscreen .semantic-interactiv
 }
 body.edition .semantic-field[data-knowledge-map]:fullscreen::backdrop{background:var(--adaptive-paper)}
 }
+
+
+/* Zenodo research library — text-led editorial records, no decorative artwork. */
+@media screen{
+body.edition :is(.dataset-library,.dataset-bio){min-width:0;max-width:100%}
+body.edition .dataset-ledger{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-block:20px}
+body.edition .dataset-ledger>div{display:grid;gap:5px;align-content:start;border:1px solid var(--material-divider);border-radius:12px;background:var(--adaptive-surface);padding:clamp(10px,2vw,18px)}
+body.edition .dataset-ledger strong{font:650 clamp(1.5rem,3vw,2.15rem)/1 var(--sans);font-variant-numeric:tabular-nums;color:var(--adaptive-link)}
+body.edition .dataset-ledger span{font-size:.8rem;color:var(--muted);line-height:1.35}
+body.edition .dataset-provenance{font-size:.86rem;color:var(--muted);max-width:76ch}
+body.edition .dataset-controls:not([hidden]){display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,.8fr) auto;gap:12px;align-items:end;padding:16px;border:1px solid var(--material-divider);border-radius:14px;background:var(--satin);margin-block:24px}
+body.edition .dataset-controls label{display:grid;gap:6px;font:600 .82rem/1.4 var(--sans);min-width:0}
+body.edition .dataset-controls :is(input,select,button){width:100%;min-width:0;min-height:44px;border:1px solid var(--edge);border-radius:9px;padding:8px 10px;font:400 .88rem/1.4 var(--sans);color:var(--ink);background:var(--adaptive-surface)}
+body.edition .dataset-controls button{cursor:pointer;font-weight:600}
+body.edition .dataset-controls button:hover{background:var(--nav-hover)}
+body.edition .dataset-controls [data-dataset-count]{grid-column:1/-1;margin:0;color:var(--muted);font-size:.8rem}
+body.edition .dataset-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+body.edition .dataset-list .dataset-record[hidden],body.edition .dataset-library [hidden]{display:none!important}
+body.edition .dataset-record{border:1px solid var(--material-divider);border-radius:14px;background:var(--adaptive-surface);padding:clamp(14px,2.3vw,24px);margin:0;min-width:0;overflow-wrap:anywhere;scroll-margin-top:100px}
+body.edition .dataset-record:target{border-color:var(--nav-active-edge);outline:2px solid var(--nav-active-edge);outline-offset:2px}
+body.edition .dataset-kicker,.dataset-meta,.dataset-tags{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:.78rem;color:var(--muted)}
+body.edition .dataset-kicker span:first-child{font-weight:650;color:var(--adaptive-link)}
+body.edition .dataset-record h3{font:650 clamp(1.18rem,2vw,1.45rem)/1.35 var(--serif);margin:10px 0 6px;color:var(--ink)}
+body.edition .dataset-record h3 a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+body.edition .dataset-record h3 a:hover{color:var(--adaptive-link)}
+body.edition .dataset-record .dataset-authors{font-size:.83rem;color:var(--muted);margin:0 0 12px}
+body.edition .dataset-record .dataset-summary{font-size:.96rem;line-height:1.65;max-width:80ch;margin:0 0 12px;color:var(--ink)}
+body.edition .dataset-meta{padding-block:10px;border-block:1px solid var(--material-divider);font-variant-numeric:tabular-nums}
+body.edition .dataset-tags{margin-top:12px;gap:6px}
+body.edition .dataset-tags span{padding:3px 8px;background:var(--adaptive-soft);border-radius:6px;font-size:.74rem}
+body.edition .dataset-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-block:14px 0}
+body.edition .dataset-actions a{font-size:.86rem;overflow-wrap:anywhere}
+body.edition .dataset-actions .dataset-primary{display:inline-flex;align-items:center;min-height:44px;padding:8px 15px;border-radius:999px;background:var(--adaptive-button);color:var(--adaptive-button-text);font-weight:650;text-decoration:none}
+body.edition .dataset-actions .dataset-primary:hover{filter:brightness(.95)}
+body.edition .dataset-record details{margin-top:14px;border-top:1px solid var(--material-divider);padding-top:8px}
+body.edition :is(.dataset-record,.dataset-bio-group) summary{cursor:pointer;color:var(--adaptive-link);font-size:.88rem;font-weight:600;min-height:44px;padding:10px 0}
+body.edition .dataset-record details p{font-size:.83rem;color:var(--muted);margin:8px 0}
+body.edition .dataset-files{padding:0;margin:8px 0;list-style:none}
+body.edition .dataset-files li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;border-bottom:1px solid var(--material-divider);padding:8px 0;font-size:.78rem;overflow-wrap:anywhere}
+body.edition .dataset-files li span:last-child{color:var(--muted);font-variant-numeric:tabular-nums}
+body.edition .dataset-other-section{margin-top:32px}
+body.edition .dataset-other-section>h3{font:650 1.45rem/1.3 var(--serif)}
+body.edition .dataset-other{font-size:.9rem;line-height:1.65}
+body.edition .dataset-bio{scroll-margin-top:100px}
+body.edition .dataset-bio-groups{display:grid;gap:8px}
+body.edition .dataset-bio-group{border:1px solid var(--material-divider);border-radius:12px;background:var(--adaptive-surface);padding:0 14px;min-width:0}
+body.edition .dataset-bio-group summary{color:var(--ink);overflow-wrap:anywhere}
+body.edition .dataset-bio-group summary span:last-child{display:inline-block;margin-inline-start:8px;font-size:.75rem;font-weight:400;color:var(--muted)}
+body.edition .dataset-bio-group ul{padding:0;margin:0;list-style:none}
+body.edition .dataset-bio-group li{display:grid;gap:4px;padding:12px 0;border-top:1px solid var(--material-divider);min-width:0}
+body.edition .dataset-bio-group li a{font:600 1.02rem/1.45 var(--serif);color:var(--adaptive-link)}
+body.edition .dataset-bio-group li>span{font-size:.77rem;color:var(--muted)}
+@media(max-width:900px){body.edition .dataset-controls:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){body.edition .dataset-controls:not([hidden]){grid-template-columns:minmax(0,1fr);padding:12px}body.edition .dataset-ledger{gap:6px}body.edition .dataset-ledger>div{padding:9px}body.edition .dataset-ledger span{font-size:.73rem}}
+}
