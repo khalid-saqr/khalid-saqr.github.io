@@ -6,3 +6,4 @@ Sitemap: https://khalid-saqr.github.io/sitemap.xml
 Sitemap: https://khalid-saqr.github.io/sitemap-resources.xml
 Sitemap: https://khalid-saqr.github.io/feed.xml
 Sitemap: https://khalid-saqr.github.io/cerebro/sitemap.xml
+Sitemap: https://khalid-saqr.github.io/cerebro/sitemap-images.xml
