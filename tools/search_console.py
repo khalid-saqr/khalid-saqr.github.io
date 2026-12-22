@@ -7,6 +7,8 @@ import json
 import os
 from pathlib import Path
 from urllib.parse import quote
+from urllib.request import urlopen
+from urllib.error import URLError
 from google.oauth2 import service_account
 from google.auth.transport.requests import AuthorizedSession
 
@@ -24,7 +26,15 @@ def session(write=False):
 
 def submit():
     with session(True) as s:
-        for name in ("sitemap.xml","sitemap-resources.xml","feed.xml"):
+        for name in ("sitemap.xml","sitemap-resources.xml","feed.xml",
+                     "cerebro/sitemap.xml","cerebro/sitemap-images.xml","cerebro/feed.xml"):
+            if name.startswith("cerebro/"):
+                try:
+                    with urlopen(BASE+name,timeout=20) as live:
+                        if live.status!=200: raise ValueError("not live")
+                except (URLError,TimeoutError,ValueError) as exc:
+                    print(f"Deferred {name}: public endpoint not yet verified ({exc}).")
+                    continue
             url=API+quote(PROPERTY,safe="")+"/sitemaps/"+quote(BASE+name,safe="")
             response=s.put(url,timeout=30)
             response.raise_for_status()

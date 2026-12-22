@@ -8,6 +8,10 @@ Computer Simulation Engineer, systems engineer, author and founder. His work con
 - [Research explorer](https://khalid-saqr.github.io/explore/)
 - [Publications](https://khalid-saqr.github.io/research/)
 - [Books and essays](https://khalid-saqr.github.io/works/)
+- [Cerebro — Thinking in public](https://khalid-saqr.github.io/cerebro/): Independent intellectual publication by Khalid Saqr; original essays and scientific inquiries.
+- [Cerebro machine-readable article index](https://khalid-saqr.github.io/cerebro/llms.txt): Canonical reading pages, original Markdown, structured article records and scholarly PDFs.
+- [Cerebro publication records](https://khalid-saqr.github.io/cerebro/publications.json)
+- [Cerebro RSS](https://khalid-saqr.github.io/cerebro/feed.xml)
 - [Research data](https://khalid-saqr.github.io/research-data/)
 - [Research impact](https://khalid-saqr.github.io/influence/)
 - [Arabic guides](https://khalid-saqr.github.io/ar/connections/)
