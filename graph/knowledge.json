@@ -7667,6 +7667,70 @@
       "about": {
         "@id": "https://www.amazon.com/dp/B0H3DWP3SP"
       }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://doi.org/10.5281/zenodo.25399917",
+      "name": "GermanoFTS: A Multiscale Variance Decomposition Framework for Financial Time Series with Stochastic Reference Limits",
+      "url": "https://doi.org/10.5281/zenodo.25399917",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+        }
+      ],
+      "description": "Scientific software for temporal Germano variance decomposition using causal filters, stochastic reference limits, synthetic benchmarks and reproducible financial time-series workflows. The software deposit does not establish investment performance; third-party market data have separate access and redistribution conditions.",
+      "version": "1.0.0",
+      "datePublished": "2026-12-18",
+      "license": [
+        "https://opensource.org/licenses/MIT",
+        "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      ],
+      "keywords": [
+        "Germano identity",
+        "multiscale analysis",
+        "variance decomposition",
+        "financial time series",
+        "stochastic processes",
+        "econophysics"
+      ],
+      "hasPart": {
+        "@id": "https://doi.org/10.5281/zenodo.25399918"
+      },
+      "subjectOf": {
+        "@id": "https://khalid-saqr.github.io/research-data/#zenodo-25399917"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://doi.org/10.5281/zenodo.25399918",
+      "name": "GermanoFTS: A Multiscale Variance Decomposition Framework for Financial Time Series with Stochastic Reference Limits",
+      "url": "https://doi.org/10.5281/zenodo.25399918",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+        }
+      ],
+      "description": "Scientific software for temporal Germano variance decomposition using causal filters, stochastic reference limits, synthetic benchmarks and reproducible financial time-series workflows. The software deposit does not establish investment performance; third-party market data have separate access and redistribution conditions.",
+      "version": "1.0.0",
+      "datePublished": "2026-12-18",
+      "license": [
+        "https://opensource.org/licenses/MIT",
+        "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      ],
+      "keywords": [
+        "Germano identity",
+        "multiscale analysis",
+        "variance decomposition",
+        "financial time series",
+        "stochastic processes",
+        "econophysics"
+      ],
+      "subjectOf": {
+        "@id": "https://khalid-saqr.github.io/research-data/#zenodo-25399917"
+      },
+      "isPartOf": {
+        "@id": "https://doi.org/10.5281/zenodo.25399917"
+      }
     }
   ]
 }

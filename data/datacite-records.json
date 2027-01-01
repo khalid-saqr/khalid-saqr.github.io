@@ -4,6 +4,46 @@
   "coverage": "Returned records only; family groupings use registered relationships or DOI conventions, not claims of scientific equivalence. Version completeness not guaranteed. No license inferred.",
   "records": [
     {
+      "doi": "10.5281/zenodo.25399918",
+      "family": "10.5281/zenodo.25399917",
+      "title": "GermanoFTS: A Multiscale Variance Decomposition Framework for Financial Time Series with Stochastic Reference Limits",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Software",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "mit",
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.25399918",
+      "metadataSource": "DataCite DOI metadata, ORCID 0000-0002-3058-2705",
+      "verifiedOn": "2027-01-01"
+    },
+    {
+      "doi": "10.5281/zenodo.25399917",
+      "family": "10.5281/zenodo.25399917",
+      "title": "GermanoFTS: A Multiscale Variance Decomposition Framework for Financial Time Series with Stochastic Reference Limits",
+      "creators": [
+        "Saqr, Khalid"
+      ],
+      "creatorCount": 1,
+      "year": 2026,
+      "type": "Software",
+      "repository": "Zenodo",
+      "version": "1.0.0",
+      "licenses": [
+        "mit",
+        "cc-by-nc-nd-4.0"
+      ],
+      "source": "https://zenodo.org/doi/10.5281/zenodo.25399917",
+      "metadataSource": "DataCite DOI metadata, ORCID 0000-0002-3058-2705",
+      "verifiedOn": "2027-01-01"
+    },
+    {
       "doi": "10.5281/zenodo.23486783",
       "family": "10.5281/zenodo.23486783",
       "title": "Reproducibility dataset for \"Lamb-Vector Similarity and Endothelial-Scale Forcing in Pulsatile Arterial Flow\"",
@@ -830,5 +870,11 @@
       ],
       "source": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/D84IZM"
     }
-  ]
+  ],
+  "zenodoRefresh": {
+    "asOf": "2027-01-01",
+    "source": "DataCite ORCID and cern.zenodo repository query",
+    "returnedDOIs": 38,
+    "scope": "Registered metadata; not a live Zenodo file inventory."
+  }
 }
