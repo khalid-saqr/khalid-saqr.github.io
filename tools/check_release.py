@@ -18,13 +18,16 @@ def main():
         try:
             with sync_playwright() as p:
                 browser=p.chromium.launch()
-                for width,height in [(1440,900),(390,844),(320,800)]:
+                for width,height in [(1440,900),(768,1024),(390,844),(320,800)]:
                     page=browser.new_page(viewport={"width":width,"height":height})
                     page.on("pageerror",lambda e:errors.append(str(e)))
                     page.route("**/*",lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
                     for path in PAGES:
                         page.goto(base+path,wait_until="load")
                         total+=1
+                        if path in ("","ar/") and width<=768:
+                            assert page.locator(".publication-hero").evaluate("(e)=>{const r=e.getBoundingClientRect();return r.left>=19&&innerWidth-r.right>=19}"),(path,width,"home gutters")
+                            assert page.locator(".site-header").evaluate("(e)=>e.getBoundingClientRect().height<=80"),(path,width,"compact header")
                         size=page.evaluate("({w:document.documentElement.scrollWidth,c:document.documentElement.clientWidth})")
                         if size["w"]>size["c"]+2:problems.append({"page":path,"width":width,"overflow":size})
                         if width==1440:
@@ -32,7 +35,7 @@ def main():
                             result=page.evaluate("async()=>await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})")
                             for v in result["violations"]:
                                 issues.append({"page":path,"rule":v["id"],"impact":v["impact"],"nodes":[{"target":n["target"],"summary":n.get("failureSummary","")} for n in v["nodes"][:4]],"count":len(v["nodes"])})
-                        if width in (1440,390) and path in ("","explore/","knowledge/blood-flow-turbulence/","ar/","biography/"):
+                        if width in (1440,768,390) and path in ("","explore/","research/","research-data/","research/papers/105035588677/","knowledge/blood-flow-turbulence/","ar/","biography/","tools/calculators/womersley/"):
                             name=(path.strip("/").replace("/","-") or "home")+"-"+str(width)+".jpg"
                             page.screenshot(path=str(out/name),type="jpeg",quality=85)
                             if path in ("","ar/"):
