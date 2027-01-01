@@ -48,6 +48,8 @@ def main():
         assert records[c["publicationId"]]["doi"].lower()==c["doi"] and c["limit"] and (ROOT/c["guide"]/"index.html").is_file()
     for c in index["concepts"]:
         assert set(c["publicationIds"])=={id for id,r in rows.items() if c["name"] in r["conceptMentions"]}
+    for v in index["ventures"]:
+        assert v["basis"] and all(id in rows for id in v["caseIds"])
     changed=[]
     for id,r in rows.items():
         src=records[id]
@@ -61,5 +63,20 @@ def main():
             changed.append(id)
             if not args.check: path.write_text(new,encoding="utf-8")
     if args.check and changed: raise SystemExit("Stale projections: "+", ".join(changed))
-    print(f"Processed {len(rows)} papers; {len(changed)} changes; {len(cases)} cases.")
+    # Reciprocal links are inserted only on the existing, relevant guides.
+    guides={}
+    for c in cases.values(): guides.setdefault(c["guide"],[]).append(c)
+    for guide,items in guides.items():
+        path=ROOT/guide/"index.html"
+        old=path.read_text(encoding="utf-8")
+        new=re.sub(r'<section class="semantic-index-entry" id="singularis-case-evidence">.*?</section>',"",old,flags=re.S)
+        section='<section class="semantic-index-entry" id="singularis-case-evidence"><h2>Evidence from published research</h2><ul>'
+        for c in items:
+            section+='<li><a href="/research/papers/'+esc(c["publicationId"])+'/">'+esc(c["question"])+'</a> — '+esc(c["finding"])+' '+esc(c["limit"])+'</li>'
+        section+="</ul></section>"
+        assert "</main>" in new
+        new=new.replace("</main>",section+"</main>",1)
+        if args.check and old!=new: raise SystemExit("Stale guide: "+guide)
+        if not args.check and old!=new: path.write_text(new,encoding="utf-8")
+    print(f"Processed {len(rows)} papers; {len(changed)} changes; {len(cases)} cases; {len(guides)} guides.")
 if __name__=="__main__": main()

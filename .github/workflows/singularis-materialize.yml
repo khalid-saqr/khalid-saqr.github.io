@@ -1,0 +1,41 @@
+name: Materialize SINGULARIS integration
+on:
+  push:
+    branches: [feat/singularis-2-evidence-discovery]
+permissions:
+  contents: write
+jobs:
+  render:
+    if: github.repository == 'khalid-saqr/khalid-saqr.github.io' && github.ref == 'refs/heads/feat/singularis-2-evidence-discovery'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Render and validate
+        run: |
+          python tools/singularis.py
+          python tools/singularis.py --check
+          python tools/validate.py
+          python tools/check_site.py
+          python tools/check_discovery.py
+          python tools/test_search_metrics.py
+          git diff --check
+      - name: Commit generated projections on integration branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research knowledge connections
+          if ! git diff --cached --quiet; then
+            git commit -m "Materialize distributed scientific discovery pages and reciprocal evidence links"
+          fi
+          python tools/refresh_discovery.py
+          python tools/check_discovery.py
+          git add sitemap.xml feed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh discovery timestamps after scientific evidence integration"
+          fi
+          git push origin HEAD:refs/heads/feat/singularis-2-evidence-discovery

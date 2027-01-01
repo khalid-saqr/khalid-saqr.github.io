@@ -126,7 +126,9 @@
       "pub-scopus-2009-uncharacteristic-phenomenon-in-the-nonisothermal-t",
       "pub-scopus-2008-development-of-novel-control-strategy-for-multiple",
       "pub-scopus-2008-thermal-design-of-automobile-exhaust-based-thermoe",
-      "pub-scopus-2007-development-of-a-novel-control-strategy-for-a-mult"
+      "pub-scopus-2007-development-of-a-novel-control-strategy-for-a-mult",
+      "singularis-catalogue",
+      "singularis-supplement"
     ],
     "machine_note": "Separate snapshots: data/publications.json, data/publications-supplement.json and data/research-catalogue.json."
   },
@@ -205,7 +207,9 @@
       "pub-scopus-2009-critical-review-of-thermoelectrics-in-modern-power",
       "pub-scopus-2009-uncharacteristic-phenomenon-in-the-nonisothermal-t",
       "pub-scopus-2008-development-of-novel-control-strategy-for-multiple",
-      "pub-scopus-2008-thermal-design-of-automobile-exhaust-based-thermoe"
+      "pub-scopus-2008-thermal-design-of-automobile-exhaust-based-thermoe",
+      "singularis-catalogue",
+      "singularis-supplement"
     ],
     "machine_note": "Each evidence item includes a DOI URL where available."
   },

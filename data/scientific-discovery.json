@@ -3119,5 +3119,114 @@
       "source": "Executive CV achievement cross-checked against supplied Scopus abstract",
       "relationshipStatus": "methodological relevance; not product validation"
     }
-  ]
+  ],
+  "ventures": [
+    {
+      "asset": "KNOWDYN",
+      "url": "https://knowdyn.com/",
+      "role": "Founder since 2022 (owner-supplied CV; existing venture record)",
+      "capability": "Scientific due diligence, model risk and evidence assessment",
+      "caseIds": [
+        "85068191487",
+        "85058119744"
+      ],
+      "basis": "Prior peer-reviewed research provides methodological background, not validation of advisory outcomes."
+    },
+    {
+      "asset": "VascuQuest",
+      "url": "https://knowdyn.github.io/VascuQuest/",
+      "role": "Authored research software; existing project record",
+      "capability": "Computational vascular research",
+      "caseIds": [
+        "85068191487",
+        "85058119744",
+        "85130286764"
+      ],
+      "basis": "Domain continuity; not evidence of clinical validation."
+    },
+    {
+      "asset": "xPeerd",
+      "url": "https://xpeerd.com/",
+      "role": "Owner-supplied Executive CV; existing public benchmark record",
+      "capability": "AI-assisted review simulation and evidence evaluation",
+      "caseIds": [
+        "85068191487"
+      ],
+      "basis": "Analogy in evidence assessment, not a technical derivation or proof of system performance."
+    },
+    {
+      "asset": "Scientomics",
+      "url": "https://scientomics.com/",
+      "role": "Owner-supplied Executive CV",
+      "capability": "Scientific due diligence and research intelligence",
+      "caseIds": [
+        "85068191487"
+      ],
+      "basis": "Professional expertise bridge; no independent product-performance claim."
+    },
+    {
+      "asset": "PeerTrust",
+      "url": "https://peertrust.report/",
+      "role": "Joint ScienceWerx–KNOWDYN service as described in Executive CV",
+      "capability": "Publication and citation anomaly screening for human review",
+      "caseIds": [
+        "85068191487"
+      ],
+      "basis": "Shared concern with evidence quality; citations or anomalies are not proof of misconduct."
+    },
+    {
+      "asset": "Thomas Kuhn Foundation",
+      "url": "https://thomaskuhnfoundation.org/",
+      "role": "Founder since 2025 (owner-supplied CV; existing venture record)",
+      "capability": "Scientific anomalies, evidence and scientific change",
+      "caseIds": [
+        "85068191487"
+      ],
+      "basis": "Thematic connection, not proof of historical scientific priority or KGX3 performance."
+    },
+    {
+      "asset": "Adjoint Thinking",
+      "url": "https://adjointthinking.com/",
+      "role": "Authored methodology and book",
+      "capability": "Human–AI reasoning and verification",
+      "caseIds": [
+        "85058119744",
+        "85068191487"
+      ],
+      "basis": "Cross-domain analogy about validating assumptions, not a scientific proof of AI-method effectiveness."
+    }
+  ],
+  "researchTimeline": [
+    {
+      "period": "2007–2012",
+      "focus": "Thermal engineering, turbulent combustion and computational modelling",
+      "source": "Academic CV and publication years"
+    },
+    {
+      "period": "2013–2016",
+      "focus": "Heat transfer, entropy generation and renewable-energy flows",
+      "source": "Academic CV and publication years"
+    },
+    {
+      "period": "2017–2022",
+      "focus": "Patient-specific vascular CFD, blood rheology, wall compliance and physiological turbulence",
+      "source": "Academic CV; overlapping energy and engineering work remains part of the corpus"
+    },
+    {
+      "period": "2025–2026",
+      "focus": "Arterial spectral dynamics, anisotropic Womersley flow and nonlinear flow in compliant tubes",
+      "source": "Academic CV and publication years"
+    }
+  ],
+  "editorialPolicy": {
+    "source": "Strategic Notes V4, adapted to scholarly discovery",
+    "lens": "Strategic judgement under uncertainty",
+    "rules": [
+      "Substantiate material claims against their sources",
+      "Compare observed results rather than inventing rank or reach",
+      "Prefer original useful explanations, mechanisms and boundary conditions",
+      "Preserve full authorship and distinguish reported facts from inference",
+      "Record missing observations as unavailable and update from measured performance"
+    ]
+  }
 }
