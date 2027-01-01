@@ -37,7 +37,7 @@
   },
   {
     "id": "claim-publication-corpus",
-    "claim": "The publication corpus used by this site contains 86 Scopus-indexed BibTeX records for 2007–2026.",
+    "claim": "The historical June 2026 Scopus BibTeX export contains 86 records; the December 2026 CSV-derived research catalogue contains 87 records.",
     "status": "bibliographic-substrate-supported",
     "category": "scholarly_record",
     "evidence_ids": [
@@ -126,13 +126,15 @@
       "pub-scopus-2009-uncharacteristic-phenomenon-in-the-nonisothermal-t",
       "pub-scopus-2008-development-of-novel-control-strategy-for-multiple",
       "pub-scopus-2008-thermal-design-of-automobile-exhaust-based-thermoe",
-      "pub-scopus-2007-development-of-a-novel-control-strategy-for-a-mult"
+      "pub-scopus-2007-development-of-a-novel-control-strategy-for-a-mult",
+      "singularis-catalogue",
+      "singularis-supplement"
     ],
-    "machine_note": "Publication records come from the uploaded Scopus BibTeX export dated 2026-06-25."
+    "machine_note": "Separate snapshots: data/publications.json, data/publications-supplement.json and data/research-catalogue.json."
   },
   {
     "id": "claim-doi-corpus",
-    "claim": "The publication corpus includes 70 clean DOI-linked records.",
+    "claim": "The historical BibTeX export contains 70 DOI-linked records; the December 2026 catalogue contains 71.",
     "status": "doi-supported",
     "category": "scholarly_record",
     "evidence_ids": [
@@ -205,7 +207,9 @@
       "pub-scopus-2009-critical-review-of-thermoelectrics-in-modern-power",
       "pub-scopus-2009-uncharacteristic-phenomenon-in-the-nonisothermal-t",
       "pub-scopus-2008-development-of-novel-control-strategy-for-multiple",
-      "pub-scopus-2008-thermal-design-of-automobile-exhaust-based-thermoe"
+      "pub-scopus-2008-thermal-design-of-automobile-exhaust-based-thermoe",
+      "singularis-catalogue",
+      "singularis-supplement"
     ],
     "machine_note": "Each evidence item includes a DOI URL where available."
   },

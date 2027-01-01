@@ -180,7 +180,46 @@
         "@type": "Periodical",
         "name": "Scientific Reports"
       },
-      "url": "https://doi.org/10.1038/s41598-020-72309-8"
+      "url": "https://doi.org/10.1038/s41598-020-72309-8",
+      "keywords": [
+        "Doppler ultrasonography",
+        "Womersley flow",
+        "Spectral analysis and energy cascades",
+        "Turbulence",
+        "Aneurysm haemodynamics",
+        "Pulsatile and oscillatory flow",
+        "Nonlinear dynamics"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85091426040/#contribution-c1",
+          "name": "Theoretical experimental finding",
+          "description": "The study reported sensitivity to initial conditions, global hydrodynamic instability and a non-Kolmogorov kinetic-energy cascade in the analysed physiological blood-flow models and measurements. Scope: Womersley analysis, database waveforms and volunteer Doppler observations; universal physiological generalisation is not established.",
+          "about": {
+            "@id": "https://doi.org/10.1038/s41598-020-72309-8"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85091426040/#contribution-c2",
+          "name": "Theoretical proposal",
+          "description": "The study proposed revising the prevailing laminar-flow paradigm and reconsidering links between haemodynamics and vascular biology. Scope: A proposed framework, not proof of a clinical mechanism.",
+          "about": {
+            "@id": "https://doi.org/10.1038/s41598-020-72309-8"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.inat.2025.102119",
+            "name": "Qualitative meta-synthesis comparing non-Newtonian, non-Kolmogorov, and modified Krieger computational fluid dynamics models exploring the intracranial aneurysm dynamics: state of the art",
+            "datePublished": "2025"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -204,6 +243,42 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Scientific Reports"
+      },
+      "keywords": [
+        "Large-eddy simulation",
+        "Turbulence",
+        "Mechanobiology",
+        "Pulsatile and oscillatory flow"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85135267892/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study extended prior physiological-flow research through high-resolution LES of mono- and multiharmonic pulsatile flow, examining non-Kolmogorov spectra and near-wall coherent structures. Scope: Ideal straight pipe simulations, not direct in vivo replication.",
+          "about": {
+            "@id": "https://doi.org/10.1038/s41598-022-16079-5"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85135267892/#contribution-c2",
+          "name": "Scientific hypothesis",
+          "description": "The study proposed a conjecture linking near-wall momentum–viscous interactions to picoNewton-scale forces potentially relevant to endothelial mechanobiology. Scope: Explicit conjecture; cell-level causal mechanism unvalidated.",
+          "about": {
+            "@id": "https://doi.org/10.1038/s41598-022-16079-5"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1063/5.0231839",
+            "name": "The influence of non-Newtonian behaviors of blood on the hemodynamics past a bileaflet mechanical heart valve",
+            "datePublished": "2024"
+          }
+        ]
       }
     },
     {
@@ -230,7 +305,32 @@
         "Blood anisotropy",
         "Endothelial cells",
         "PicoNewton forces",
-        "Womersley flow"
+        "Womersley flow",
+        "Wall shear stress",
+        "Spectral analysis and energy cascades",
+        "Mechanobiology",
+        "Pulsatile and oscillatory flow",
+        "Nonlinear dynamics"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/105035817120/#contribution-c1",
+          "name": "Mathematical innovation",
+          "description": "The study derived an anisotropic Womersley-flow extension incorporating tensorial viscosity and analysed the nonlinear velocity–vorticity interaction in a near-wall volume. Scope: Theoretical constitutive model; biological validation is not reported.",
+          "about": {
+            "@id": "https://doi.org/10.1038/s41598-026-47474-x"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/105035817120/#contribution-c2",
+          "name": "Theoretical finding",
+          "description": "The study identified an anisotropy-induced transverse forcing signature that retains higher-harmonic power despite macroscopic inertial attenuation, providing a proposed geometry-independent baseline. Scope: Model prediction of near-wall forcing; mechanotransduction implications remain prospective.",
+          "about": {
+            "@id": "https://doi.org/10.1038/s41598-026-47474-x"
+          }
+        }
       ]
     },
     {
@@ -255,7 +355,43 @@
         "@type": "Periodical",
         "name": "Physics of Fluids"
       },
-      "url": "https://doi.org/10.1063/5.0319995"
+      "url": "https://doi.org/10.1063/5.0319995",
+      "keywords": [
+        "Womersley flow",
+        "Spectral analysis and energy cascades",
+        "Pulsatile and oscillatory flow",
+        "Wave-related flow or energy"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/105035588677/#contribution-c1",
+          "name": "Theoretical finding",
+          "description": "The study showed in a mathematical model that arterial geometry can produce resonant spectral redistribution towards shorter wavelengths while global wave energy continues to decay. Scope: Theoretical model, not clinical validation of a spectral diagnostic.",
+          "about": {
+            "@id": "https://doi.org/10.1063/5.0319995"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/105035588677/#contribution-c2",
+          "name": "Mathematical innovation",
+          "description": "The study used a spectral-broadening ratio to identify a sharp, nonmonotonic peak at an intermediate Womersley number. Scope: The abstract does not specify the numerical peak; possible diagnostic use remains prospective.",
+          "about": {
+            "@id": "https://doi.org/10.1063/5.0319995"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.euromechflu.2026.204661",
+            "name": "Reconstruction of pulsatile flow in curved pipes using physics-informed neural networks",
+            "datePublished": "2027"
+          }
+        ]
+      }
     },
     {
       "@type": "Book",
@@ -817,8 +953,69 @@
         "cerebrovascular blood flow",
         "CFD",
         "fluid dynamics",
-        "non-Newtonian fluids"
-      ]
+        "non-Newtonian fluids",
+        "Computational fluid dynamics",
+        "Wall shear stress",
+        "Non-Newtonian flow",
+        "Turbulence",
+        "Aneurysm haemodynamics",
+        "Mechanobiology",
+        "Modelling assumptions and model risk"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85068191487/#contribution-c1",
+          "name": "Critical literature synthesis",
+          "description": "A critical review informed by 1,733 published papers reported that almost 90% of aneurysm CFD studies used a Newtonian assumption and argued that this assumption might be insufficient. Scope: The 1,733 figure describes literature informing the review, not a count of independently validated simulations. The result does not invalidate every Newtonian model.",
+          "about": {
+            "@id": "https://doi.org/10.1177/0271678x19854640"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85068191487/#contribution-c2",
+          "name": "Methodological synthesis",
+          "description": "The study traced the origins of simplified aneurysm modelling assumptions, revisited wall-shear-stress misconceptions and outlined next-generation CFD research directions. Scope: Review-based methodological roadmap; not an independently validated clinical model.",
+          "about": {
+            "@id": "https://doi.org/10.1177/0271678x19854640"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.actbio.2026.11.032",
+            "name": "Computational modeling of bioresorbable flow-diverting stents: Insights into approaches for coupling hemodynamics and material degradation",
+            "datePublished": "2027"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.cag.2026.104848",
+            "name": "Line-primitive-based implicit fields for robust surface mesh reconstruction of vascular trees",
+            "datePublished": "2027"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.3389/fbioe.2026.1918602",
+            "name": "In vitro aneurysm models: a comprehensive review of 3D-printed, computational, and hydrogel platforms",
+            "datePublished": "2026"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.3390/fluids11100258",
+            "name": "Methodological Variability and Reporting Practices in Contemporary Patient-Specific Intracranial Aneurysm CFD Studies: A Review",
+            "datePublished": "2026"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.inat.2025.102119",
+            "name": "Qualitative meta-synthesis comparing non-Newtonian, non-Kolmogorov, and modified Krieger computational fluid dynamics models exploring the intracranial aneurysm dynamics: state of the art",
+            "datePublished": "2025"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -845,7 +1042,45 @@
           "@id": "https://khalid-saqr.github.io/knowledge/intracranial-aneurysm-cfd/#concept"
         }
       ],
-      "url": "https://doi.org/10.1007/s00348-020-02998-4"
+      "url": "https://doi.org/10.1007/s00348-020-02998-4",
+      "keywords": [
+        "Particle image velocimetry",
+        "Wall shear stress",
+        "Turbulence",
+        "Aneurysm haemodynamics",
+        "Pulsatile and oscillatory flow",
+        "Wall compliance or elasticity"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85087103579/#contribution-c1",
+          "name": "Experimental finding",
+          "description": "Comparative PIV measurements in idealised rigid and compliant cerebral aneurysm models demonstrated changes in phase, damping, velocity and vorticity due to wall compliance. Scope: In vitro idealised side-wall models, not a clinical outcome study.",
+          "about": {
+            "@id": "https://doi.org/10.1007/s00348-020-02998-4"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85087103579/#contribution-c2",
+          "name": "Experimental finding",
+          "description": "The study reported larger near-wall velocity oscillations and turbulent kinetic energy in the compliant model, with lower mean wall shear stress but larger temporal variation. Scope: The result concerns these particular models; other geometries can behave differently.",
+          "about": {
+            "@id": "https://doi.org/10.1007/s00348-020-02998-4"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1007/s10409-022-22162-x",
+            "name": "Experimental study on transient flow patterns in simplified saccular intracranial aneurysm models using particle image velocimetry",
+            "datePublished": "2022"
+          }
+        ]
+      }
     },
     {
       "@type": "DefinedTerm",
@@ -887,8 +1122,31 @@
         "CFD",
         "oscillating water column",
         "wave energy",
-        "Wells turbine"
-      ]
+        "Wells turbine",
+        "Computational fluid dynamics",
+        "Wave-related flow or energy"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84978901288/#contribution-c1",
+          "name": "Literature synthesis",
+          "description": "The study synthesised Wells-turbine performance and design research, identifying CFD as a useful modelling and optimisation method and outlining research challenges. Scope: Literature review, not a newly tested turbine.",
+          "about": {
+            "@id": "https://doi.org/10.1002/er.3583"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1109/ciem52821.2021.9614735",
+            "name": "On Using Wells Turbines to Harvest Wave Energy at the Black Sea. Case Study for a 5 kW Turbine",
+            "datePublished": "2021"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -927,8 +1185,31 @@
         "Entropy generation",
         "NACA airfoils",
         "Sinusoidal wave",
-        "Wells turbine"
-      ]
+        "Wells turbine",
+        "Computational fluid dynamics",
+        "Wave-related flow or energy"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84942756725/#contribution-c1",
+          "name": "Methodological finding",
+          "description": "The study applied second-law analysis to oscillating-flow Wells-turbine airfoils; reported NACA0015 second-law efficiency approximately 1.5% higher than three compared profiles. Scope: Time-dependent CFD of blades; exact percentage interpretation follows abstract wording.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.renene.2015.09.045"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.renene.2017.10.107",
+            "name": "Discussion on “Performance analysis of Wells turbine blades using the entropy generation minimization method” by Shehata, A. S., Saqr, K. M., Xiao, Q., Shahadeh, M. F. and Day, A.",
+            "datePublished": "2018"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -968,8 +1249,32 @@
         "Passive flow control method",
         "Sinusoidal flow",
         "Stall regime",
-        "Wells turbine"
-      ]
+        "Wells turbine",
+        "Computational fluid dynamics",
+        "Large-eddy simulation",
+        "Wave-related flow or energy"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85015370407/#contribution-c1",
+          "name": "Engineering finding",
+          "description": "The study reported that passive flow control increased torque coefficient by more than 40% within stall and more than 17% before stall and delayed stall for a simulated Wells-turbine blade section. Scope: Time-dependent isolated-airfoil CFD, not full-scale turbine field testing.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.oceaneng.2017.03.010"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.3390/fluids11110287",
+            "name": "Passive Flow Control of a NACA 0015 Wells Turbine Airfoil Using a Single Inclined Suction Slot",
+            "datePublished": "2026"
+          }
+        ]
+      }
     },
     {
       "@type": "DefinedTerm",
@@ -1011,8 +1316,30 @@
         "indoor temperature",
         "indoor thermal comfort",
         "PCM",
-        "thermal energy storage"
-      ]
+        "thermal energy storage",
+        "Phase change materials"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85041135728/#contribution-c1",
+          "name": "Literature synthesis",
+          "description": "The study reviewed phase-change materials for indoor thermal comfort, highlighting organic PCM advantages and limited literature on eutectic materials despite high storage density. Scope: Review-derived observations; no new building energy savings measured.",
+          "about": {
+            "@id": "https://doi.org/10.1002/er.4000"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.matpr.2022.09.066",
+            "name": "Thermal performance of cool roofs incorporated with phase change materials: A review",
+            "datePublished": "2022"
+          }
+        ]
+      }
     },
     {
       "@type": "DefinedTerm",
@@ -1050,8 +1377,30 @@
       "keywords": [
         "Automotive waste heat recovery",
         "Energy management",
-        "Thermoelectric power generation"
-      ]
+        "Thermoelectric power generation",
+        "Thermoelectrics"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/41749105498/#contribution-c1",
+          "name": "Literature synthesis",
+          "description": "The study identified thermal-design challenges for automotive exhaust thermoelectric generators, including heat exchangers, temperature gradients and system heat losses. Scope: Historical review; no new thermoelectric system efficiency demonstrated.",
+          "about": {
+            "@id": "https://doi.org/10.1007/s12239-008-0020-y"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.4028/www.scientific.net/msf.743-744.88",
+            "name": "Thermal Optimization of Exhaust-Based Thermoelectric Generator",
+            "datePublished": "2013"
+          }
+        ]
+      }
     },
     {
       "@type": "DefinedTerm",
@@ -1086,7 +1435,33 @@
         "fluid-structure interaction",
         "pattern formation",
         "steady streaming",
-        "Womersley flow"
+        "Womersley flow",
+        "Fluid–structure interaction",
+        "Wall shear stress",
+        "Pulsatile and oscillatory flow",
+        "Nonlinear dynamics",
+        "Ginzburg–Landau equations",
+        "Wall compliance or elasticity"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/105045948722/#contribution-c1",
+          "name": "Mathematical innovation",
+          "description": "The study derived a complex Ginzburg–Landau envelope equation from a weakly nonlinear coupled compliant-tube flow problem near a neutral oscillatory state. Scope: Asymptotic theoretical framework; abstract omits several mathematical symbols, so no parameter values inferred.",
+          "about": {
+            "@id": "https://doi.org/10.1088/1873-7005/ae7abc"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/105045948722/#contribution-c2",
+          "name": "Theoretical finding",
+          "description": "The study used instability-occupancy and second-order transport diagnostics to identify a finite modulational-instability band and streaming amplification with positive mean wall shear and negative net streaming flux under the adopted convention. Scope: Sampled parameter domain and sign convention; does not imply mean-flow reversal.",
+          "about": {
+            "@id": "https://doi.org/10.1088/1873-7005/ae7abc"
+          }
+        }
       ]
     },
     {
@@ -1131,8 +1506,44 @@
         "Turbulent kinetic energy",
         "Wall compliance",
         "Wall shear stress",
-        "Wall shear stress gradient"
-      ]
+        "Wall shear stress gradient",
+        "Particle image velocimetry",
+        "Turbulence",
+        "Aneurysm haemodynamics",
+        "Pulsatile and oscillatory flow",
+        "Rheology",
+        "Wall compliance or elasticity"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/105008214100/#contribution-c1",
+          "name": "Experimental method",
+          "description": "The study used the same full-scale patient-specific silicone aneurysm phantom under different surrounding-fluid conditions to compare deformable and nondeformable walls using orthogonal-plane PIV. Scope: In vitro single phantom and two-dimensional measurements.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.medengphy.2025.104381"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/105008214100/#contribution-c2",
+          "name": "Experimental finding",
+          "description": "The study reported greater wall-shear-stress gradients on the perpendicular plane than the median plane, and lower turbulent kinetic energy in the deformable model. Scope: Geometry- and experiment-specific; not equivalent to results in idealised aneurysms.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.medengphy.2025.104381"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.47836/mjmhs.v21.i6.1416",
+            "name": "Effect of High-Porosity Endovascular Coiling on Hemodynamics and Thrombosis Formation in Middle Cerebral Artery Aneurysm: A CFD–PIV Study",
+            "datePublished": "2025"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1161,8 +1572,39 @@
         "Egyptian Court of Cassation",
         "Frame semantics",
         "Judicial authority",
-        "Natural Language Processing"
-      ]
+        "Natural Language Processing",
+        "Computational language analysis"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/105007886037/#contribution-c1",
+          "name": "Methodological innovation",
+          "description": "The study integrated NLP, frame semantics, appraisal theory and close reading in a computational forensic analysis of 200 Egyptian Court of Cassation abortion rulings from 1990–2023. Scope: Findings are corpus-specific interpretations, not general conclusions about all Egyptian law.",
+          "about": {
+            "@id": "https://doi.org/10.1007/s11196-025-10300-0"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/105007886037/#contribution-c2",
+          "name": "Analytical finding",
+          "description": "The study reported patterns of doctrinal modification, selective precedent, forensic evidence and omission of religious or international legal discourse in the selected rulings. Scope: Interpretive discourse analysis; not a causal demonstration of legal secularisation.",
+          "about": {
+            "@id": "https://doi.org/10.1007/s11196-025-10300-0"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1515/lass-2025-0055",
+            "name": "Introduction to the special issue Forensic Linguistics in the Digital Era: Where Do We Go from Here?",
+            "datePublished": "2025"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1196,7 +1638,38 @@
         "@type": "Periodical",
         "name": "Journal of Applied Physics"
       },
-      "url": "https://doi.org/10.1063/5.0085417"
+      "url": "https://doi.org/10.1063/5.0085417",
+      "keywords": [
+        "Particle image velocimetry",
+        "Fluid–structure interaction",
+        "Wall shear stress",
+        "Spectral analysis and energy cascades",
+        "Model validation and experimental comparison",
+        "Aneurysm haemodynamics",
+        "Pulsatile and oscillatory flow",
+        "Wall compliance or elasticity"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85130286764/#contribution-c1",
+          "name": "Experimental finding",
+          "description": "The study used PIV in a full-scale patient-specific elastic aneurysm phantom to show suppression of shear-stress magnitude near stagnation and attenuation of kinetic-energy fluctuations relative to a rigid wall. Scope: Wall-shear-stress gradient around stagnation did not differ between models; in vitro only.",
+          "about": {
+            "@id": "https://doi.org/10.1063/5.0085417"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.3389/fphy.2025.1500137",
+            "name": "Relativistic nonlinear Thomson scattering of excited electron in ultra-tightly focused circularly polarized laser pulses with different beam waist radius",
+            "datePublished": "2025"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1252,8 +1725,31 @@
         "Fluid Structure Interaction",
         "Shear Stress",
         "Stiffness",
-        "Trabecular Bone"
-      ]
+        "Trabecular Bone",
+        "Fluid–structure interaction",
+        "Mechanobiology"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85125525290/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study coupled marrow and trabecular bone via FSI, reporting 0.01–0.27 Pa shear stresses during simulated normal walking. Scope: Model suggests minimal cellular response; no direct cellular validation.",
+          "about": {
+            "@id": "https://doi.org/10.1177/14644207221080115"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1186/s12938-022-01051-1",
+            "name": "The role of bone marrow on the mechanical properties of trabecular bone: a systematic review",
+            "datePublished": "2022"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1287,7 +1783,45 @@
         "@type": "Periodical",
         "name": "AIP Advances"
       },
-      "url": "https://doi.org/10.1063/5.0076271"
+      "url": "https://doi.org/10.1063/5.0076271",
+      "keywords": [
+        "Large-eddy simulation",
+        "Non-Newtonian flow",
+        "Spectral analysis and energy cascades",
+        "Turbulence",
+        "Pulsatile and oscillatory flow",
+        "Rheology"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85123776815/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "High-resolution LES of patient-specific carotid models reported non-Kolmogorov turbulence and reduced downstream velocity and rheological oscillations after stenting. Scope: Computational patient-specific models; clinical benefit not demonstrated by these simulations.",
+          "about": {
+            "@id": "https://doi.org/10.1063/5.0076271"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85123776815/#contribution-c2",
+          "name": "Numerical finding",
+          "description": "The study reported restoration of the inverse kinetic-energy cascade after stenting and changes in near-wall cascade behaviour. Scope: Model-based spectral findings, not independent clinical validation.",
+          "about": {
+            "@id": "https://doi.org/10.1063/5.0076271"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.euromechflu.2026.204488",
+            "name": "Patient-specific CFD-PIV assessment of carotid hemodynamics and atherogenic risk",
+            "datePublished": "2026"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1309,7 +1843,46 @@
         "@type": "Periodical",
         "name": "PLoS ONE"
       },
-      "url": "https://doi.org/10.1371/journal.pone.0245775"
+      "url": "https://doi.org/10.1371/journal.pone.0245775",
+      "keywords": [
+        "Direct numerical simulation",
+        "Non-Newtonian flow",
+        "Spectral analysis and energy cascades",
+        "Swirling or vortex flow",
+        "Aneurysm haemodynamics",
+        "Pulsatile and oscillatory flow",
+        "Rheology"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85100390540/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "DNS of an idealised carotid bifurcation showed blood shear-thinning materially affects kinetic-energy cascade rates and vortex identification. Scope: Idealised model; under- or over-estimation depends on Reynolds number.",
+          "about": {
+            "@id": "https://doi.org/10.1371/journal.pone.0245775"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85100390540/#contribution-c2",
+          "name": "Theoretical interpretation",
+          "description": "The study identified coherent structures at boundary-flow frequencies and discussed possible implications for endothelial regulation. Scope: Biological link is proposed rather than experimentally confirmed.",
+          "about": {
+            "@id": "https://doi.org/10.1371/journal.pone.0245775"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1007/s00276-024-03351-8",
+            "name": "Investigation of the morphometric characteristics of internal carotid artery between sexes and in patients with intracranial aneurysms",
+            "datePublished": "2024"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1337,7 +1910,10 @@
         "@type": "Periodical",
         "name": "Scientific Reports"
       },
-      "url": "https://doi.org/10.1038/s41598-020-62862-7"
+      "url": "https://doi.org/10.1038/s41598-020-62862-7",
+      "keywords": [
+        "Computational fluid dynamics"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1359,8 +1935,42 @@
         "computational fluid dynamics",
         "haemodynamics",
         "Krieger model",
-        "quasi-mechanistic model"
-      ]
+        "quasi-mechanistic model",
+        "Computational fluid dynamics",
+        "Wall shear stress",
+        "Non-Newtonian flow",
+        "Aneurysm haemodynamics"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85084996952/#contribution-c1",
+          "name": "Computational innovation",
+          "description": "The study implemented a modified Krieger suspension-viscosity model in aneurysm CFD and supplied C# code as supplementary material. Scope: First-in-CFD claim is author-reported; historical priority not independently verified.",
+          "about": {
+            "@id": "https://doi.org/10.1177/0954411920917531"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85084996952/#contribution-c2",
+          "name": "Numerical finding",
+          "description": "The study reported lower wall-shear-stress and generally higher pressure predictions from modified Krieger modelling than Newtonian and power-law models in four ruptured aneurysms. Scope: Clinical relevance proposed, not validated in outcome studies.",
+          "about": {
+            "@id": "https://doi.org/10.1177/0954411920917531"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.inat.2025.102119",
+            "name": "Qualitative meta-synthesis comparing non-Newtonian, non-Kolmogorov, and modified Krieger computational fluid dynamics models exploring the intracranial aneurysm dynamics: state of the art",
+            "datePublished": "2025"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1401,8 +2011,40 @@
         "endothelial cells",
         "mechano-miRNAs",
         "microRNA",
-        "wall shear stress"
-      ]
+        "wall shear stress",
+        "Wall shear stress",
+        "Aneurysm haemodynamics"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85077840479/#contribution-c1",
+          "name": "Experimental finding",
+          "description": "The study reported five flow-responsive microRNAs in human carotid endothelial cells that the authors considered previously unreported in this context. Scope: In vitro study; historical priority has not been independently established.",
+          "about": {
+            "@id": "https://doi.org/10.1002/jcp.29436"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85077840479/#contribution-c2",
+          "name": "Experimental finding",
+          "description": "The study reported low-shear proapoptotic and high-shear proliferative/proinflammatory expression patterns, including differential regulation of KLF2/KLF4 and other genes. Scope: In vitro gene-expression study; not a clinical causal result.",
+          "about": {
+            "@id": "https://doi.org/10.1002/jcp.29436"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.isci.2024.111265",
+            "name": "Distinct brain and lung endothelial miRNA/mRNA profiles after exposure to Plasmodium falciparum-infected red blood cells",
+            "datePublished": "2024"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1435,8 +2077,31 @@
         "electricity",
         "exergy",
         "hydropower plant",
-        "renewable energy"
-      ]
+        "renewable energy",
+        "Exergy analysis",
+        "Turbulence"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85074774552/#contribution-c1",
+          "name": "Engineering finding",
+          "description": "The study used operational data from El Roseires hydropower plant to quantify exergy destruction, reporting 20.6 MW in August and 106.1 MW in December. Scope: Plant-specific seasonal observations and thermodynamic analysis.",
+          "about": {
+            "@id": "https://doi.org/10.1002/ep.13362"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.ijft.2024.100930",
+            "name": "Energy, exergy and advanced exergy analyses on Garri “1” combined cycle power plant of Sudan",
+            "datePublished": "2024"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1464,8 +2129,33 @@
         "CFD",
         "Non-Newtonian fluid",
         "Pressure drop",
-        "Shear rate"
-      ]
+        "Shear rate",
+        "Computational fluid dynamics",
+        "Wall shear stress",
+        "Non-Newtonian flow",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85087088876/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study showed substantial pressure-drop and wall-shear-stress differences between Newtonian and power-law flow in idealised straight and curved pipes at physiological shear rates. Scope: Steady model with shear rates 20–200 s⁻¹ and Reynolds numbers 50–200; no universal clinical inference.",
+          "about": {
+            "@id": "https://doi.org/10.37934/arfmts.69.1.148162"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1002/eng2.12779",
+            "name": "Computational fluid dynamics of coronary arteries with implanted stents: Effects of Newtonian and non‐Newtonian blood flows",
+            "datePublished": "2023"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1496,7 +2186,45 @@
         "@type": "Periodical",
         "name": "Journal of Renewable and Sustainable Energy"
       },
-      "url": "https://doi.org/10.1063/5.0012272"
+      "url": "https://doi.org/10.1063/5.0012272",
+      "keywords": [
+        "Computational fluid dynamics",
+        "Blade element momentum",
+        "Neural networks",
+        "Model validation and experimental comparison",
+        "Wind turbines",
+        "Erosion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85094903598/#contribution-c1",
+          "name": "Computational innovation",
+          "description": "The study coupled CFD, blade-element momentum analysis and a neural network to investigate wind-turbine blade erosion and performance in sandstorms. Scope: Model intended for further development; no field-deployed monitoring system demonstrated.",
+          "about": {
+            "@id": "https://doi.org/10.1063/5.0012272"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85094903598/#contribution-c2",
+          "name": "Numerical finding",
+          "description": "The study predicted 10–30% lower wind-turbine power in the studied debris-flow conditions compared with clean conditions. Scope: Model-specific simulated conditions; not a universal power-loss range.",
+          "about": {
+            "@id": "https://doi.org/10.1063/5.0012272"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.rser.2026.117650",
+            "name": "Dust-induced degradation of wind turbines: A comprehensive critical review of research trends, knowledge gaps, aerodynamic degradation, structural implications, and mitigation strategies",
+            "datePublished": "2027"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1524,7 +2252,34 @@
         "@type": "Periodical",
         "name": "Scientific Reports"
       },
-      "url": "https://doi.org/10.1038/s41598-020-60683-2"
+      "url": "https://doi.org/10.1038/s41598-020-60683-2",
+      "keywords": [
+        "Computational fluid dynamics",
+        "Large-eddy simulation",
+        "Non-Newtonian flow",
+        "Swirling or vortex flow"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85080839553/#contribution-c1",
+          "name": "Exploratory numerical finding",
+          "description": "High-resolution LES of five early-stage Moyamoya patients identified complex vortex-related flow redistribution and partial blood-hammer phenomena as possible mechanisms of haemodynamic insufficiency. Scope: Exploratory computational study; no causal proof of clinical symptoms or therapeutic response.",
+          "about": {
+            "@id": "https://doi.org/10.1038/s41598-020-60683-2"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.3390/bioengineering10010077",
+            "name": "Computational Modelling of Cerebral Blood Flow Rate at Different Stages of Moyamoya Disease in Adults and Children",
+            "datePublished": "2023"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1558,8 +2313,43 @@
         "Blood viscosity",
         "Doppler ultrasound",
         "Intracranial hemodynamics",
-        "Non-Newtonian flow"
-      ]
+        "Non-Newtonian flow",
+        "Computational fluid dynamics",
+        "Doppler ultrasonography",
+        "Wall shear stress",
+        "Rheology",
+        "Modelling assumptions and model risk"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85058119744/#contribution-c1",
+          "name": "Experimental analytical finding",
+          "description": "The study used Doppler measurements in 16 subjects and analytical viscosity models to report Newtonian versus non-Newtonian wall-shear-stress differences of −27% to +30% (0.2–2.2 Pa). Scope: Small sample and specified analytical models; not a universal clinical error interval.",
+          "about": {
+            "@id": "https://doi.org/10.1007/s11517-018-1926-9"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85058119744/#contribution-c2",
+          "name": "Statistical finding",
+          "description": "The study reported statistically significant viscosity-model differences in internal carotid shear-stress estimates (P < 0.0001). Scope: Model-comparison statistics; not direct measurement of wall stress.",
+          "about": {
+            "@id": "https://doi.org/10.1007/s11517-018-1926-9"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.inat.2025.102119",
+            "name": "Qualitative meta-synthesis comparing non-Newtonian, non-Kolmogorov, and modified Krieger computational fluid dynamics models exploring the intracranial aneurysm dynamics: state of the art",
+            "datePublished": "2025"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1575,7 +2365,21 @@
         "@type": "Periodical",
         "name": "Computers in Biology and Medicine"
       },
-      "url": "https://doi.org/10.1016/j.compbiomed.2019.01.012"
+      "url": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "keywords": [
+        "Wall shear stress",
+        "Aneurysm haemodynamics"
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1177/0271678x19854640",
+            "name": "What does computational fluid dynamics tell us about intracranial aneurysms? A meta-analysis and critical review",
+            "datePublished": "2019"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1605,8 +2409,32 @@
         "Combustor design",
         "Flameless combustors",
         "Gas turbine combustors",
-        "Recirculation and mixing"
-      ]
+        "Recirculation and mixing",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Combustion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85050944141/#contribution-c1",
+          "name": "Methodological innovation",
+          "description": "The study developed correlations linking recirculation thresholds, excess air and geometry for preliminary evaluation of flameless combustor designs. Scope: Nonreacting CFD under specified lab-scale configurations; not general performance proof.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.actaastro.2018.07.054"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.tsep.2026.104890",
+            "name": "Numerical and experimental analysis of the thermal performance and industrial validation of a flameless combustion system for clay drying",
+            "datePublished": "2026"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1640,7 +2468,21 @@
         "Multiphase flow",
         "Sandy environment",
         "Wind energy",
-        "Wind turbine"
+        "Wind turbine",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Wind turbines"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85035111796/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study predicted up to 28% reduction in lift coefficient for a wind-turbine airfoil under studied dusty-flow conditions; clean-flow simulation compared with experiment. Scope: Two-dimensional airfoil model; not a universal turbine power-loss value.",
+          "about": {
+            "@id": "https://doi.org/10.11113/jt.v79.11877"
+          }
+        }
       ]
     },
     {
@@ -1678,8 +2520,33 @@
         "Efficiency",
         "Energy",
         "Energy analysis",
-        "Fuel"
-      ]
+        "Fuel",
+        "Exergy analysis",
+        "Entropy generation",
+        "Combustion",
+        "Thermoelectrics"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85019608741/#contribution-c1",
+          "name": "Engineering finding",
+          "description": "The study identified combustion chambers as the largest exergy-destruction source at Garri 2 combined-cycle plant (63%); reported plant thermal and exergetic efficiencies of 38% and 49%. Scope: Approximately 180 MW plant; not a generic combined-cycle estimate.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.rser.2017.05.077"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.ijft.2024.100930",
+            "name": "Energy, exergy and advanced exergy analyses on Garri “1” combined cycle power plant of Sudan",
+            "datePublished": "2024"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1707,8 +2574,34 @@
         "Opening ratio",
         "Partially open cavity",
         "RANS",
-        "Turbulent flow"
-      ]
+        "Turbulent flow",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Doppler ultrasonography",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85038637481/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study reported effects of opening ratio on turbulent heat and mass transfer in partially open cavities; maximum Nusselt number occurred at higher opening ratios. Scope: RANS study validated against a particular LDV benchmark.",
+          "about": {
+            "@id": "https://doi.org/10.2298/tsci150309126a"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1177/09544089241272861",
+            "name": "Numerical investigation on effects of swirl and offset ratio on hydro-thermal transport phenomena and irreversibility generation of turbulent jet flow",
+            "datePublished": "2024"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1738,8 +2631,32 @@
         "Computational fluid dynamics",
         "Numerical simulation",
         "Subsea pipeline",
-        "Turbulence models"
-      ]
+        "Turbulence models",
+        "Finite-volume methods",
+        "Turbulence",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85017518630/#contribution-c1",
+          "name": "Comparative finding",
+          "description": "The study compared four turbulence closures with measurements and assessed trench versus double-barrier subsea-pipeline protection; relative performance changed with geometry. Scope: Simulation of defined geometries and currents, not certified design advice.",
+          "about": {
+            "@id": "https://doi.org/10.1177/1475090216632017"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1177/14750902221127755",
+            "name": "Modeling and assessment of accidental subsea gas leakage using a coupled computational fluid dynamics and machine learning approaches",
+            "datePublished": "2022"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1779,8 +2696,31 @@
         "Blade performance",
         "CFD",
         "marine current turbines",
-        "NACA foil"
-      ]
+        "NACA foil",
+        "Computational fluid dynamics",
+        "Turbulence"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85029513880/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study computed lift and drag characteristics of a modified marine-current turbine hydrofoil, finding peak lift-to-drag performance at 7° in the studied cases. Scope: Steady two-dimensional CFD at specified Reynolds number, not full turbine performance.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.egypro.2017.07.143"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.enconman.2023.117608",
+            "name": "Robust optimization of a marine current turbine using a novel robustness criterion",
+            "datePublished": "2023"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1811,8 +2751,42 @@
         "Finite volume method",
         "GPU accelerated",
         "Lid-driven cavity flow",
-        "Numerical method"
-      ]
+        "Numerical method",
+        "Computational fluid dynamics",
+        "Finite-volume methods",
+        "GPU computing",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84991204781/#contribution-c1",
+          "name": "Computational innovation",
+          "description": "The study provided a GPU-accelerated finite-volume steady lid-driven cavity solver and verified second-order spatial benchmarking results on grids up to 1301 × 1301. Scope: Two-dimensional steady cases in the reported Reynolds-number interval; no general hardware speed claim.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.aej.2016.09.013"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84991204781/#contribution-c2",
+          "name": "Literature synthesis",
+          "description": "Compiled and compared published cavity-flow validation benchmarks in tabular form. Scope: Benchmark compilation is not a new fluid-mechanics discovery.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.aej.2016.09.013"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1186/s40712-019-0104-7",
+            "name": "Comparison of varieties of numerical methods applied to lid-driven cavity flow: coupling algorithms, staggered grid vs. collocated grid, and FUDS vs. SUDS",
+            "datePublished": "2019"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1845,7 +2819,20 @@
         "Lid-Driven Cavity flow",
         "Linear equation solver",
         "OpenMP",
-        "parallelization"
+        "parallelization",
+        "Computational fluid dynamics",
+        "Finite-volume methods"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85114035623/#contribution-c1",
+          "name": "Computational innovation",
+          "description": "The study parallelised the strongly implicit finite-volume linear solver with OpenMP wavefront scheduling, reporting a 26% reduction in solution time for a lid-driven cavity case. Scope: Single reported benchmark, not a universal speedup.",
+          "about": {
+            "@id": "https://doi.org/10.1109/iccta40200.2016.9512940"
+          }
+        }
       ]
     },
     {
@@ -1877,8 +2864,44 @@
         "Heat exchangers",
         "Matlab",
         "Nonlinear regression",
-        "Swirl flow"
-      ]
+        "Swirl flow",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Heat transfer",
+        "Model validation and experimental comparison",
+        "Nonlinear dynamics"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84960921677/#contribution-c1",
+          "name": "Mathematical innovation",
+          "description": "The study mapped entropy augmentation and Bejan number over 77 swirl-enhanced pipe-flow scenarios and identified parameter combinations yielding unity entropy augmentation. Scope: CFD compared with published laser Doppler anemometry measurements; results are specific to the studied flow.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.applthermaleng.2016.02.014"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84960921677/#contribution-c2",
+          "name": "Software innovation",
+          "description": "The study provided MATLAB codes correlating entropy augmentation and Bejan number with wall-fluid temperature difference and swirl intensity. Scope: Correlation design aid, not an independently certified heat-exchanger design tool.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.applthermaleng.2016.02.014"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1007/s13762-022-04198-5",
+            "name": "Minimization of entropy generation in natural convection using optimum isothermal heaters: CFD analysis",
+            "datePublished": "2022"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1911,8 +2934,37 @@
         "blade aerodynamics",
         "blade erosion",
         "surface roughness",
-        "wind turbine"
-      ]
+        "wind turbine",
+        "Wind turbines",
+        "Erosion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84977139296/#contribution-c1",
+          "name": "Literature synthesis",
+          "description": "The study reviewed the effects of blade surface roughness, including sand and ice, on horizontal-axis wind-turbine aerodynamic performance and research directions. Scope: The abstract claims first review status; historical priority has not been independently established.",
+          "about": {
+            "@id": "https://doi.org/10.1002/er.3580"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.rser.2026.117650",
+            "name": "Dust-induced degradation of wind turbines: A comprehensive critical review of research trends, knowledge gaps, aerodynamic degradation, structural implications, and mitigation strategies",
+            "datePublished": "2027"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1063/5.0295116",
+            "name": "A comprehensive review of engineered surface roughness on the aerodynamic performance of horizontal-axis and vertical-axis wind turbine blades",
+            "datePublished": "2026"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1948,7 +3000,28 @@
         "Greenhouse",
         "Humidification-dehumidification",
         "TPV"
-      ]
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84978264424/#contribution-c1",
+          "name": "Engineering innovation",
+          "description": "The study analysed a greenhouse integrating transparent photovoltaics and humidification–dehumidification water production, predicting 8.3–13 L/m²/day water production in studied conditions. Scope: Analytical design; transparent PV supplied about 10% of electricity needs, requiring additional panels.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.solener.2016.07.017"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.nexus.2025.100469",
+            "name": "Food-energy-water nexus with agrivoltaics integration in greenhouses for sustainable food production: A review",
+            "datePublished": "2025"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -1978,8 +3051,31 @@
         "air quality",
         "flow structure",
         "pollutant dispersion",
-        "Urban street canyon"
-      ]
+        "Urban street canyon",
+        "Computational fluid dynamics",
+        "Pollutant dispersion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84905975862/#contribution-c1",
+          "name": "Literature synthesis",
+          "description": "The study synthesised how street-canyon geometry, meteorology, obstructions and pollutant chemistry influence urban dispersion, identifying methodological inconsistencies. Scope: Review of diverse methods and conditions, not a new city-scale prediction.",
+          "about": {
+            "@id": "https://doi.org/10.1177/0037549714528046"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.envpol.2021.116971",
+            "name": "A review of strategies for mitigating roadside air pollution in urban street canyons",
+            "datePublished": "2021"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2018,8 +3114,31 @@
         "Biomass",
         "Flameless combustion",
         "Ignition time",
-        "Mass loss"
-      ]
+        "Mass loss",
+        "Combustion",
+        "Nitrogen oxides"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84897727140/#contribution-c1",
+          "name": "Literature synthesis",
+          "description": "The study summarised research on biomass in flameless combustion, identifying reports of lower pollutant emissions, mass loss and ignition time. Scope: Literature synthesis, not a new controlled experiment; outcomes vary with fuel and operating conditions.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.rser.2014.01.079"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "@id": "https://doi.org/10.1016/b978-0-323-85244-9.00013-7",
+            "name": "Biomass and biogas flameless combustion",
+            "datePublished": "2022"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2043,8 +3162,44 @@
         "CFD",
         "Entropy generation",
         "Swirl intensity",
-        "Turbulence modeling"
-      ]
+        "Turbulence modeling",
+        "Computational fluid dynamics",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Finite-volume methods",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Heat transfer"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84902357362/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study showed that inlet swirl intensity and downstream swirl decay affect heat transfer and local viscous-dissipation entropy generation, especially in the Rankine vortex core. Scope: Simulated incompressible turbulent nonisothermal pipe flow, compared with published LDV measurements.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.applthermaleng.2014.05.059"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84902357362/#contribution-c2",
+          "name": "Methodological innovation",
+          "description": "The study proposed a CFD-based empirical correlation for entropy augmentation as a function of swirl number. Scope: Correlation is conditioned on the model and flow regime studied.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.applthermaleng.2014.05.059"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.applthermaleng.2021.117643",
+            "name": "Thermo-hydraulic performance of tube with decaying swirl flow generators",
+            "datePublished": "2022"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2077,8 +3232,32 @@
         "CFD",
         "Entropy generation",
         "NACA airfoils",
-        "Wells turbine"
-      ]
+        "Wells turbine",
+        "Computational fluid dynamics",
+        "Model validation and experimental comparison",
+        "Wave-related flow or energy"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84905693180/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study reported about 12% lower viscous-dissipation entropy generation for NACA0015 than three compared Wells-turbine blade profiles at 10° incidence. Scope: Preliminary validated two-dimensional steady-flow simulations.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.egypro.2014.06.099"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1007/s11012-015-0330-x",
+            "name": "Improved design of Wells turbine for wave energy conversion using entropy generation",
+            "datePublished": "2015"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2108,8 +3287,31 @@
         "Erosion-corrosion",
         "Laminar flow",
         "Slurry seawater",
-        "Turbulent flow"
-      ]
+        "Turbulent flow",
+        "Turbulence",
+        "Erosion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84921469929/#contribution-c1",
+          "name": "Experimental method",
+          "description": "The study used spectrometric measurements to characterise erosion-corrosion in a seawater pipe bend and proposed empirical rate correlations for laminar and turbulent regimes. Scope: Specific fitting, material and tested flow conditions.",
+          "about": {
+            "@id": "https://doi.org/10.1186/s40712-014-0022-7"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.wear.2016.05.006",
+            "name": "Effects of laser surface melting on erosion–corrosion of X65 steel in liquid–solid jet impingement conditions",
+            "datePublished": "2016"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2136,8 +3338,34 @@
         "Entropy",
         "Nuclear reactor",
         "Rayleigh number",
-        "Second law analysis"
-      ]
+        "Second law analysis",
+        "Computational fluid dynamics",
+        "Finite-volume methods",
+        "Entropy generation",
+        "Heat transfer",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84903123887/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study found exponential increase in entropy augmentation with isotropic heating intensity in simulated natural convection, with heat-transfer entropy generation about an order of magnitude above frictional generation. Scope: Laminar square-cavity simulations; model-dependent result.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.enconman.2014.05.093"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.aej.2016.02.030",
+            "name": "Three dimensional analysis of natural convection and entropy generation in a sharp edged finned cavity",
+            "datePublished": "2016"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2163,7 +3391,24 @@
         "Laminar flamelet model",
         "Numerical analysis",
         "PDF",
-        "Turbulence"
+        "Turbulence",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Finite-volume methods",
+        "Entropy generation",
+        "Swirling or vortex flow",
+        "Combustion",
+        "Heat transfer"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84884799215/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study reported increased entropy-generation rate in modelled hydrogen-enriched swirl-stabilised flames, attributed to heat-transfer irreversibility. Scope: Closely related to 2013 study; not independent corroboration.",
+          "about": {
+            "@id": "https://doi.org/10.4028/www.scientific.net/amm.388.280"
+          }
+        }
       ]
     },
     {
@@ -2194,8 +3439,32 @@
         "Eddy Dissipation Model",
         "Non-premixed",
         "Presumed Probability Density Function (PDF) Model",
-        "Turbulent combustion simulation"
-      ]
+        "Turbulent combustion simulation",
+        "Turbulence",
+        "Combustion",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84874399244/#contribution-c1",
+          "name": "Comparative finding",
+          "description": "The study evaluated eddy-dissipation and presumed-PDF combustion models against temperature measurements for a turbulent non-premixed methane flame. Scope: Abstract does not state a universal winning model.",
+          "about": {
+            "@id": "https://doi.org/10.1063/1.4704240"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.csite.2020.100610",
+            "name": "Numerical study of inlet air swirl intensity effect of a Methane-Air Diffusion Flame on its combustion characteristics",
+            "datePublished": "2020"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2226,8 +3495,41 @@
         "Decaying vortex",
         "OpenFOAM ®",
         "Turbulence modeling",
-        "Vortex flow"
-      ]
+        "Vortex flow",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84861882061/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study reported a Rankine-type structure with forced and free vortex regions and exponential swirl decay in annular vortex flow. Scope: Three-dimensional CFD under studied conditions.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.apm.2011.11.082"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84861882061/#contribution-c2",
+          "name": "Mathematical innovation",
+          "description": "The study derived coefficients for an exponential vortex-decay correlation from computed local velocities. Scope: Calibration restricted to the analysed annular configuration.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.apm.2011.11.082"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.apm.2020.07.037",
+            "name": "Modeling capabilities of unsteady RANS for the simulation of turbulent swirling flow in an annular bluff-body combustor geometry",
+            "datePublished": "2021"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2254,7 +3556,20 @@
         "deflagration to detonation transition",
         "Pulse detonation engine",
         "Shchelkin spiral",
-        "thrust force"
+        "thrust force",
+        "Combustion",
+        "Detonation"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84874417842/#contribution-c1",
+          "name": "Experimental investigation",
+          "description": "The study reported direct laboratory thrust measurements in a pulse-detonation propulsion experiment. Scope: High-level bibliographic description only; operational details omitted.",
+          "about": {
+            "@id": "https://doi.org/10.1063/1.4704344"
+          }
+        }
       ]
     },
     {
@@ -2279,8 +3594,32 @@
         "Hydrogen enriched combustion",
         "Laminar flamelet model",
         "Numerical simulation",
-        "Swirling flame"
-      ]
+        "Swirling flame",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84861578642/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study characterised changes in methane-air swirling flame temperature distribution and NO emissions under hydrogen enrichment; predicted a smaller hot region and increasing peak temperature and NO emissions. Scope: Modelled unconfined swirling flame, dependent on composition and closures.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.020"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2025.109830",
+            "name": "Hydrogen enrichment effects on combustion dynamics and emissions in a hydrogen/methane combustor",
+            "datePublished": "2025"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2307,7 +3646,22 @@
         "combustion",
         "flame aerodynamics",
         "Large eddy simulation",
-        "vortex"
+        "vortex",
+        "Large-eddy simulation",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84874423888/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study used highly resolved LES of a nonreacting asymmetric vortex combustor to identify a central and two secondary recirculation regions and a forced-vortex field. Scope: Nonreacting simulation; not evidence of combustion performance.",
+          "about": {
+            "@id": "https://doi.org/10.1063/1.4704242"
+          }
+        }
       ]
     },
     {
@@ -2339,8 +3693,35 @@
         "Eddy dissipation model",
         "OpenFOAM",
         "Radiation heat transfer",
-        "Turbulent combustion"
-      ]
+        "Turbulent combustion",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion",
+        "Heat transfer",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84861571295/#contribution-c1",
+          "name": "Software innovation",
+          "description": "The study integrated simplified P-N radiation modelling into the EdmFoam1.5 OpenFOAM solver and compared predictions with experimental flame data. Scope: Radiation improved the jet-flame predictions more clearly than the swirling-flame case.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2012.03.009"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1115/1.4049740",
+            "name": "Computational Fluid Dynamics Study of a Nonpremixed Turbulent Flame Using openfoam : Effect of Chemical Mechanisms and Turbulence Models",
+            "datePublished": "2021"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2363,8 +3744,30 @@
       "keywords": [
         "Energy management",
         "Malaysian road transport",
-        "Wind energy"
-      ]
+        "Wind energy",
+        "Wind turbines"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/79955897168/#contribution-c1",
+          "name": "Engineering proposal",
+          "description": "The study estimated Malaysian highway vehicle aerodynamic energy losses above 1.2 MTOE annually since 2002 and preliminarily proposed harvesting them for highway lighting. Scope: Historical estimate and conceptual proposal, not a demonstrated net-energy system.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.enpol.2011.03.034"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1080/01998595.2018.11969276",
+            "name": "Feasibility of Highway Energy Harvesting Using a Vertical Axis Wind Turbine",
+            "datePublished": "2018"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2380,7 +3783,21 @@
         "@type": "Periodical",
         "name": "International Journal of Hydrogen Energy"
       },
-      "url": "https://doi.org/10.1016/j.ijhydene.2010.11.001"
+      "url": "https://doi.org/10.1016/j.ijhydene.2010.11.001",
+      "keywords": [
+        "Computational fluid dynamics",
+        "Swirling or vortex flow"
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "@id": "https://doi.org/10.1007/978-981-287-092-6_9",
+            "name": "Numerical Modelling of Pulverised Coal Combustion",
+            "datePublished": "2023"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2396,7 +3813,22 @@
         "@type": "Periodical",
         "name": "Acta Neurochirurgica"
       },
-      "url": "https://doi.org/10.1007/s00701-010-0886-0"
+      "url": "https://doi.org/10.1007/s00701-010-0886-0",
+      "keywords": [
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Aneurysm haemodynamics"
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.wneu.2026.125545",
+            "name": "Anatomical Variations of the Anterior Communicating Artery Complex and Their Association With Aneurysm Occurrence: A Comparative Study of 300 Diagnostic Cerebral Angiographies in a Brazilian Population",
+            "datePublished": "2027"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2428,8 +3860,34 @@
         "Flame dynamics",
         "Stability",
         "Turbulent combustion",
-        "Vortex flame"
-      ]
+        "Vortex flame",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/79551687597/#contribution-c1",
+          "name": "Engineering innovation",
+          "description": "The study reported computational and experimental investigation of a novel asymmetric vortex combustor and documented flame stability across investigated conditions. Scope: Specific combustor; stabilization mechanism discussed preliminarily.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.001"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.4028/www.scientific.net/amm.388.246",
+            "name": "Investigation of Vortex Reacting Flows in Asymmetric Meso Scale Combustor",
+            "datePublished": "2013"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2465,8 +3923,32 @@
         "Fluent",
         "Jet flame",
         "OpenFOAM",
-        "Turbulent"
-      ]
+        "Turbulent",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/79551687152/#contribution-c1",
+          "name": "Software innovation",
+          "description": "The study implemented the eddy-dissipation non-premixed combustion model in OpenFOAM and benchmarked against published experiment and Fluent predictions. Scope: Specific reacting-flow test; differences documented, not universal solver superiority.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.12.012"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2014.03.006",
+            "name": "RANS simulation of methane-air burner using local extinction approach within eddy dissipation concept by OpenFOAM",
+            "datePublished": "2014"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2502,8 +3984,42 @@
         "Recirculation zone",
         "Swirler",
         "Turbulence",
-        "Vortex"
-      ]
+        "Vortex",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Large-eddy simulation",
+        "Swirling or vortex flow",
+        "Combustion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/80052161958/#contribution-c1",
+          "name": "Engineering innovation",
+          "description": "The study investigated a variable-blade swirler using LES and RANS and reported a central recirculation zone and Rankine vortex. Scope: Computational assessment of specific configuration.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017"
+          }
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/80052161958/#contribution-c2",
+          "name": "Numerical finding",
+          "description": "The study reported more compact recirculation and greater turbulence kinetic energy for counter-rotating versus co-rotating configuration. Scope: Simulation-specific comparative result.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2011.05.017"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2020.104633",
+            "name": "Flow dynamics of dual-stage counter-swirl combustor in different confinement spaces",
+            "datePublished": "2020"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2537,8 +4053,30 @@
         "CFD",
         "Droplet break-up",
         "Population balance",
-        "Turbulence"
-      ]
+        "Turbulence",
+        "Computational fluid dynamics"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/77953542089/#contribution-c1",
+          "name": "Mathematical innovation",
+          "description": "The study proposed a droplet-breakup frequency model combining drag-induced and turbulence-induced fragmentation stresses within an Eulerian population-balance CFD framework. Scope: Preliminary agreement with data for a coaxial airblast atomizer; further validation required.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.003"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.ces.2011.10.022",
+            "name": "CFD study of droplet atomisation using a binary nozzle in fluidised bed coating",
+            "datePublished": "2012"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2566,7 +4104,21 @@
         "Combustion",
         "Eddy dissipation model",
         "Non-premixed flames",
-        "Turbulence modeling"
+        "Turbulence modeling",
+        "Computational fluid dynamics",
+        "Finite-volume methods",
+        "Turbulence"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/78549241268/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study reported that increasing free-stream turbulence reduces the reaction-zone extent in the simulated non-premixed flame. Scope: Steady axisymmetric combustion model; no universal extinction threshold inferred.",
+          "about": {
+            "@id": "https://doi.org/10.1063/1.3464941"
+          }
+        }
       ]
     },
     {
@@ -2598,7 +4150,21 @@
         "Combustors",
         "Swirling flow",
         "Turbulence",
-        "Unsteady effects"
+        "Unsteady effects",
+        "Computational fluid dynamics",
+        "Swirling or vortex flow",
+        "Combustion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/77953442048/#contribution-c1",
+          "name": "Engineering proposal",
+          "description": "The study proposed a variable unsteady swirler concept and numerically assessed its effect on turbulence and mixing. Scope: Preliminary simulation of a particular design, not demonstrated combustion improvement.",
+          "about": {
+            "@id": "https://doi.org/10.1115/1.859544.paper78"
+          }
+        }
       ]
     },
     {
@@ -2633,8 +4199,32 @@
         "Lid-driven cavity",
         "Shear driven cavity flow",
         "Turbulence modeling",
-        "Vortex flow"
-      ]
+        "Vortex flow",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/77956055710/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study applied a previously proposed modified k-epsilon model to shear-driven cylindrical cavity flow and reported agreement with existing LDA measurements. Scope: Application and benchmarking of an earlier model, not introduction of a new closure in this paper.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1007/s10891-014-1098-x",
+            "name": "Correction of the Shear-Stress-Transfer Model with Account of the Curvature of Streamlines in Calculating Separated Flows of an Incompressible Viscous Fluid",
+            "datePublished": "2014"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2666,8 +4256,33 @@
         "Mixing controlled reactions",
         "Pollutant formation",
         "Turbulence",
-        "Turbulent diffusion flames"
-      ]
+        "Turbulent diffusion flames",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Combustion",
+        "Model validation and experimental comparison",
+        "Nitrogen oxides"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/77953543707/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study reported lower NO and soot formation with increased free-stream turbulence in simulated turbulent methane diffusion flames. Scope: Specific axisymmetric reacting-flow model and validation measurements.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.02.008"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "@id": "https://doi.org/10.1007/978-981-19-3498-8_3",
+            "name": "Effect of Turbulence Intensity on Soot Formation in Confined Turbulent Jet of Methane-Air Diffusion Flame",
+            "datePublished": "2022"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2696,6 +4311,17 @@
       "keywords": [
         "Combustion",
         "Kernel Growth"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/78549254896/#contribution-c1",
+          "name": "Experimental investigation",
+          "description": "The study reported Schlieren observations and analysis of combustion-kernel growth and cellular flame structures in controlled gaseous experiments. Scope: Abstract does not report a specific quantitative comparative result; operational details omitted.",
+          "about": {
+            "@id": "https://doi.org/10.1063/1.3464861"
+          }
+        }
       ]
     },
     {
@@ -2727,7 +4353,20 @@
         "CFD",
         "Droplet break up",
         "Population balance",
-        "Turbulence"
+        "Turbulence",
+        "Computational fluid dynamics",
+        "Finite-volume methods"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/77953456318/#contribution-c1",
+          "name": "Mathematical innovation",
+          "description": "The study presented an Eulerian multifluid population-balance model with breakup frequency accounting for drag and turbulence-induced fragmentation; reported preliminary agreement for an airblast atomizer. Scope: Closely overlaps the 2010 atomization paper; group as a related contribution, not independent invention.",
+          "about": {
+            "@id": "https://doi.org/10.1115/1.859544.paper79"
+          }
+        }
       ]
     },
     {
@@ -2759,7 +4398,20 @@
         "Gaseous detonation",
         "Knudsen number",
         "Molecular physics",
-        "Physical chemistry"
+        "Physical chemistry",
+        "Computational fluid dynamics",
+        "Detonation"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/77953782048/#contribution-c1",
+          "name": "Theoretical synthesis",
+          "description": "The study examined whether continuum assumptions adequately describe gaseous detonation and discussed kinetic-theory alternatives. Scope: Theoretical notes, not a validated new predictive model; technical operational details omitted.",
+          "about": {
+            "@id": "https://doi.org/10.3923/jas.2010.1476.1480"
+          }
+        }
       ]
     },
     {
@@ -2791,7 +4443,22 @@
         "swirling combustion",
         "turbulence combustion interaction",
         "Vortex flames",
-        "whirling flames"
+        "whirling flames",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion",
+        "Nitrogen oxides"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/78549258493/#contribution-c1",
+          "name": "Experimental numerical finding",
+          "description": "The study reported stable asymmetric whirling flames near lean flammability conditions and lower NOx than compared flame configurations. Scope: Specific investigated configuration; fuel-economy improvement suggested rather than quantified.",
+          "about": {
+            "@id": "https://doi.org/10.1063/1.3464845"
+          }
+        }
       ]
     },
     {
@@ -2824,8 +4491,34 @@
         "Flow straightener",
         "Turbulence modeling",
         "Turbulent flow",
-        "Zanker plate"
-      ]
+        "Zanker plate",
+        "Computational fluid dynamics",
+        "Large-eddy simulation",
+        "Finite-volume methods",
+        "Turbulence",
+        "Swirling or vortex flow"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85059959692/#contribution-c1",
+          "name": "Comparative finding",
+          "description": "The study compared five CFD turbulence closures for swirling flow through a Zanker plate; detached-eddy simulation best reproduced the specified ISO pressure-drop correlation. Scope: Results concern the tested configurations and benchmark, not all flow straighteners.",
+          "about": {
+            "@id": "https://doi.org/10.1080/19942060.2009.11015291"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1615/atomizspr.2023045729",
+            "name": "DES AND RANS MODELING OF PRIMARY ATOMIZATION IN A COAXIAL SWIRLING LIQUID-GAS JET",
+            "datePublished": "2023"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2857,8 +4550,33 @@
         "Recirculation zone",
         "Swirl number",
         "Swirling flow",
-        "Vane swirler"
-      ]
+        "Vane swirler",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/70249131753/#contribution-c1",
+          "name": "Engineering innovation",
+          "description": "The study proposed a swirler capable of changing swirl number at fixed Reynolds number and reported preliminary numerical evidence for the concept. Scope: Combustion-efficiency improvement was proposed, not established by intensive experiments.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2009.06.013"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2015.05.021",
+            "name": "Combustion characteristics of a slotted swirl combustor: An experimental test and numerical validation",
+            "datePublished": "2015"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2882,7 +4600,28 @@
         "Thermoelectric generator",
         "Thermoelectrics",
         "Waste heat recovery"
-      ]
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/77649285874/#contribution-c1",
+          "name": "Literature synthesis",
+          "description": "The study reviewed advances in thermoelectric power systems and the unresolved engineering barriers to practical power-generation applications. Scope: Historical review; no new device efficiency established.",
+          "about": {
+            "@id": "https://doi.org/10.2298/tsci0903165s"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.solmat.2020.110781",
+            "name": "Effect of adding alumina nanoparticle in D-Mannitol for reversible solar thermoelectric power generation: An experimental study",
+            "datePublished": "2021"
+          }
+        ]
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -2913,7 +4652,20 @@
         "Computer experiments",
         "Discontinuity",
         "Simulation",
-        "Taylor-Couette flow"
+        "Taylor-Couette flow",
+        "Computational fluid dynamics",
+        "Finite-volume methods"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/70449641178/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study reported an unusual discontinuity locus in simulated two-dimensional nonisothermal Taylor–Couette flow over Reynolds numbers 85–622. Scope: Numerical observation for the chosen geometry and boundary conditions; physical origin and replication not established.",
+          "about": {
+            "@id": "https://doi.org/10.1109/icsps.2009.191"
+          }
+        }
       ]
     },
     {
@@ -2947,6 +4699,17 @@
         "Roof top bus air conditioning",
         "Steady state",
         "Thermal comfort"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/42749083798/#contribution-c1",
+          "name": "Engineering innovation",
+          "description": "The study experimentally evaluated a related multi-circuit bus AC control strategy, reporting potential savings up to 31.6%, 17-month payback and around 20% lifecycle-cost reduction. Scope: Related 2007 publication describes a closely overlapping concept with different figures; do not count as independent invention.",
+          "about": {
+            "@id": "https://doi.org/10.1016/j.enconman.2007.12.032"
+          }
+        }
       ]
     },
     {
@@ -2975,7 +4738,27 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
-      }
+      },
+      "keywords": [
+        "Large-eddy simulation",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Heat transfer"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/79958737074/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study applied large-eddy simulation to show weak turbulence in the core of a shear-driven cylindrical-cavity vortex, with mean velocity profiles agreeing with published LDA measurements. Scope: Four Reynolds numbers; agreement with existing measurements does not establish universal applicability.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-79958737074"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/79958737074/#publication"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2999,7 +4782,25 @@
         "CFD",
         "Enhanced heat transfer",
         "Internal longitudinal fins",
-        "Turbulent flow"
+        "Turbulent flow",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Heat transfer",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/70349876403/#contribution-c1",
+          "name": "Mathematical innovation",
+          "description": "The study proposed a correlation for temperature drop per unit length as a function of discontinuity offset in longitudinally finned pipes. Scope: CFD of three geometries, compared with published empirical correlations.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-70349876403"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/70349876403/#publication"
       ]
     },
     {
@@ -3036,6 +4837,30 @@
         "Roof-top bus air-conditioning",
         "Steady-state",
         "Thermal comfort"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/39549096471/#contribution-c1",
+          "name": "Engineering innovation",
+          "description": "The study developed and tested a partial-load control strategy for a multi-circuit bus air-conditioning system, reporting potential energy savings up to 30.8%, 19-month payback and 19.7% lifecycle-cost savings. Scope: Specific experimental and economic assumptions; separate 2008 record reports related results.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-39549096471"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "@id": "https://doi.org/10.1007/978-3-030-41486-3_54",
+            "name": "Thermal Comfort in Bus Cabins: A Review of Parameters and Numerical Investigation",
+            "datePublished": "2020"
+          }
+        ]
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/39549096471/#publication"
       ]
     },
     {
@@ -3062,7 +4887,28 @@
         "Laminar flamelet model",
         "Numerical analysis",
         "PDF",
-        "Turbulence"
+        "Turbulence",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Finite-volume methods",
+        "Entropy generation",
+        "Swirling or vortex flow",
+        "Combustion",
+        "Heat transfer",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84879295444/#contribution-c1",
+          "name": "Numerical finding",
+          "description": "The study reported higher entropy generation with hydrogen enrichment of a swirl-stabilised flame, attributed to heat-transfer irreversibility from higher temperature. Scope: Numerical study compared with published swirl-burner measurements.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-84879295444"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/84879295444/#publication"
       ]
     },
     {
@@ -3093,7 +4939,24 @@
         "Detonation",
         "Diluents gas",
         "Natural gas",
-        "Single pulse combustion"
+        "Single pulse combustion",
+        "Turbulence",
+        "Combustion",
+        "Heat transfer"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/79958710577/#contribution-c1",
+          "name": "Experimental investigation",
+          "description": "The study examined the observed combustion regimes of natural gas under controlled laboratory conditions. Scope: Abstract-level high-level description only; operational details omitted.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-79958710577"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/79958710577/#publication"
       ]
     },
     {
@@ -3129,7 +4992,23 @@
         "Ionospheric flight",
         "Pulse detonation engine",
         "Supersonic jet",
-        "Turbulent mixing"
+        "Turbulent mixing",
+        "Turbulence",
+        "Detonation"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/79952602810/#contribution-c1",
+          "name": "Numerical investigation",
+          "description": "The study reported a transient three-dimensional numerical study of turbulent mixing in a reacting-flow research system. Scope: Abstract does not establish a distinct new discovery; operational details omitted.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-79952602810"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/79952602810/#publication"
       ]
     },
     {
@@ -3158,7 +5037,36 @@
         "Computational fluid dynamics (CFD)",
         "Hemodynamics",
         "Intracranial aneurysms",
-        "Patient-specific models"
+        "Patient-specific models",
+        "Computational fluid dynamics",
+        "Wall shear stress",
+        "Non-Newtonian flow",
+        "Aneurysm haemodynamics",
+        "Rheology"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85084170689/#contribution-c1",
+          "name": "Literature synthesis",
+          "description": "Critically summarised viscosity assumptions in aneurysm CFD and highlighted inconsistencies in model-location selection and imaging techniques. Scope: Review-derived roadmap, not independent proof of diagnostic accuracy.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-85084170689"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "@id": "https://doi.org/10.1007/978-981-97-7759-4_14",
+            "name": "Comparative Analysis of Newtonian and Non-Newtonian Viscosity of Blood on Flow in an Intracranial Aneurysm",
+            "datePublished": "2025"
+          }
+        ]
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/85084170689/#publication"
       ]
     },
     {
@@ -3186,7 +5094,32 @@
         "Pollutant dispersions",
         "Symmetric",
         "Urban street canyon",
-        "Wind flow fields"
+        "Wind flow fields",
+        "Pollutant dispersion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84866646545/#contribution-c1",
+          "name": "Literature synthesis",
+          "description": "The study reviewed effects of building aspect ratio, wind speed and direction on ventilation and pollutant dispersion in symmetric street canyons. Scope: Literature review; no single quantitative relation reported in abstract.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-84866646545"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.buildenv.2019.106547",
+            "name": "Urban geometry and the microclimate of street canyons in tropical climate",
+            "datePublished": "2020"
+          }
+        ]
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/84866646545/#publication"
       ]
     },
     {
@@ -3218,7 +5151,34 @@
         "Eddy viscosity models",
         "RNG k-epsilon",
         "Turbulence modelling",
-        "Vortex flow"
+        "Vortex flow",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/77956062230/#contribution-c1",
+          "name": "Comparative finding",
+          "description": "The study reported better agreement for tangential velocity in confined vortex flow using a modified k-epsilon model than the standard and RNG variants. Scope: Comparison with literature measurements for specific vortex tube.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-77956062230"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1016/j.icheatmasstransfer.2010.06.021",
+            "name": "Computations of shear driven vortex flow in a cylindrical cavity using a modified k-ε turbulence model",
+            "datePublished": "2010"
+          }
+        ]
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/77956062230/#publication"
       ]
     },
     {
@@ -3250,7 +5210,34 @@
         "Laminar to turbulent transition",
         "LES",
         "Transitional flow",
-        "Turbulence model"
+        "Turbulence model",
+        "Computational fluid dynamics",
+        "Large-eddy simulation",
+        "Turbulence"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/70349868321/#contribution-c1",
+          "name": "Methodological proposal",
+          "description": "The study proposed using LES velocity fluctuations to identify spatial and temporal onset of transitional flow. Scope: Four cylinder-flow simulations; sensitivity depends on Reynolds number and problem physics.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-70349868321"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1063/5.0261925",
+            "name": "Large eddy simulation of the effect of blade rotation on laminar separation bubbles in horizontal axis wind turbines",
+            "datePublished": "2025"
+          }
+        ]
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/70349868321/#publication"
       ]
     },
     {
@@ -3282,7 +5269,37 @@
         "Cfd",
         "Drag reduction",
         "Trapped vortex combustors",
-        "Turbulent modelling"
+        "Turbulent modelling",
+        "Computational fluid dynamics",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Direct numerical simulation",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/85043375294/#contribution-c1",
+          "name": "Comparative finding",
+          "description": "The study compared three RANS closures for trapped-vortex combustor flow; reported Reynolds stress model maximum error 12.1% versus 23.9% for SST k-omega in tested cases. Scope: Two-dimensional computational comparison with measurements, not universal closure ranking.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-85043375294"
+          }
+        }
+      ],
+      "@reverse": {
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.1134/s001546282460398x",
+            "name": "Evaluation of Combustion Flow Characteristics of a Lean-Burn Trapped Vortex Combustor with Various Cavity Guide Vane Structures",
+            "datePublished": "2024"
+          }
+        ]
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/85043375294/#publication"
       ]
     },
     {
@@ -3314,7 +5331,26 @@
         "RANS",
         "Swirl flow",
         "Sydney swirl burner",
-        "Turbulence models"
+        "Turbulence models",
+        "Computational fluid dynamics",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/84930750675/#contribution-c1",
+          "name": "Comparative finding",
+          "description": "The study reported acceptable performance of a k-omega RANS model for axial and swirl velocities in the Sydney unconfined swirl-flow benchmark. Scope: Specific high- and low-swirl experimental comparisons.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-84930750675"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/84930750675/#publication"
       ]
     },
     {
@@ -3347,7 +5383,23 @@
         "Biogas utilization",
         "Equilibrium thermochemistry",
         "Hydrogen",
-        "Hydrogen peroxide"
+        "Hydrogen peroxide",
+        "Heat transfer",
+        "Detonation"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/79958750544/#contribution-c1",
+          "name": "Theoretical investigation",
+          "description": "The study reported a chemical-equilibrium comparison of detonation characteristics in biogas-based fuel systems. Scope: High-level bibliographic contribution only; operational comparative details omitted.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-79958750544"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/79958750544/#publication"
       ]
     },
     {
@@ -3378,6 +5430,20 @@
         "Combustion",
         "Explosion",
         "Gas"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/78651456577/#contribution-c1",
+          "name": "Experimental finding",
+          "description": "The study reported comparative flame-kernel growth and cellular structure observations from high-speed Schlieren imaging. Scope: Laboratory observations; operational details omitted.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-78651456577"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/78651456577/#publication"
       ]
     },
     {
@@ -3394,7 +5460,13 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "CFD Letters"
-      }
+      },
+      "keywords": [
+        "Large-eddy simulation"
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/80052182008/#publication"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -3429,7 +5501,26 @@
         "RANS",
         "Secondary flow",
         "Turbulence modeling",
-        "V² f model"
+        "V² f model",
+        "Computational fluid dynamics",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Turbulence",
+        "Heat transfer",
+        "Model validation and experimental comparison"
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPageElement",
+          "@id": "https://khalid-saqr.github.io/research/papers/79958759506/#contribution-c1",
+          "name": "Comparative finding",
+          "description": "The study found that the v2-f closure alone among four tested RANS models captured the expected secondary flow and zero-turbulence-energy regions in a curved duct. Scope: Model comparison for a particular benchmark; not a universal performance ranking.",
+          "about": {
+            "@id": "https://khalid-saqr.github.io/research/#p-79958759506"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/79958759506/#publication"
       ]
     },
     {
@@ -5575,6 +7666,70 @@
       },
       "about": {
         "@id": "https://www.amazon.com/dp/B0H3DWP3SP"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://doi.org/10.5281/zenodo.25399917",
+      "name": "GermanoFTS: A Multiscale Variance Decomposition Framework for Financial Time Series with Stochastic Reference Limits",
+      "url": "https://doi.org/10.5281/zenodo.25399917",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+        }
+      ],
+      "description": "Scientific software for temporal Germano variance decomposition using causal filters, stochastic reference limits, synthetic benchmarks and reproducible financial time-series workflows. The software deposit does not establish investment performance; third-party market data have separate access and redistribution conditions.",
+      "version": "1.0.0",
+      "datePublished": "2026-12-18",
+      "license": [
+        "https://opensource.org/licenses/MIT",
+        "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      ],
+      "keywords": [
+        "Germano identity",
+        "multiscale analysis",
+        "variance decomposition",
+        "financial time series",
+        "stochastic processes",
+        "econophysics"
+      ],
+      "hasPart": {
+        "@id": "https://doi.org/10.5281/zenodo.25399918"
+      },
+      "subjectOf": {
+        "@id": "https://khalid-saqr.github.io/research-data/#zenodo-25399917"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://doi.org/10.5281/zenodo.25399918",
+      "name": "GermanoFTS: A Multiscale Variance Decomposition Framework for Financial Time Series with Stochastic Reference Limits",
+      "url": "https://doi.org/10.5281/zenodo.25399918",
+      "creator": [
+        {
+          "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+        }
+      ],
+      "description": "Scientific software for temporal Germano variance decomposition using causal filters, stochastic reference limits, synthetic benchmarks and reproducible financial time-series workflows. The software deposit does not establish investment performance; third-party market data have separate access and redistribution conditions.",
+      "version": "1.0.0",
+      "datePublished": "2026-12-18",
+      "license": [
+        "https://opensource.org/licenses/MIT",
+        "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      ],
+      "keywords": [
+        "Germano identity",
+        "multiscale analysis",
+        "variance decomposition",
+        "financial time series",
+        "stochastic processes",
+        "econophysics"
+      ],
+      "subjectOf": {
+        "@id": "https://khalid-saqr.github.io/research-data/#zenodo-25399917"
+      },
+      "isPartOf": {
+        "@id": "https://doi.org/10.5281/zenodo.25399917"
       }
     }
   ]

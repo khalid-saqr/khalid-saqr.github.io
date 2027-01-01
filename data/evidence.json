@@ -1920,5 +1920,27 @@
     "url": "https://github.com/KNOWDYN/VascuQuest/blob/main/CITATION.cff",
     "evidence_level": "primary-software-record",
     "supports_claim_ids": []
+  },
+  {
+    "id": "singularis-catalogue",
+    "kind": "machine_readable_record",
+    "label": "December 2026 CSV-derived catalogue",
+    "url": "https://khalid-saqr.github.io/data/research-catalogue.json",
+    "evidence_level": "owner-supplied-bibliographic-snapshot",
+    "supports_claim_ids": [
+      "claim-publication-corpus",
+      "claim-doi-corpus"
+    ]
+  },
+  {
+    "id": "singularis-supplement",
+    "kind": "machine_readable_record",
+    "label": "Supplement to historical BibTeX export",
+    "url": "https://khalid-saqr.github.io/data/publications-supplement.json",
+    "evidence_level": "owner-supplied-bibliographic-snapshot",
+    "supports_claim_ids": [
+      "claim-publication-corpus",
+      "claim-doi-corpus"
+    ]
   }
 ]

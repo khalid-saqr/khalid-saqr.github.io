@@ -128,7 +128,7 @@
       },
       "publisher": {
         "@type": "Organization",
-        "@id": "https://knowdyn.github.io/VascuQuest/#organization",
+        "@id": "https://knowdyn.com/",
         "name": "KNOWDYN",
         "url": "https://knowdyn.com/"
       },
@@ -226,7 +226,8 @@
       {
         "@type": "Organization",
         "name": "KNOWDYN",
-        "url": "https://knowdyn.com"
+        "url": "https://knowdyn.com",
+        "@id": "https://knowdyn.com/"
       },
       {
         "@type": "Organization",

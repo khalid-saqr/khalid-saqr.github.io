@@ -35644,6 +35644,48 @@
       "kind": "reference-note",
       "origin": "authored reference question",
       "volume": null
+    },
+    {
+      "query": "When can a standard CFD assumption undermine an intracranial aneurysm study?",
+      "destination": "https://khalid-saqr.github.io/research/papers/85068191487/",
+      "kind": "research-question",
+      "origin": "CV achievement cross-checked against Scopus abstract",
+      "volume": null
+    },
+    {
+      "query": "How sensitive is arterial wall shear stress to blood viscosity assumptions?",
+      "destination": "https://khalid-saqr.github.io/research/papers/85058119744/",
+      "kind": "research-question",
+      "origin": "CV achievement cross-checked against Scopus abstract",
+      "volume": null
+    },
+    {
+      "query": "Where are useful-work losses concentrated in a combined-cycle power plant?",
+      "destination": "https://khalid-saqr.github.io/research/papers/85019608741/",
+      "kind": "research-question",
+      "origin": "CV achievement cross-checked against Scopus abstract",
+      "volume": null
+    },
+    {
+      "query": "How can seasonal operating conditions affect hydropower exergy destruction?",
+      "destination": "https://khalid-saqr.github.io/research/papers/85074774552/",
+      "kind": "research-question",
+      "origin": "CV achievement cross-checked against Scopus abstract",
+      "volume": null
+    },
+    {
+      "query": "How can sandstorms affect wind turbine power and how can the losses be modelled?",
+      "destination": "https://khalid-saqr.github.io/research/papers/85094903598/",
+      "kind": "research-question",
+      "origin": "CV achievement cross-checked against Scopus abstract",
+      "volume": null
+    },
+    {
+      "query": "When do trenches or double barriers better protect subsea pipelines from marine currents?",
+      "destination": "https://khalid-saqr.github.io/research/papers/85017518630/",
+      "kind": "research-question",
+      "origin": "CV achievement cross-checked against Scopus abstract",
+      "volume": null
     }
   ]
 }
