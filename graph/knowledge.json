@@ -3132,7 +3132,7 @@
       "@reverse": {
         "citation": [
           {
-            "@type": "ScholarlyArticle",
+            "@type": "CreativeWork",
             "@id": "https://doi.org/10.1016/b978-0-323-85244-9.00013-7",
             "name": "Biomass and biogas flameless combustion",
             "datePublished": "2022"
@@ -3791,7 +3791,7 @@
       "@reverse": {
         "citation": [
           {
-            "@type": "ScholarlyArticle",
+            "@type": "CreativeWork",
             "@id": "https://doi.org/10.1007/978-981-287-092-6_9",
             "name": "Numerical Modelling of Pulverised Coal Combustion",
             "datePublished": "2023"
@@ -4276,7 +4276,7 @@
       "@reverse": {
         "citation": [
           {
-            "@type": "ScholarlyArticle",
+            "@type": "CreativeWork",
             "@id": "https://doi.org/10.1007/978-981-19-3498-8_3",
             "name": "Effect of Turbulence Intensity on Soot Formation in Confined Turbulent Jet of Methane-Air Diffusion Flame",
             "datePublished": "2022"
@@ -4755,6 +4755,9 @@
             "@id": "https://khalid-saqr.github.io/research/#p-79958737074"
           }
         }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/79958737074/#publication"
       ]
     },
     {
@@ -4795,6 +4798,9 @@
             "@id": "https://khalid-saqr.github.io/research/#p-70349876403"
           }
         }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/70349876403/#publication"
       ]
     },
     {
@@ -4846,13 +4852,16 @@
       "@reverse": {
         "citation": [
           {
-            "@type": "ScholarlyArticle",
+            "@type": "CreativeWork",
             "@id": "https://doi.org/10.1007/978-3-030-41486-3_54",
             "name": "Thermal Comfort in Bus Cabins: A Review of Parameters and Numerical Investigation",
             "datePublished": "2020"
           }
         ]
-      }
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/39549096471/#publication"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -4897,6 +4906,9 @@
             "@id": "https://khalid-saqr.github.io/research/#p-84879295444"
           }
         }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/84879295444/#publication"
       ]
     },
     {
@@ -4942,6 +4954,9 @@
             "@id": "https://khalid-saqr.github.io/research/#p-79958710577"
           }
         }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/79958710577/#publication"
       ]
     },
     {
@@ -4991,6 +5006,9 @@
             "@id": "https://khalid-saqr.github.io/research/#p-79952602810"
           }
         }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/79952602810/#publication"
       ]
     },
     {
@@ -5040,13 +5058,16 @@
       "@reverse": {
         "citation": [
           {
-            "@type": "ScholarlyArticle",
+            "@type": "CreativeWork",
             "@id": "https://doi.org/10.1007/978-981-97-7759-4_14",
             "name": "Comparative Analysis of Newtonian and Non-Newtonian Viscosity of Blood on Flow in an Intracranial Aneurysm",
             "datePublished": "2025"
           }
         ]
-      }
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/85084170689/#publication"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -5096,7 +5117,10 @@
             "datePublished": "2020"
           }
         ]
-      }
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/84866646545/#publication"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -5152,7 +5176,10 @@
             "datePublished": "2010"
           }
         ]
-      }
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/77956062230/#publication"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -5208,7 +5235,10 @@
             "datePublished": "2025"
           }
         ]
-      }
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/70349868321/#publication"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -5267,7 +5297,10 @@
             "datePublished": "2024"
           }
         ]
-      }
+      },
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/85043375294/#publication"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -5315,6 +5348,9 @@
             "@id": "https://khalid-saqr.github.io/research/#p-84930750675"
           }
         }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/84930750675/#publication"
       ]
     },
     {
@@ -5361,6 +5397,9 @@
             "@id": "https://khalid-saqr.github.io/research/#p-79958750544"
           }
         }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/79958750544/#publication"
       ]
     },
     {
@@ -5402,6 +5441,9 @@
             "@id": "https://khalid-saqr.github.io/research/#p-78651456577"
           }
         }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/78651456577/#publication"
       ]
     },
     {
@@ -5421,6 +5463,9 @@
       },
       "keywords": [
         "Large-eddy simulation"
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/80052182008/#publication"
       ]
     },
     {
@@ -5473,6 +5518,9 @@
             "@id": "https://khalid-saqr.github.io/research/#p-79958759506"
           }
         }
+      ],
+      "sameAs": [
+        "https://khalid-saqr.github.io/research/papers/79958759506/#publication"
       ]
     },
     {
