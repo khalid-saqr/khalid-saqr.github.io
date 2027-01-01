@@ -32,6 +32,9 @@ def main():
                         assert size["w"]<=size["client"]+2,(path,width,size)
                         results.append({"page":path,"width":width,"overflow":False})
                     page.goto(base)
+                    page.locator(".atlas-advanced > summary").click()
+                    page.locator(".atlas-map-disclosure > summary").click()
+                    if width==390: page.locator(".km-mobile-toggle").click()
                     page.locator("#inquiry-rotation").wait_for(state="visible")
                     page.locator(".semantic-interactive").wait_for(state="visible")
                     assert page.locator(".km-graph .km-node-title").count()>1
@@ -89,6 +92,7 @@ def main():
                     assert page.locator("html").get_attribute("dir")=="rtl"
                     assert page.locator("body").evaluate("(e)=>getComputedStyle(e).direction")== "rtl"
                     assert page.locator(".site-header nav").evaluate("(e)=>getComputedStyle(e).direction")== "rtl"
+                    page.locator(".atlas-advanced > summary").click()
                     page.locator("#inquiry-rotation").wait_for(state="visible")
                     assert page.locator("#inquiry-choices a").count()==20
                     assert page.locator(".impact-source").first.inner_text().startswith("Google Scholar")
@@ -100,12 +104,12 @@ def main():
                 rotation_page.clock.install()
                 rotation_page.mouse.move(0,0)
                 rotation_page.goto(base)
+                rotation_page.locator(".atlas-advanced > summary").click()
                 rotation_page.locator("#inquiry-rotation").wait_for(state="visible")
                 def leave_inquiry():
                     # Move to a real point outside the inquiry while retaining its visibility.
-                    # The larger homepage can place viewport (0,0) inside the inquiry.
-                    rotation_page.evaluate("window.scrollTo(0,0)")
-                    rotation_page.locator(".site-header .wordmark").hover()
+                    rotation_page.locator("#inquiry-rotation").scroll_into_view_if_needed()
+                    rotation_page.mouse.move(0,0)
                     assert rotation_page.evaluate("!document.querySelector('#inquiry').matches(':hover')")
                     assert rotation_page.locator("#inquiry").evaluate("(e)=>{const r=e.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight}")
                 initial=rotation_page.locator("#inquiry-title").inner_text()
@@ -146,6 +150,7 @@ def main():
                 reduced_page.add_init_script("Math.random=()=>0")
                 reduced_page.clock.install()
                 reduced_page.goto(base+"ar/")
+                reduced_page.locator(".atlas-advanced > summary").click()
                 reduced_page.locator("#inquiry-rotation").wait_for(state="visible")
                 assert reduced_page.locator("#inquiry-rotation").get_attribute("data-state")=="paused"
                 first_ar=reduced_page.locator("#inquiry-title").inner_text()
