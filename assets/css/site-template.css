@@ -923,3 +923,10 @@ html body.edition .atlas-featured{display:grid;grid-template-columns:minmax(0,1.
 @media(max-width:800px){html body.edition.publication-home .atlas-redesign .publication-hero,html body.edition .atlas-featured{grid-template-columns:minmax(0,1fr)}.atlas-index,.atlas-data-feature{padding:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 }
+
+/* Contrast-safe foregrounds on warm supporting surfaces. */
+@media screen {
+html body.edition :is(.atlas-index,.atlas-data-feature,.subject-tag,.card-art.editorial-index,.evidence-path,.km-summary,.km-counts button,.atlas-subject-options button,.dataset-tags span){--adaptive-link:var(--adaptive-ink);--adaptive-muted:var(--adaptive-ink);--muted:var(--adaptive-ink);--brand-link:var(--adaptive-ink);--brand-muted:var(--adaptive-ink);color:var(--adaptive-ink)}
+html body.edition :is(.atlas-index,.atlas-data-feature,.card-art.editorial-index,.evidence-path,.km-counts button) :is(a,span,p){color:var(--adaptive-ink)}
+html body.edition .subject-tag,html body.edition .topic-selector a,html body.edition .atlas-subject-options button{color:var(--adaptive-ink)}
+}
