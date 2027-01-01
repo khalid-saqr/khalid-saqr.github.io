@@ -939,7 +939,7 @@ html body.edition :is(.atlas-domain,#atlas-topics,#evidence-and-capabilities,.at
 
 /* Explicit foreground/background pairs for interactive topic chips and map actions. */
 @media screen {
-html body.edition #atlas-topics a {background:var(--adaptive-soft)!important;color:var(--adaptive-ink)!important;}
-html body.edition #atlas-topics a:hover {background:var(--adaptive-surface)!important;}
-html body.edition .semantic-field[data-knowledge-map] a.km-primary-link {background:var(--adaptive-ink)!important;color:var(--adaptive-paper)!important;}
+html body.edition #atlas-topics a {background:var(--adaptive-soft);color:var(--adaptive-ink);}
+html body.edition #atlas-topics a:hover {background:var(--adaptive-surface);}
+html body.edition .semantic-field[data-knowledge-map] a.km-primary-link {background:var(--adaptive-ink);color:var(--adaptive-paper);}
 }
