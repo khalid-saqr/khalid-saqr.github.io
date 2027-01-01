@@ -1,6 +1,19 @@
 name: Notify search engines
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**/index.html'
+      - 'index.html'
+      - 'sitemap.xml'
+      - 'sitemap-resources.xml'
+      - 'feed.xml'
+      - 'data/**'
+      - 'graph/**'
+      - 'llms.txt'
+      - '.github/workflows/discovery-notify.yml'
+      - 'tools/notify_*.py'
   workflow_run:
     workflows: ["pages build and deployment", "Deploy scientific website"]
     types: [completed]
@@ -12,25 +25,71 @@ concurrency:
   cancel-in-progress: false
 jobs:
   indexnow:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Verify deployed discovery resources before notification
+        run: |
+          python - <<'PY'
+          import time, urllib.request, pathlib, hashlib
+          base = "https://khalid-saqr.github.io/"
+          paths = ["sitemap.xml", "sitemap-resources.xml", "feed.xml", "robots.txt", "data/scientific-discovery.json", "graph/knowledge.json"]
+          for attempt in range(30):
+              try:
+                  for path in paths:
+                      expected = pathlib.Path(path).read_bytes()
+                      req = urllib.request.Request(base + path, headers={"Cache-Control": "no-cache"})
+                      with urllib.request.urlopen(req, timeout=15) as response:
+                          actual = response.read()
+                      if hashlib.sha256(actual).digest() != hashlib.sha256(expected).digest():
+                          raise ValueError("Live resource differs: " + path)
+                  print("All six deployed discovery resources match checked-out source.")
+                  break
+              except Exception as exc:
+                  print(f"Attempt {attempt+1}: {exc}")
+                  if attempt == 29:
+                      raise
+                  time.sleep(15)
+          PY
       - name: Notify participating engines of public page URLs
         run: python tools/notify_indexnow.py
   websub:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Verify deployed discovery resources before notification
+        run: |
+          python - <<'PY'
+          import time, urllib.request, pathlib, hashlib
+          base = "https://khalid-saqr.github.io/"
+          paths = ["sitemap.xml", "sitemap-resources.xml", "feed.xml", "robots.txt", "data/scientific-discovery.json", "graph/knowledge.json"]
+          for attempt in range(30):
+              try:
+                  for path in paths:
+                      expected = pathlib.Path(path).read_bytes()
+                      req = urllib.request.Request(base + path, headers={"Cache-Control": "no-cache"})
+                      with urllib.request.urlopen(req, timeout=15) as response:
+                          actual = response.read()
+                      if hashlib.sha256(actual).digest() != hashlib.sha256(expected).digest():
+                          raise ValueError("Live resource differs: " + path)
+                  print("All six deployed discovery resources match checked-out source.")
+                  break
+              except Exception as exc:
+                  print(f"Attempt {attempt+1}: {exc}")
+                  if attempt == 29:
+                      raise
+                  time.sleep(15)
+          PY
       - name: Announce the research feed
         run: python tools/notify_websub.py
   search-console:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
     env:
       GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
@@ -39,6 +98,29 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Verify deployed discovery resources before notification
+        run: |
+          python - <<'PY'
+          import time, urllib.request, pathlib, hashlib
+          base = "https://khalid-saqr.github.io/"
+          paths = ["sitemap.xml", "sitemap-resources.xml", "feed.xml", "robots.txt", "data/scientific-discovery.json", "graph/knowledge.json"]
+          for attempt in range(30):
+              try:
+                  for path in paths:
+                      expected = pathlib.Path(path).read_bytes()
+                      req = urllib.request.Request(base + path, headers={"Cache-Control": "no-cache"})
+                      with urllib.request.urlopen(req, timeout=15) as response:
+                          actual = response.read()
+                      if hashlib.sha256(actual).digest() != hashlib.sha256(expected).digest():
+                          raise ValueError("Live resource differs: " + path)
+                  print("All six deployed discovery resources match checked-out source.")
+                  break
+              except Exception as exc:
+                  print(f"Attempt {attempt+1}: {exc}")
+                  if attempt == 29:
+                      raise
+                  time.sleep(15)
+          PY
       - name: Submit sitemaps to authorized Search Console property
         if: env.GSC_SERVICE_ACCOUNT_JSON != ''
         run: |
