@@ -24,8 +24,29 @@ def session(write=False):
     credentials=service_account.Credentials.from_service_account_info(json.loads(secret),scopes=[scope])
     return AuthorizedSession(credentials)
 
+def checked(response, operation):
+    if response.ok:
+        return response
+    # Do not log headers, credentials, access tokens or unrelated property data.
+    try:
+        error = response.json().get("error", {})
+        reasons = [e.get("reason", "") for e in error.get("errors", [])]
+        reasons += [e.get("reason", "") for e in error.get("details", []) if isinstance(e, dict)]
+        message = str(error.get("message", ""))[:800]
+        print(f"{operation}: HTTP {response.status_code}; reasons={reasons}; message={message}", flush=True)
+    except (ValueError, AttributeError, TypeError):
+        print(f"{operation}: HTTP {response.status_code}; non-JSON error response", flush=True)
+    response.raise_for_status()
+
 def submit():
     with session(True) as s:
+        result = checked(s.get(API.rstrip("/"), timeout=30), "List authorized properties").json()
+        entry = next((e for e in result.get("siteEntry", []) if e.get("siteUrl") == PROPERTY), None)
+        permission = entry.get("permissionLevel") if entry else None
+        print(f"Configured property: {PROPERTY}; permission: {permission or 'not listed'}", flush=True)
+        if permission not in ("siteOwner", "siteFullUser"):
+            raise SystemExit("Grant the credential's service account Full or Owner permission in Search Console for the exact configured property; verify GSC_SITE_URL.")
+        failed = []
         for name in ("sitemap.xml","sitemap-resources.xml","feed.xml",
                      "cerebro/sitemap.xml","cerebro/sitemap-images.xml","cerebro/feed.xml"):
             if name.startswith("cerebro/"):
@@ -36,9 +57,16 @@ def submit():
                     print(f"Deferred {name}: public endpoint not yet verified ({exc}).")
                     continue
             url=API+quote(PROPERTY,safe="")+"/sitemaps/"+quote(BASE+name,safe="")
-            response=s.put(url,timeout=30)
-            response.raise_for_status()
-            print(f"Submitted {name}: HTTP {response.status_code}")
+            try:
+                response=checked(s.put(url,timeout=30), "Submit "+name)
+                print(f"Submitted {name}: HTTP {response.status_code}", flush=True)
+                detail=checked(s.get(url,timeout=30), "Read submission "+name).json()
+                print("Sitemap status: "+json.dumps({k:detail.get(k) for k in ("path","isPending","lastSubmitted","lastDownloaded","errors","warnings","contents")}), flush=True)
+            except Exception as exc:
+                print(f"Submission or status verification failed for {name}: {type(exc).__name__}", flush=True)
+                failed.append(name)
+        if failed:
+            raise SystemExit("Failed submission/status checks: "+", ".join(failed))
 
 def export(args):
     output=Path(args.output).expanduser().resolve()
