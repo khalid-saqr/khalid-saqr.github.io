@@ -40,7 +40,7 @@
     "private GitHub activity",
     "private repository names unless explicitly approved"
   ],
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2027-01-02",
   "biographyBibliography": {
     "studies": 82,
     "doiLinkedStudies": 67,
@@ -115,5 +115,15 @@
       "scope": "Documented historical appointment, not the complete CV interval",
       "evidenceId": "institution-tohoku-roster"
     }
+  ],
+  "alternateNames": [
+    "خالد صقر",
+    "K.M. Saqr",
+    "Khalid M. Saqr",
+    "Khaled M. Saqr",
+    "Khalid M. Sakr",
+    "Khaled Sakr",
+    "Khaled Saqr",
+    "K. Saqr"
   ]
 }

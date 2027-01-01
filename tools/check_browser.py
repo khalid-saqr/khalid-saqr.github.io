@@ -199,6 +199,13 @@ def main():
                 appearance_page.locator("button#site-appearance").click()
                 assert appearance_page.evaluate("document.documentElement.dataset.appearance")=="dark"
                 appearance_page.close()
+                identity_page=browser.new_page()
+                identity_page.goto(base+"explore/")
+                identity_page.wait_for_function("typeof window.ScientificSearch !== 'undefined'")
+                for alias in ["Khalid Saqr","خالد صقر","K.M. Saqr","Khalid M. Saqr","Khaled M. Saqr","Khalid M. Sakr","Khaled Sakr"]:
+                    result=identity_page.evaluate("async q => (await window.ScientificSearch.load()).search(q, 'en', 1)[0]?.r.url",alias)
+                    assert result=="/biography/",(alias,result)
+                identity_page.close()
                 browser.close()
             assert not errors,errors
             print(json.dumps({"responsive_checks":results,"functional_checks":"passed","javascript_errors":errors},ensure_ascii=False,indent=2))

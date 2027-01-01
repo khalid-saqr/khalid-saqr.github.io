@@ -1,5 +1,7 @@
 # Khalid Saqr
 
+Alternative names: خالد صقر; K.M. Saqr; Khalid M. Saqr; Khaled M. Saqr; Khalid M. Sakr; Khaled Sakr; Khaled Saqr; K. Saqr. These refer to the same canonical person, https://khalid-saqr.github.io/#khalid-saqr (ORCID 0000-0002-3058-2705). Original publication author spellings are preserved.
+
 Computer Simulation Engineer, systems engineer, author and founder. His work connects fluid mechanics, living systems, scientific evidence, artificial intelligence, financial markets and innovation.
 
 - [Home](https://khalid-saqr.github.io/)
