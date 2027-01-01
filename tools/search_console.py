@@ -40,12 +40,37 @@ def checked(response, operation):
 
 def submit():
     with session(True) as s:
-        result = checked(s.get(API.rstrip("/"), timeout=30), "List authorized properties").json()
-        entry = next((e for e in result.get("siteEntry", []) if e.get("siteUrl") == PROPERTY), None)
-        permission = entry.get("permissionLevel") if entry else None
+        # First check the exact property. A verified owner may already have access.
+        endpoint = API+quote(PROPERTY,safe="")
+        response = s.get(endpoint, timeout=30)
+        permission = response.json().get("permissionLevel") if response.ok else None
+        if permission not in ("siteOwner", "siteFullUser"):
+            if not response.ok:
+                try:
+                    error = response.json().get("error", {})
+                    print("Property lookup:", response.status_code, str(error.get("message",""))[:800], flush=True)
+                    reasons = [e.get("reason","") for e in error.get("details",[]) if isinstance(e,dict)]
+                    if "SERVICE_DISABLED" in reasons or response.status_code == 401:
+                        checked(response,"Property lookup")
+                except ValueError:
+                    pass
+            # Register only the already configured, fixed public site, not other properties.
+            if PROPERTY != BASE:
+                raise SystemExit("Unexpected property; registration not attempted.")
+            registration = s.put(endpoint, timeout=30)
+            if not registration.ok:
+                try:
+                    checked(registration, "Register verified property")
+                except Exception:
+                    # Registration may be unnecessary; check effective permissions again.
+                    pass
+            else:
+                print("Property registration HTTP", registration.status_code, flush=True)
+            result = checked(s.get(endpoint, timeout=30), "Read property after registration").json()
+            permission = result.get("permissionLevel")
         print(f"Configured property: {PROPERTY}; permission: {permission or 'not listed'}", flush=True)
         if permission not in ("siteOwner", "siteFullUser"):
-            raise SystemExit("Grant the credential's service account Full or Owner permission in Search Console for the exact configured property; verify GSC_SITE_URL.")
+            raise SystemExit("Search Console has not granted write access to the configured property.")
         failed = []
         for name in ("sitemap.xml","sitemap-resources.xml","feed.xml",
                      "cerebro/sitemap.xml","cerebro/sitemap-images.xml","cerebro/feed.xml"):

@@ -39,11 +39,5 @@ def main():
             print("Ownership verification HTTP", response.status_code)
             response.raise_for_status()
         print("Google verified service-account ownership for the configured URL-prefix property.")
-    from search_console import session
-    from urllib.parse import quote
-    with session(True) as client:
-        response=client.put("https://www.googleapis.com/webmasters/v3/sites/"+quote(BASE,safe=""),timeout=30)
-        response.raise_for_status()
-        print("Search Console property registration HTTP",response.status_code)
 if __name__ == "__main__":
     main()
