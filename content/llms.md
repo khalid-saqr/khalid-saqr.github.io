@@ -316,3 +316,13 @@ The answers distinguish published results, theoretical models and cross-domain a
 - [Book by Khalid Saqr](https://adjointthinking.com/book/)
 - [Practical instruments](https://adjointthinking.com/resources/): [Verification Receipt](https://adjointthinking.com/ai-output-verification-checklist/), [Reasoning Ledger](https://adjointthinking.com/check-ai-reasoning-ledger/) and [Living Dossier](https://adjointthinking.com/ai-research-provenance-living-dossier/).
 - [Author's publication record](https://khalid-saqr.github.io/works/adjoint-thinking/)
+
+## Scientific findings and transferable capabilities
+
+- [Scientific discovery index](https://khalid-saqr.github.io/data/scientific-discovery.json): controlled concept mentions and evidence-linked cases; not proof of product validation.
+- [When can a standard CFD assumption undermine an intracranial aneurysm study?](https://khalid-saqr.github.io/research/papers/85068191487/) — Scientific due diligence and model-risk assessment.
+- [How sensitive is arterial wall shear stress to blood viscosity assumptions?](https://khalid-saqr.github.io/research/papers/85058119744/) — Sensitivity analysis and technical assurance.
+- [Where are useful-work losses concentrated in a combined-cycle power plant?](https://khalid-saqr.github.io/research/papers/85019608741/) — Industrial energy assessment and asset performance.
+- [How can seasonal operating conditions affect hydropower exergy destruction?](https://khalid-saqr.github.io/research/papers/85074774552/) — Infrastructure performance and reliability assessment.
+- [How can sandstorms affect wind turbine power and how can the losses be modelled?](https://khalid-saqr.github.io/research/papers/85094903598/) — Physics-informed engineering modelling and renewable-energy reliability.
+- [When do trenches or double barriers better protect subsea pipelines from marine currents?](https://khalid-saqr.github.io/research/papers/85017518630/) — Infrastructure model validation and technology assessment.

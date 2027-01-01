@@ -180,7 +180,16 @@
         "@type": "Periodical",
         "name": "Scientific Reports"
       },
-      "url": "https://doi.org/10.1038/s41598-020-72309-8"
+      "url": "https://doi.org/10.1038/s41598-020-72309-8",
+      "keywords": [
+        "Doppler ultrasonography",
+        "Womersley flow",
+        "Spectral analysis and energy cascades",
+        "Turbulence",
+        "Aneurysm haemodynamics",
+        "Pulsatile and oscillatory flow",
+        "Nonlinear dynamics"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -204,7 +213,13 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "Scientific Reports"
-      }
+      },
+      "keywords": [
+        "Large-eddy simulation",
+        "Turbulence",
+        "Mechanobiology",
+        "Pulsatile and oscillatory flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -230,7 +245,12 @@
         "Blood anisotropy",
         "Endothelial cells",
         "PicoNewton forces",
-        "Womersley flow"
+        "Womersley flow",
+        "Wall shear stress",
+        "Spectral analysis and energy cascades",
+        "Mechanobiology",
+        "Pulsatile and oscillatory flow",
+        "Nonlinear dynamics"
       ]
     },
     {
@@ -255,7 +275,13 @@
         "@type": "Periodical",
         "name": "Physics of Fluids"
       },
-      "url": "https://doi.org/10.1063/5.0319995"
+      "url": "https://doi.org/10.1063/5.0319995",
+      "keywords": [
+        "Womersley flow",
+        "Spectral analysis and energy cascades",
+        "Pulsatile and oscillatory flow",
+        "Wave-related flow or energy"
+      ]
     },
     {
       "@type": "Book",
@@ -817,7 +843,14 @@
         "cerebrovascular blood flow",
         "CFD",
         "fluid dynamics",
-        "non-Newtonian fluids"
+        "non-Newtonian fluids",
+        "Computational fluid dynamics",
+        "Wall shear stress",
+        "Non-Newtonian flow",
+        "Turbulence",
+        "Aneurysm haemodynamics",
+        "Mechanobiology",
+        "Modelling assumptions and model risk"
       ]
     },
     {
@@ -845,7 +878,15 @@
           "@id": "https://khalid-saqr.github.io/knowledge/intracranial-aneurysm-cfd/#concept"
         }
       ],
-      "url": "https://doi.org/10.1007/s00348-020-02998-4"
+      "url": "https://doi.org/10.1007/s00348-020-02998-4",
+      "keywords": [
+        "Particle image velocimetry",
+        "Wall shear stress",
+        "Turbulence",
+        "Aneurysm haemodynamics",
+        "Pulsatile and oscillatory flow",
+        "Wall compliance or elasticity"
+      ]
     },
     {
       "@type": "DefinedTerm",
@@ -887,7 +928,9 @@
         "CFD",
         "oscillating water column",
         "wave energy",
-        "Wells turbine"
+        "Wells turbine",
+        "Computational fluid dynamics",
+        "Wave-related flow or energy"
       ]
     },
     {
@@ -927,7 +970,9 @@
         "Entropy generation",
         "NACA airfoils",
         "Sinusoidal wave",
-        "Wells turbine"
+        "Wells turbine",
+        "Computational fluid dynamics",
+        "Wave-related flow or energy"
       ]
     },
     {
@@ -968,7 +1013,10 @@
         "Passive flow control method",
         "Sinusoidal flow",
         "Stall regime",
-        "Wells turbine"
+        "Wells turbine",
+        "Computational fluid dynamics",
+        "Large-eddy simulation",
+        "Wave-related flow or energy"
       ]
     },
     {
@@ -1011,7 +1059,8 @@
         "indoor temperature",
         "indoor thermal comfort",
         "PCM",
-        "thermal energy storage"
+        "thermal energy storage",
+        "Phase change materials"
       ]
     },
     {
@@ -1050,7 +1099,8 @@
       "keywords": [
         "Automotive waste heat recovery",
         "Energy management",
-        "Thermoelectric power generation"
+        "Thermoelectric power generation",
+        "Thermoelectrics"
       ]
     },
     {
@@ -1086,7 +1136,13 @@
         "fluid-structure interaction",
         "pattern formation",
         "steady streaming",
-        "Womersley flow"
+        "Womersley flow",
+        "Fluid–structure interaction",
+        "Wall shear stress",
+        "Pulsatile and oscillatory flow",
+        "Nonlinear dynamics",
+        "Ginzburg–Landau equations",
+        "Wall compliance or elasticity"
       ]
     },
     {
@@ -1131,7 +1187,13 @@
         "Turbulent kinetic energy",
         "Wall compliance",
         "Wall shear stress",
-        "Wall shear stress gradient"
+        "Wall shear stress gradient",
+        "Particle image velocimetry",
+        "Turbulence",
+        "Aneurysm haemodynamics",
+        "Pulsatile and oscillatory flow",
+        "Rheology",
+        "Wall compliance or elasticity"
       ]
     },
     {
@@ -1161,7 +1223,8 @@
         "Egyptian Court of Cassation",
         "Frame semantics",
         "Judicial authority",
-        "Natural Language Processing"
+        "Natural Language Processing",
+        "Computational language analysis"
       ]
     },
     {
@@ -1196,7 +1259,17 @@
         "@type": "Periodical",
         "name": "Journal of Applied Physics"
       },
-      "url": "https://doi.org/10.1063/5.0085417"
+      "url": "https://doi.org/10.1063/5.0085417",
+      "keywords": [
+        "Particle image velocimetry",
+        "Fluid–structure interaction",
+        "Wall shear stress",
+        "Spectral analysis and energy cascades",
+        "Model validation and experimental comparison",
+        "Aneurysm haemodynamics",
+        "Pulsatile and oscillatory flow",
+        "Wall compliance or elasticity"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1252,7 +1325,9 @@
         "Fluid Structure Interaction",
         "Shear Stress",
         "Stiffness",
-        "Trabecular Bone"
+        "Trabecular Bone",
+        "Fluid–structure interaction",
+        "Mechanobiology"
       ]
     },
     {
@@ -1287,7 +1362,15 @@
         "@type": "Periodical",
         "name": "AIP Advances"
       },
-      "url": "https://doi.org/10.1063/5.0076271"
+      "url": "https://doi.org/10.1063/5.0076271",
+      "keywords": [
+        "Large-eddy simulation",
+        "Non-Newtonian flow",
+        "Spectral analysis and energy cascades",
+        "Turbulence",
+        "Pulsatile and oscillatory flow",
+        "Rheology"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1309,7 +1392,16 @@
         "@type": "Periodical",
         "name": "PLoS ONE"
       },
-      "url": "https://doi.org/10.1371/journal.pone.0245775"
+      "url": "https://doi.org/10.1371/journal.pone.0245775",
+      "keywords": [
+        "Direct numerical simulation",
+        "Non-Newtonian flow",
+        "Spectral analysis and energy cascades",
+        "Swirling or vortex flow",
+        "Aneurysm haemodynamics",
+        "Pulsatile and oscillatory flow",
+        "Rheology"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1337,7 +1429,10 @@
         "@type": "Periodical",
         "name": "Scientific Reports"
       },
-      "url": "https://doi.org/10.1038/s41598-020-62862-7"
+      "url": "https://doi.org/10.1038/s41598-020-62862-7",
+      "keywords": [
+        "Computational fluid dynamics"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1359,7 +1454,11 @@
         "computational fluid dynamics",
         "haemodynamics",
         "Krieger model",
-        "quasi-mechanistic model"
+        "quasi-mechanistic model",
+        "Computational fluid dynamics",
+        "Wall shear stress",
+        "Non-Newtonian flow",
+        "Aneurysm haemodynamics"
       ]
     },
     {
@@ -1401,7 +1500,9 @@
         "endothelial cells",
         "mechano-miRNAs",
         "microRNA",
-        "wall shear stress"
+        "wall shear stress",
+        "Wall shear stress",
+        "Aneurysm haemodynamics"
       ]
     },
     {
@@ -1435,7 +1536,9 @@
         "electricity",
         "exergy",
         "hydropower plant",
-        "renewable energy"
+        "renewable energy",
+        "Exergy analysis",
+        "Turbulence"
       ]
     },
     {
@@ -1464,7 +1567,11 @@
         "CFD",
         "Non-Newtonian fluid",
         "Pressure drop",
-        "Shear rate"
+        "Shear rate",
+        "Computational fluid dynamics",
+        "Wall shear stress",
+        "Non-Newtonian flow",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -1496,7 +1603,15 @@
         "@type": "Periodical",
         "name": "Journal of Renewable and Sustainable Energy"
       },
-      "url": "https://doi.org/10.1063/5.0012272"
+      "url": "https://doi.org/10.1063/5.0012272",
+      "keywords": [
+        "Computational fluid dynamics",
+        "Blade element momentum",
+        "Neural networks",
+        "Model validation and experimental comparison",
+        "Wind turbines",
+        "Erosion"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1524,7 +1639,13 @@
         "@type": "Periodical",
         "name": "Scientific Reports"
       },
-      "url": "https://doi.org/10.1038/s41598-020-60683-2"
+      "url": "https://doi.org/10.1038/s41598-020-60683-2",
+      "keywords": [
+        "Computational fluid dynamics",
+        "Large-eddy simulation",
+        "Non-Newtonian flow",
+        "Swirling or vortex flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1558,7 +1679,12 @@
         "Blood viscosity",
         "Doppler ultrasound",
         "Intracranial hemodynamics",
-        "Non-Newtonian flow"
+        "Non-Newtonian flow",
+        "Computational fluid dynamics",
+        "Doppler ultrasonography",
+        "Wall shear stress",
+        "Rheology",
+        "Modelling assumptions and model risk"
       ]
     },
     {
@@ -1575,7 +1701,11 @@
         "@type": "Periodical",
         "name": "Computers in Biology and Medicine"
       },
-      "url": "https://doi.org/10.1016/j.compbiomed.2019.01.012"
+      "url": "https://doi.org/10.1016/j.compbiomed.2019.01.012",
+      "keywords": [
+        "Wall shear stress",
+        "Aneurysm haemodynamics"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1605,7 +1735,10 @@
         "Combustor design",
         "Flameless combustors",
         "Gas turbine combustors",
-        "Recirculation and mixing"
+        "Recirculation and mixing",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Combustion"
       ]
     },
     {
@@ -1640,7 +1773,10 @@
         "Multiphase flow",
         "Sandy environment",
         "Wind energy",
-        "Wind turbine"
+        "Wind turbine",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Wind turbines"
       ]
     },
     {
@@ -1678,7 +1814,11 @@
         "Efficiency",
         "Energy",
         "Energy analysis",
-        "Fuel"
+        "Fuel",
+        "Exergy analysis",
+        "Entropy generation",
+        "Combustion",
+        "Thermoelectrics"
       ]
     },
     {
@@ -1707,7 +1847,12 @@
         "Opening ratio",
         "Partially open cavity",
         "RANS",
-        "Turbulent flow"
+        "Turbulent flow",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Doppler ultrasonography",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -1738,7 +1883,10 @@
         "Computational fluid dynamics",
         "Numerical simulation",
         "Subsea pipeline",
-        "Turbulence models"
+        "Turbulence models",
+        "Finite-volume methods",
+        "Turbulence",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -1779,7 +1927,9 @@
         "Blade performance",
         "CFD",
         "marine current turbines",
-        "NACA foil"
+        "NACA foil",
+        "Computational fluid dynamics",
+        "Turbulence"
       ]
     },
     {
@@ -1811,7 +1961,11 @@
         "Finite volume method",
         "GPU accelerated",
         "Lid-driven cavity flow",
-        "Numerical method"
+        "Numerical method",
+        "Computational fluid dynamics",
+        "Finite-volume methods",
+        "GPU computing",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -1845,7 +1999,9 @@
         "Lid-Driven Cavity flow",
         "Linear equation solver",
         "OpenMP",
-        "parallelization"
+        "parallelization",
+        "Computational fluid dynamics",
+        "Finite-volume methods"
       ]
     },
     {
@@ -1877,7 +2033,13 @@
         "Heat exchangers",
         "Matlab",
         "Nonlinear regression",
-        "Swirl flow"
+        "Swirl flow",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Heat transfer",
+        "Model validation and experimental comparison",
+        "Nonlinear dynamics"
       ]
     },
     {
@@ -1911,7 +2073,9 @@
         "blade aerodynamics",
         "blade erosion",
         "surface roughness",
-        "wind turbine"
+        "wind turbine",
+        "Wind turbines",
+        "Erosion"
       ]
     },
     {
@@ -1978,7 +2142,9 @@
         "air quality",
         "flow structure",
         "pollutant dispersion",
-        "Urban street canyon"
+        "Urban street canyon",
+        "Computational fluid dynamics",
+        "Pollutant dispersion"
       ]
     },
     {
@@ -2018,7 +2184,9 @@
         "Biomass",
         "Flameless combustion",
         "Ignition time",
-        "Mass loss"
+        "Mass loss",
+        "Combustion",
+        "Nitrogen oxides"
       ]
     },
     {
@@ -2043,7 +2211,13 @@
         "CFD",
         "Entropy generation",
         "Swirl intensity",
-        "Turbulence modeling"
+        "Turbulence modeling",
+        "Computational fluid dynamics",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Finite-volume methods",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Heat transfer"
       ]
     },
     {
@@ -2077,7 +2251,10 @@
         "CFD",
         "Entropy generation",
         "NACA airfoils",
-        "Wells turbine"
+        "Wells turbine",
+        "Computational fluid dynamics",
+        "Model validation and experimental comparison",
+        "Wave-related flow or energy"
       ]
     },
     {
@@ -2108,7 +2285,9 @@
         "Erosion-corrosion",
         "Laminar flow",
         "Slurry seawater",
-        "Turbulent flow"
+        "Turbulent flow",
+        "Turbulence",
+        "Erosion"
       ]
     },
     {
@@ -2136,7 +2315,12 @@
         "Entropy",
         "Nuclear reactor",
         "Rayleigh number",
-        "Second law analysis"
+        "Second law analysis",
+        "Computational fluid dynamics",
+        "Finite-volume methods",
+        "Entropy generation",
+        "Heat transfer",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -2163,7 +2347,13 @@
         "Laminar flamelet model",
         "Numerical analysis",
         "PDF",
-        "Turbulence"
+        "Turbulence",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Finite-volume methods",
+        "Entropy generation",
+        "Swirling or vortex flow",
+        "Combustion",
+        "Heat transfer"
       ]
     },
     {
@@ -2194,7 +2384,10 @@
         "Eddy Dissipation Model",
         "Non-premixed",
         "Presumed Probability Density Function (PDF) Model",
-        "Turbulent combustion simulation"
+        "Turbulent combustion simulation",
+        "Turbulence",
+        "Combustion",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -2226,7 +2419,10 @@
         "Decaying vortex",
         "OpenFOAM ®",
         "Turbulence modeling",
-        "Vortex flow"
+        "Vortex flow",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow"
       ]
     },
     {
@@ -2254,7 +2450,9 @@
         "deflagration to detonation transition",
         "Pulse detonation engine",
         "Shchelkin spiral",
-        "thrust force"
+        "thrust force",
+        "Combustion",
+        "Detonation"
       ]
     },
     {
@@ -2279,7 +2477,10 @@
         "Hydrogen enriched combustion",
         "Laminar flamelet model",
         "Numerical simulation",
-        "Swirling flame"
+        "Swirling flame",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion"
       ]
     },
     {
@@ -2307,7 +2508,11 @@
         "combustion",
         "flame aerodynamics",
         "Large eddy simulation",
-        "vortex"
+        "vortex",
+        "Large-eddy simulation",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion"
       ]
     },
     {
@@ -2339,7 +2544,13 @@
         "Eddy dissipation model",
         "OpenFOAM",
         "Radiation heat transfer",
-        "Turbulent combustion"
+        "Turbulent combustion",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion",
+        "Heat transfer",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -2363,7 +2574,8 @@
       "keywords": [
         "Energy management",
         "Malaysian road transport",
-        "Wind energy"
+        "Wind energy",
+        "Wind turbines"
       ]
     },
     {
@@ -2380,7 +2592,11 @@
         "@type": "Periodical",
         "name": "International Journal of Hydrogen Energy"
       },
-      "url": "https://doi.org/10.1016/j.ijhydene.2010.11.001"
+      "url": "https://doi.org/10.1016/j.ijhydene.2010.11.001",
+      "keywords": [
+        "Computational fluid dynamics",
+        "Swirling or vortex flow"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2396,7 +2612,12 @@
         "@type": "Periodical",
         "name": "Acta Neurochirurgica"
       },
-      "url": "https://doi.org/10.1007/s00701-010-0886-0"
+      "url": "https://doi.org/10.1007/s00701-010-0886-0",
+      "keywords": [
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Aneurysm haemodynamics"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2428,7 +2649,12 @@
         "Flame dynamics",
         "Stability",
         "Turbulent combustion",
-        "Vortex flame"
+        "Vortex flame",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -2465,7 +2691,10 @@
         "Fluent",
         "Jet flame",
         "OpenFOAM",
-        "Turbulent"
+        "Turbulent",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -2502,7 +2731,11 @@
         "Recirculation zone",
         "Swirler",
         "Turbulence",
-        "Vortex"
+        "Vortex",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Large-eddy simulation",
+        "Swirling or vortex flow",
+        "Combustion"
       ]
     },
     {
@@ -2537,7 +2770,8 @@
         "CFD",
         "Droplet break-up",
         "Population balance",
-        "Turbulence"
+        "Turbulence",
+        "Computational fluid dynamics"
       ]
     },
     {
@@ -2566,7 +2800,10 @@
         "Combustion",
         "Eddy dissipation model",
         "Non-premixed flames",
-        "Turbulence modeling"
+        "Turbulence modeling",
+        "Computational fluid dynamics",
+        "Finite-volume methods",
+        "Turbulence"
       ]
     },
     {
@@ -2598,7 +2835,10 @@
         "Combustors",
         "Swirling flow",
         "Turbulence",
-        "Unsteady effects"
+        "Unsteady effects",
+        "Computational fluid dynamics",
+        "Swirling or vortex flow",
+        "Combustion"
       ]
     },
     {
@@ -2633,7 +2873,10 @@
         "Lid-driven cavity",
         "Shear driven cavity flow",
         "Turbulence modeling",
-        "Vortex flow"
+        "Vortex flow",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow"
       ]
     },
     {
@@ -2666,7 +2909,11 @@
         "Mixing controlled reactions",
         "Pollutant formation",
         "Turbulence",
-        "Turbulent diffusion flames"
+        "Turbulent diffusion flames",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Combustion",
+        "Model validation and experimental comparison",
+        "Nitrogen oxides"
       ]
     },
     {
@@ -2727,7 +2974,9 @@
         "CFD",
         "Droplet break up",
         "Population balance",
-        "Turbulence"
+        "Turbulence",
+        "Computational fluid dynamics",
+        "Finite-volume methods"
       ]
     },
     {
@@ -2759,7 +3008,9 @@
         "Gaseous detonation",
         "Knudsen number",
         "Molecular physics",
-        "Physical chemistry"
+        "Physical chemistry",
+        "Computational fluid dynamics",
+        "Detonation"
       ]
     },
     {
@@ -2791,7 +3042,11 @@
         "swirling combustion",
         "turbulence combustion interaction",
         "Vortex flames",
-        "whirling flames"
+        "whirling flames",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion",
+        "Nitrogen oxides"
       ]
     },
     {
@@ -2824,7 +3079,12 @@
         "Flow straightener",
         "Turbulence modeling",
         "Turbulent flow",
-        "Zanker plate"
+        "Zanker plate",
+        "Computational fluid dynamics",
+        "Large-eddy simulation",
+        "Finite-volume methods",
+        "Turbulence",
+        "Swirling or vortex flow"
       ]
     },
     {
@@ -2857,7 +3117,11 @@
         "Recirculation zone",
         "Swirl number",
         "Swirling flow",
-        "Vane swirler"
+        "Vane swirler",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion"
       ]
     },
     {
@@ -2913,7 +3177,9 @@
         "Computer experiments",
         "Discontinuity",
         "Simulation",
-        "Taylor-Couette flow"
+        "Taylor-Couette flow",
+        "Computational fluid dynamics",
+        "Finite-volume methods"
       ]
     },
     {
@@ -2975,7 +3241,13 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "International Conference on Theoretical and Applied Mechanics, International Conference on Fluid Mechanics and Heat and Mass Transfer - Proceedings"
-      }
+      },
+      "keywords": [
+        "Large-eddy simulation",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Heat transfer"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -2999,7 +3271,11 @@
         "CFD",
         "Enhanced heat transfer",
         "Internal longitudinal fins",
-        "Turbulent flow"
+        "Turbulent flow",
+        "Computational fluid dynamics",
+        "Turbulence",
+        "Heat transfer",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -3062,7 +3338,14 @@
         "Laminar flamelet model",
         "Numerical analysis",
         "PDF",
-        "Turbulence"
+        "Turbulence",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Finite-volume methods",
+        "Entropy generation",
+        "Swirling or vortex flow",
+        "Combustion",
+        "Heat transfer",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -3093,7 +3376,10 @@
         "Detonation",
         "Diluents gas",
         "Natural gas",
-        "Single pulse combustion"
+        "Single pulse combustion",
+        "Turbulence",
+        "Combustion",
+        "Heat transfer"
       ]
     },
     {
@@ -3129,7 +3415,9 @@
         "Ionospheric flight",
         "Pulse detonation engine",
         "Supersonic jet",
-        "Turbulent mixing"
+        "Turbulent mixing",
+        "Turbulence",
+        "Detonation"
       ]
     },
     {
@@ -3158,7 +3446,12 @@
         "Computational fluid dynamics (CFD)",
         "Hemodynamics",
         "Intracranial aneurysms",
-        "Patient-specific models"
+        "Patient-specific models",
+        "Computational fluid dynamics",
+        "Wall shear stress",
+        "Non-Newtonian flow",
+        "Aneurysm haemodynamics",
+        "Rheology"
       ]
     },
     {
@@ -3186,7 +3479,8 @@
         "Pollutant dispersions",
         "Symmetric",
         "Urban street canyon",
-        "Wind flow fields"
+        "Wind flow fields",
+        "Pollutant dispersion"
       ]
     },
     {
@@ -3218,7 +3512,10 @@
         "Eddy viscosity models",
         "RNG k-epsilon",
         "Turbulence modelling",
-        "Vortex flow"
+        "Vortex flow",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -3250,7 +3547,10 @@
         "Laminar to turbulent transition",
         "LES",
         "Transitional flow",
-        "Turbulence model"
+        "Turbulence model",
+        "Computational fluid dynamics",
+        "Large-eddy simulation",
+        "Turbulence"
       ]
     },
     {
@@ -3282,7 +3582,13 @@
         "Cfd",
         "Drag reduction",
         "Trapped vortex combustors",
-        "Turbulent modelling"
+        "Turbulent modelling",
+        "Computational fluid dynamics",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Direct numerical simulation",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Combustion"
       ]
     },
     {
@@ -3314,7 +3620,12 @@
         "RANS",
         "Swirl flow",
         "Sydney swirl burner",
-        "Turbulence models"
+        "Turbulence models",
+        "Computational fluid dynamics",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Turbulence",
+        "Swirling or vortex flow",
+        "Model validation and experimental comparison"
       ]
     },
     {
@@ -3347,7 +3658,9 @@
         "Biogas utilization",
         "Equilibrium thermochemistry",
         "Hydrogen",
-        "Hydrogen peroxide"
+        "Hydrogen peroxide",
+        "Heat transfer",
+        "Detonation"
       ]
     },
     {
@@ -3394,7 +3707,10 @@
       "isPartOf": {
         "@type": "Periodical",
         "name": "CFD Letters"
-      }
+      },
+      "keywords": [
+        "Large-eddy simulation"
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -3429,7 +3745,12 @@
         "RANS",
         "Secondary flow",
         "Turbulence modeling",
-        "V² f model"
+        "V² f model",
+        "Computational fluid dynamics",
+        "Reynolds-averaged Navier–Stokes modelling",
+        "Turbulence",
+        "Heat transfer",
+        "Model validation and experimental comparison"
       ]
     },
     {

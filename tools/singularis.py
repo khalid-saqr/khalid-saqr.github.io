@@ -1,0 +1,65 @@
+"""Render or verify distributed public discovery enrichment from the reviewed index."""
+import argparse
+import html
+import json
+import re
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+BASE="https://khalid-saqr.github.io/"
+def load(p): return json.loads((ROOT/p).read_text(encoding="utf-8"))
+def esc(x): return html.escape(str(x),quote=True)
+def render(r,src,authors,n,c,old):
+    def schema(m):
+        j=json.loads(m.group(2))
+        a=j["mainEntity"]
+        a["keywords"]=n["keywords"]
+        a["author"]=[{"@type":"Person","@id":BASE+("#khalid-saqr" if id=="23567148300" else "collaborations/#a-"+id),"name":"Khalid M. Saqr" if id=="23567148300" else authors[id]} for id in src["authorIds"]]
+        return m.group(1)+json.dumps(j,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")+m.group(3)
+    out=re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)',schema,old,flags=re.S)
+    out=re.sub(r'<meta name="citation_(?:title|author|publication_date|journal_title|doi)" content="[^"]*">',"",out)
+    tags=[("title",r["title"])]+[("author","Khalid M. Saqr" if id=="23567148300" else authors[id]) for id in src["authorIds"]]+[("publication_date",r["year"]),("journal_title",src["venue"])]
+    if r["doi"]: tags.append(("doi",r["doi"]))
+    out=out.replace("</head>","".join(f'<meta name="citation_{k}" content="{esc(v)}">' for k,v in tags)+"</head>",1)
+    out=re.sub(r'<section id="scientific-discovery">.*?</section>',"",out,flags=re.S)
+    mentions=r["conceptMentions"]
+    if c or mentions:
+        section='<section id="scientific-discovery"><h2>'+esc(c["question"] if c else "Scientific discovery context")+'</h2>'
+        if c:
+            section+="<p>"+esc(c["finding"])+"</p><p><strong>Scope and limits:</strong> "+esc(c["limit"])+"</p><p><strong>Transferable expertise:</strong> "+esc(c["capability"])+". Methodological relevance is not proof of product validation or commercial performance.</p>"
+            section+='<p><a href="/'+esc(c["guide"])+'">Explore related scientific context</a>'+''.join(' · <a href="'+esc(url)+'">'+esc(name)+'</a>' for name,url in c["related"])+'</p>'
+        if mentions:
+            section+="<p><strong>Concepts mentioned in the publication metadata:</strong> "+" · ".join(map(esc,mentions))+".</p><p class=\"small\">Terminology from the title, abstract or keyword fields; a mention does not necessarily indicate method use or original contribution.</p>"
+        assert "</article></main>" in out
+        out=out.replace("</article></main>",section+"</section></article></main>",1)
+    return out
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--check",action="store_true")
+    args=p.parse_args()
+    cat=load("data/research-catalogue.json")
+    index=load("data/scientific-discovery.json")
+    records={r["id"]:r for r in cat["records"]}
+    rows={r["id"]:r for r in index["publications"]}
+    assert set(rows)==set(records) and len(rows)==len(index["publications"])
+    graph={n["@id"]:n for n in load("graph/knowledge.json")["@graph"]}
+    authors={a["id"]:a["name"] for a in cat["authors"]}
+    cases={c["publicationId"]:c for c in index["cases"]}
+    for c in cases.values():
+        assert records[c["publicationId"]]["doi"].lower()==c["doi"] and c["limit"] and (ROOT/c["guide"]/"index.html").is_file()
+    for c in index["concepts"]:
+        assert set(c["publicationIds"])=={id for id,r in rows.items() if c["name"] in r["conceptMentions"]}
+    changed=[]
+    for id,r in rows.items():
+        src=records[id]
+        assert (r["title"],r["year"],r["authorIds"])==(src["title"],src["year"],src["authorIds"])
+        n=graph[r["entityId"]]
+        assert set(r["conceptMentions"])<=set(n["keywords"])
+        path=ROOT/"research"/"papers"/id/"index.html"
+        old=path.read_text(encoding="utf-8")
+        new=render(r,src,authors,n,cases.get(id),old)
+        if new!=old:
+            changed.append(id)
+            if not args.check: path.write_text(new,encoding="utf-8")
+    if args.check and changed: raise SystemExit("Stale projections: "+", ".join(changed))
+    print(f"Processed {len(rows)} papers; {len(changed)} changes; {len(cases)} cases.")
+if __name__=="__main__": main()
