@@ -930,3 +930,9 @@ html body.edition :is(.atlas-index,.atlas-data-feature,.subject-tag,.card-art.ed
 html body.edition :is(.atlas-index,.atlas-data-feature,.card-art.editorial-index,.evidence-path,.km-counts button) :is(a,span,p){color:var(--adaptive-ink)}
 html body.edition .subject-tag,html body.edition .topic-selector a,html body.edition .atlas-subject-options button{color:var(--adaptive-ink)}
 }
+
+/* Accessible evidence and inquiry links on supporting surfaces. */
+@media screen {
+html body.edition :is(.atlas-domain,#atlas-topics,#evidence-and-capabilities,.atlas-related-item,.atlas-path){--adaptive-link:var(--adaptive-ink);--adaptive-muted:var(--adaptive-ink);--muted:var(--adaptive-ink);--brand-link:var(--adaptive-ink);color:var(--adaptive-ink)}
+html body.edition :is(.atlas-domain,#atlas-topics,#evidence-and-capabilities,.atlas-related-item,.atlas-path) :is(a,span,p){color:var(--adaptive-ink)}
+}
