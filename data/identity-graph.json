@@ -182,6 +182,54 @@
       "label": "Adjoint Thinking official website",
       "type": "website",
       "url": "https://adjointthinking.com/"
+    },
+    {
+      "id": "medium",
+      "label": "Medium author profile",
+      "url": "https://ksaqr.medium.com/",
+      "type": "profile"
+    },
+    {
+      "id": "scholarly-kitchen",
+      "label": "The Scholarly Kitchen author archive",
+      "url": "https://scholarlykitchen.sspnet.org/author/khalid-saqr/",
+      "type": "profile"
+    },
+    {
+      "id": "ida2at",
+      "label": "Ida2at author archive",
+      "url": "https://www.ida2at.com/author/khaled-saqr/",
+      "type": "profile"
+    },
+    {
+      "id": "linkedin-uk",
+      "label": "LinkedIn UK",
+      "url": "https://uk.linkedin.com/in/khalidsaqr",
+      "type": "profile"
+    },
+    {
+      "id": "60arabia",
+      "label": "60 Arabia author archive",
+      "url": "https://60arabia.com/ar/authors/dr-khalid-saqr",
+      "type": "website"
+    },
+    {
+      "id": "adjoint-about",
+      "label": "Adjoint Thinking — About",
+      "url": "https://adjointthinking.com/about/",
+      "type": "website"
+    },
+    {
+      "id": "tkf-membership",
+      "label": "Thomas Kuhn Foundation membership",
+      "url": "https://thomaskuhnfoundation.org/membership",
+      "type": "website"
+    },
+    {
+      "id": "sciencewerx-about",
+      "label": "ScienceWerx — About",
+      "url": "https://sciencewerx.org/about",
+      "type": "website"
     }
   ],
   "edges": [
@@ -361,7 +409,47 @@
       "target": "adjoint-thinking-book",
       "relationship": "publisher_of",
       "source_record": "data/books.json"
+    },
+    {
+      "source": "author",
+      "target": "medium",
+      "relationship": "has_profile"
+    },
+    {
+      "source": "author",
+      "target": "scholarly-kitchen",
+      "relationship": "has_profile"
+    },
+    {
+      "source": "author",
+      "target": "ida2at",
+      "relationship": "has_profile"
+    },
+    {
+      "source": "builder",
+      "target": "linkedin-uk",
+      "relationship": "has_profile"
+    },
+    {
+      "source": "author",
+      "target": "60arabia",
+      "relationship": "related_page"
+    },
+    {
+      "source": "adjoint-thinking-website",
+      "target": "adjoint-about",
+      "relationship": "related_page"
+    },
+    {
+      "source": "thomas-kuhn-foundation",
+      "target": "tkf-membership",
+      "relationship": "related_page"
+    },
+    {
+      "source": "sciencewerx",
+      "target": "sciencewerx-about",
+      "relationship": "related_page"
     }
   ],
-  "lastUpdated": "2026-12-08"
+  "lastUpdated": "2027-01-02"
 }

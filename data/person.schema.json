@@ -180,7 +180,11 @@
       "https://www.linkedin.com/in/khalidsaqr",
       "https://www.amazon.com/stores/Khalid-Saqr/author/B0BQH9115V",
       "https://aasciences.africa/affiliates/54",
-      "https://loop.frontiersin.org/people/1114718/overview"
+      "https://loop.frontiersin.org/people/1114718/overview",
+      "https://ksaqr.medium.com/",
+      "https://scholarlykitchen.sspnet.org/author/khalid-saqr/",
+      "https://www.ida2at.com/author/khaled-saqr/",
+      "https://uk.linkedin.com/in/khalidsaqr"
     ],
     "identifier": [
       {
@@ -274,6 +278,31 @@
         "@type": "WebPage",
         "name": "Tohoku University historical faculty roster",
         "url": "https://www.ifs.tohoku.ac.jp/mito/eng/organization.html"
+      },
+      {
+        "@type": "WebPage",
+        "name": "Medium author profile",
+        "url": "https://ksaqr.medium.com/"
+      },
+      {
+        "@type": "WebPage",
+        "name": "The Scholarly Kitchen author archive",
+        "url": "https://scholarlykitchen.sspnet.org/author/khalid-saqr/"
+      },
+      {
+        "@type": "WebPage",
+        "name": "Ida2at author archive",
+        "url": "https://www.ida2at.com/author/khaled-saqr/"
+      },
+      {
+        "@type": "WebPage",
+        "name": "LinkedIn UK",
+        "url": "https://uk.linkedin.com/in/khalidsaqr"
+      },
+      {
+        "@type": "WebPage",
+        "name": "60 Arabia author archive",
+        "url": "https://60arabia.com/ar/authors/dr-khalid-saqr"
       }
     ]
   },

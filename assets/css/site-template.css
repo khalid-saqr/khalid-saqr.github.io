@@ -45,7 +45,7 @@
   color-scheme:dark;
 }
 @media(prefers-color-scheme:dark){
- :root:not([data-appearance]),:root[data-appearance=system]{
+ :root[data-appearance=system]{
   --adaptive-paper:var(--brand-night-paper);--adaptive-surface:var(--brand-night-surface);
   --adaptive-ink:var(--brand-night-ink);--adaptive-muted:var(--brand-night-muted);
   --adaptive-link:var(--brand-night-link);--adaptive-line:var(--brand-night-line);
@@ -225,7 +225,7 @@ body.edition.publication-home .atlas-library :is(.human-about,.human-reading,.hu
  --nav-active-edge:#8abbb7;--map-frame:#829ba3;
 }
 @media(prefers-color-scheme:dark){
- :root:not([data-appearance]),:root[data-appearance=system]{
+ :root[data-appearance=system]{
  --material-shadow:0 2px 5px #0003,0 12px 30px #0002,inset 0 1px 0 #ffffff10;
  --material-divider:#425761;--nav-hover:#2b3c44;--nav-active:#344d53;
  --nav-active-edge:#8abbb7;--map-frame:#829ba3;
@@ -699,7 +699,6 @@ body.edition .semantic-field[data-knowledge-map]{
  --km-selected-edge:#a3e2d9;--km-focus:#a3e2d9;
 }
 @media(prefers-color-scheme:dark){
- :root:not([data-appearance]) body.edition .semantic-field[data-knowledge-map],
  :root[data-appearance=system] body.edition .semantic-field[data-knowledge-map]{
  --km-canvas:#18252b;--km-node:#26363d;--km-node-border:#829ba3;--km-node-title:#eff5f7;
  --km-node-muted:#becdd2;--km-edge:#789ca2;--km-hub:#31434b;--km-selected:#344d53;
@@ -985,3 +984,5 @@ html body.edition .semantic-field[data-knowledge-map] .semantic-layout{display:f
 html body.edition .semantic-field[data-knowledge-map] .km-directory{order:-1}
 }
 }
+
+@media screen{html body.edition header.site-header.site-shell[data-shell] .theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;padding:0;border:1px solid var(--color-sand);border-radius:4px;background:transparent;color:var(--color-ivory);cursor:pointer}html body.edition header.site-header.site-shell[data-shell] .theme-toggle:hover{background:var(--color-slate)}@media(max-width:800px){html body.edition header.site-header.site-shell[data-shell].shell-enhanced .nav-inner{grid-template-columns:minmax(0,1fr) auto auto auto;gap:0 4px}html body.edition header.site-header.site-shell[data-shell].shell-enhanced .theme-toggle{display:inline-flex;grid-column:2;grid-row:1;margin:0}html body.edition header.site-header.site-shell[data-shell] .shell-search-link{grid-column:3}html body.edition header.site-header.site-shell[data-shell] .shell-menu-toggle{grid-column:4}}}

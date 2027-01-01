@@ -23,7 +23,11 @@
         "https://www.linkedin.com/in/khalidsaqr",
         "https://www.amazon.com/stores/Khalid-Saqr/author/B0BQH9115V",
         "https://aasciences.africa/affiliates/54",
-        "https://loop.frontiersin.org/people/1114718/overview"
+        "https://loop.frontiersin.org/people/1114718/overview",
+        "https://ksaqr.medium.com/",
+        "https://scholarlykitchen.sspnet.org/author/khalid-saqr/",
+        "https://www.ida2at.com/author/khaled-saqr/",
+        "https://uk.linkedin.com/in/khalidsaqr"
       ],
       "identifier": [
         {
@@ -121,6 +125,31 @@
           "@type": "ProfilePage",
           "@id": "https://adjointthinking.com/khalid-saqr/#webpage",
           "url": "https://adjointthinking.com/khalid-saqr/"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Medium author profile",
+          "url": "https://ksaqr.medium.com/"
+        },
+        {
+          "@type": "WebPage",
+          "name": "The Scholarly Kitchen author archive",
+          "url": "https://scholarlykitchen.sspnet.org/author/khalid-saqr/"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Ida2at author archive",
+          "url": "https://www.ida2at.com/author/khaled-saqr/"
+        },
+        {
+          "@type": "WebPage",
+          "name": "LinkedIn UK",
+          "url": "https://uk.linkedin.com/in/khalidsaqr"
+        },
+        {
+          "@type": "WebPage",
+          "name": "60 Arabia author archive",
+          "url": "https://60arabia.com/ar/authors/dr-khalid-saqr"
         }
       ]
     },
@@ -7730,6 +7759,44 @@
       },
       "isPartOf": {
         "@id": "https://doi.org/10.5281/zenodo.25399917"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://60arabia.com/ar/authors/dr-khalid-saqr",
+      "name": "60 Arabia author archive",
+      "url": "https://60arabia.com/ar/authors/dr-khalid-saqr",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://adjointthinking.com/about/",
+      "name": "Adjoint Thinking — About",
+      "url": "https://adjointthinking.com/about/",
+      "isPartOf": {
+        "@id": "https://adjointthinking.com/#website"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://thomaskuhnfoundation.org/membership",
+      "name": "Thomas Kuhn Foundation membership",
+      "url": "https://thomaskuhnfoundation.org/membership",
+      "about": {
+        "@id": "https://thomaskuhnfoundation.org/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://sciencewerx.org/about",
+      "name": "ScienceWerx — About",
+      "url": "https://sciencewerx.org/about",
+      "about": {
+        "@type": "Organization",
+        "name": "ScienceWerx",
+        "url": "https://sciencewerx.org/"
       }
     }
   ]

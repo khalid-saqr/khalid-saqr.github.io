@@ -326,3 +326,14 @@ The answers distinguish published results, theoretical models and cross-domain a
 - [How can seasonal operating conditions affect hydropower exergy destruction?](https://khalid-saqr.github.io/research/papers/85074774552/) — Infrastructure performance and reliability assessment.
 - [How can sandstorms affect wind turbine power and how can the losses be modelled?](https://khalid-saqr.github.io/research/papers/85094903598/) — Physics-informed engineering modelling and renewable-energy reliability.
 - [When do trenches or double barriers better protect subsea pipelines from marine currents?](https://khalid-saqr.github.io/research/papers/85017518630/) — Infrastructure model validation and technology assessment.
+
+## External author and institutional resources
+- [Medium author profile](https://ksaqr.medium.com/)
+- [The Scholarly Kitchen author archive](https://scholarlykitchen.sspnet.org/author/khalid-saqr/)
+- [Ida2at author archive](https://www.ida2at.com/author/khaled-saqr/)
+- [LinkedIn UK](https://uk.linkedin.com/in/khalidsaqr)
+- [60 Arabia author archive](https://60arabia.com/ar/authors/dr-khalid-saqr)
+- [Adjoint Thinking — About](https://adjointthinking.com/about/)
+- [Thomas Kuhn Foundation membership](https://thomaskuhnfoundation.org/membership)
+- [ScienceWerx — About](https://sciencewerx.org/about)
+- [Adjoint Thinking](https://adjointthinking.com/)

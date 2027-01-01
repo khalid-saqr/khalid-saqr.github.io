@@ -187,17 +187,16 @@ def main():
                     atlas_page.close()
                 appearance_page=browser.new_page(viewport={"width":390,"height":844},color_scheme="dark")
                 appearance_page.goto(base)
-                assert not appearance_page.locator("#site-appearance").is_visible()
-                appearance_page.locator(".shell-menu-toggle").click()
-                appearance_page.locator("#site-appearance").wait_for()
-                assert appearance_page.evaluate("document.documentElement.dataset.appearance")=="system"
-                appearance_page.locator("#site-appearance").select_option("light")
+                appearance_page.locator("button#site-appearance").wait_for()
+                assert appearance_page.evaluate("document.documentElement.dataset.appearance")=="light"
+                appearance_page.locator("button#site-appearance").click()
+                assert appearance_page.evaluate("document.documentElement.dataset.appearance")=="dark"
+                appearance_page.locator("button#site-appearance").click()
+                assert appearance_page.evaluate("document.documentElement.dataset.appearance")=="light"
+                appearance_page.locator("button#site-appearance").click()
                 appearance_page.goto(base+"ar/")
-                assert appearance_page.locator("#site-appearance").input_value()=="light"
-                appearance_page.locator(".shell-menu-toggle").click()
-                appearance_page.locator("#site-appearance").select_option("dark")
-                appearance_page.keyboard.press("Escape")
-                assert not appearance_page.locator("#site-appearance").is_visible()
+                assert appearance_page.evaluate("document.documentElement.dataset.appearance")=="light"
+                appearance_page.locator("button#site-appearance").click()
                 assert appearance_page.evaluate("document.documentElement.dataset.appearance")=="dark"
                 appearance_page.close()
                 browser.close()

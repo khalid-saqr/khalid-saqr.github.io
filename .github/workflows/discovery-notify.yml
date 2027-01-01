@@ -20,6 +20,8 @@ on:
       - '.github/workflows/discovery-notify.yml'
       - 'tools/notify_*.py'
       - 'tools/search_console.py'
+      - 'assets/js/site-shell.js'
+      - 'assets/css/site-template.css'
       - 'google*.html'
   workflow_run:
     workflows: ["pages build and deployment", "Deploy scientific website"]
