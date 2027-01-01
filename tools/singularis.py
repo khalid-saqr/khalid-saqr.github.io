@@ -3,6 +3,7 @@ import argparse
 import html
 import json
 import re
+from urllib.parse import quote
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 BASE="https://khalid-saqr.github.io/"
@@ -32,6 +33,46 @@ def render(r,src,authors,n,c,old):
         assert "</article></main>" in out
         out=out.replace("</article></main>",section+"</section></article></main>",1)
     return out
+
+def check_publication_evidence(r,node,page):
+    """Check reviewed contribution passages and directed citations against their public records."""
+    if "contributions" not in r:
+        return
+    prefix=BASE+"research/papers/"+r["id"]+"/#contribution-"
+    assert r["attribution"]==("sole-authored" if len(r["authorIds"])==1 else "collaborative"),r["id"]
+    assert page.count('<section id="research-contributions">')==1,r["id"]
+    section=page.split('<section id="research-contributions">',1)[1].split("</section>",1)[0]
+    anchors=[c["anchor"] for c in r["contributions"]]
+    assert anchors and len(anchors)==len(set(anchors)),r["id"]
+    schema=json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>',page,re.S).group(1))["mainEntity"]
+    assert schema["@id"]==node["@id"]==r["entityId"],r["id"]
+    for c in r["contributions"]:
+        assert c["status"] in ("author-reported","record-note"),r["id"]
+        assert c["label"] and c["statement"] and c["scope"],r["id"]
+        assert section.count('id="'+esc(c["anchor"])+'"')==1,r["id"]
+        assert esc(c["statement"]) in section and esc(c["scope"]) in section,r["id"]
+        for n in (node,schema):
+            subjects=n.get("subjectOf",[])
+            subjects=subjects if isinstance(subjects,list) else [subjects]
+            cid=prefix+c["anchor"].removeprefix("contribution-")
+            hits=[x for x in subjects if isinstance(x,dict) and x.get("@id")==cid]
+            if c["status"]=="author-reported":
+                assert len(hits)==1 and hits[0]["description"]==c["statement"]+" Scope: "+c["scope"],r["id"]
+                assert hits[0]["about"]=={"@id":r["entityId"]},r["id"]
+            else:
+                assert not hits,r["id"]
+    dois=set()
+    for c in r["citingWorks"]:
+        assert c["relationship"]=="citation" and c["source"]=="Crossref deposited bibliography",r["id"]
+        u="https://doi.org/"+quote(c["doi"],safe="/:-._;()")
+        assert u not in dois and 'href="'+esc(u)+'"' in section and esc(c["title"]) in section,r["id"]
+        dois.add(u)
+        for n in (node,schema):
+            rev=n.get("@reverse",{}).get("citation",[])
+            rev=rev if isinstance(rev,list) else [rev]
+            hits=[x for x in rev if isinstance(x,dict) and x.get("@id")==u]
+            assert len(hits)==1 and hits[0]["name"]==c["title"] and hits[0]["datePublished"]==str(c["year"]),r["id"]
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--check",action="store_true")
@@ -58,6 +99,7 @@ def main():
         assert set(r["conceptMentions"])<=set(n["keywords"])
         path=ROOT/"research"/"papers"/id/"index.html"
         old=path.read_text(encoding="utf-8")
+        check_publication_evidence(r,n,old)
         new=render(r,src,authors,n,cases.get(id),old)
         if new!=old:
             changed.append(id)

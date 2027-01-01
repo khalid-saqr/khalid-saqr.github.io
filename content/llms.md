@@ -319,7 +319,7 @@ The answers distinguish published results, theoretical models and cross-domain a
 
 ## Scientific findings and transferable capabilities
 
-- [Scientific discovery index](https://khalid-saqr.github.io/data/scientific-discovery.json): controlled concept mentions and evidence-linked cases; not proof of product validation.
+- [Scientific discovery index](https://khalid-saqr.github.io/data/scientific-discovery.json): scientific contribution summaries, scope and selected verified citing literature, alongside scientific terminology and documented cases; citations do not establish independent confirmation.
 - [When can a standard CFD assumption undermine an intracranial aneurysm study?](https://khalid-saqr.github.io/research/papers/85068191487/) — Scientific due diligence and model-risk assessment.
 - [How sensitive is arterial wall shear stress to blood viscosity assumptions?](https://khalid-saqr.github.io/research/papers/85058119744/) — Sensitivity analysis and technical assurance.
 - [Where are useful-work losses concentrated in a combined-cycle power plant?](https://khalid-saqr.github.io/research/papers/85019608741/) — Industrial energy assessment and asset performance.
