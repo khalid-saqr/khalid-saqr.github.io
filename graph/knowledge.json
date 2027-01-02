@@ -15,7 +15,7 @@
         "Khaled Saqr",
         "K. Saqr"
       ],
-      "description": "Khalid Saqr is a computational scientist, systems engineer, author and founder. His research spans fluid dynamics, turbulence, neurovascular haemodynamics, mechanobiology and scientific knowledge systems.",
+      "description": "Khalid Saqr is a computational scientist, systems engineer, author and founder, formerly Visiting Associate Professor at the Institute of Fluid Science, Tohoku University, Japan. His expertise includes computational fluid dynamics, neurovascular haemodynamics, turbulence, mechanobiology, scientific knowledge systems and computational economic modelling.",
       "url": "https://khalid-saqr.github.io/biography/",
       "sameAs": [
         "https://github.com/khalid-saqr",
@@ -65,7 +65,10 @@
         "Scientific publishing",
         "Knowledge engineering",
         "Innovation strategy",
-        "Intellectual property"
+        "Intellectual property",
+        "Tokenomics",
+        "Computational economic modelling",
+        "Incentive design"
       ],
       "jobTitle": [
         "Researcher-builder",
@@ -73,6 +76,34 @@
         "Founder"
       ],
       "affiliation": [
+        {
+          "@type": "OrganizationRole",
+          "@id": "https://khalid-saqr.github.io/biography/#tohoku-appointment",
+          "roleName": "Visiting Associate Professor",
+          "startDate": "2018-10-11",
+          "endDate": "2019-01-31",
+          "affiliation": {
+            "@id": "https://khalid-saqr.github.io/collaborations/#institution-tohoku-university"
+          },
+          "description": "Appointment dates independently documented in the university roster; the author's CV reports broader visiting academic and research activity during 2017–2022.",
+          "subjectOf": {
+            "@type": "WebPage",
+            "url": "https://www.ifs.tohoku.ac.jp/mito/eng/organization.html"
+          }
+        },
+        {
+          "@type": "OrganizationRole",
+          "@id": "https://khalid-saqr.github.io/biography/#zerocodelabs-role",
+          "roleName": "Chief Tokenomics Officer",
+          "affiliation": {
+            "@id": "https://khalid-saqr.github.io/biography/#zerocodelabs"
+          },
+          "description": "Historical role documented by the company's public announcement; led Presence Protocol tokenomics development. Current employment status and appointment dates are not established.",
+          "subjectOf": {
+            "@type": "WebPage",
+            "url": "https://www.linkedin.com/posts/zerocodelabs_mechanicalengineering-energy-presenceprotocol-activity-7242100120379441153-6OcY"
+          }
+        },
         {
           "@type": "Organization",
           "name": "KNOWDYN",
@@ -189,8 +220,24 @@
         },
         {
           "@id": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/#book"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Tohoku University biomedical flow laboratory publications",
+          "url": "https://www.ifs.tohoku.ac.jp/bfc/html/English/Article2020.html"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Tohoku University medical research announcements",
+          "url": "https://www.neurosci.med.tohoku.ac.jp/en/2020/"
+        },
+        {
+          "@type": "WebPage",
+          "name": "ZeroCodeLabs company announcement",
+          "url": "https://www.linkedin.com/posts/zerocodelabs_mechanicalengineering-energy-presenceprotocol-activity-7242100120379441153-6OcY"
         }
-      ]
+      ],
+      "disambiguatingDescription": "Computational scientist and former visiting associate professor at Tohoku University; ORCID 0000-0002-3058-2705."
     },
     {
       "@type": "DefinedTerm",
@@ -6801,9 +6848,10 @@
       "name": "Arab Academy for Science, Technology and Maritime Transport"
     },
     {
-      "@type": "Organization",
+      "@type": "CollegeOrUniversity",
       "@id": "https://khalid-saqr.github.io/collaborations/#institution-tohoku-university",
-      "name": "Tohoku University"
+      "name": "Tohoku University",
+      "url": "https://www.tohoku.ac.jp/en/"
     },
     {
       "@type": "Organization",
@@ -8529,6 +8577,39 @@
         },
         {
           "@id": "https://books.google.com/books/about/%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D9%84%D9%85%D8%A9.html?id=qP4UEQAAQBAJ"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://khalid-saqr.github.io/biography/#zerocodelabs",
+      "name": "ZeroCodeLabs OÜ",
+      "subjectOf": {
+        "@type": "WebPage",
+        "url": "https://www.linkedin.com/posts/zerocodelabs_mechanicalengineering-energy-presenceprotocol-activity-7242100120379441153-6OcY"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://zero-code-io.notion.site/Presence-Protocol-Light-Paper-cf4bee15f40c4d52b3a5c797ed5bc313",
+      "name": "Presence Protocol Light Paper",
+      "url": "https://zero-code-io.notion.site/Presence-Protocol-Light-Paper-cf4bee15f40c4d52b3a5c797ed5bc313",
+      "about": {
+        "@id": "https://khalid-saqr.github.io/biography/#zerocodelabs"
+      },
+      "description": "Project document linked in connection with Presence Protocol; its full contents have not been independently reviewed."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.linkedin.com/posts/zerocodelabs_mechanicalengineering-energy-presenceprotocol-activity-7242100120379441153-6OcY",
+      "url": "https://www.linkedin.com/posts/zerocodelabs_mechanicalengineering-energy-presenceprotocol-activity-7242100120379441153-6OcY",
+      "name": "ZeroCodeLabs announcement of Chief Tokenomics Officer",
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/biography/#zerocodelabs"
         }
       ]
     }

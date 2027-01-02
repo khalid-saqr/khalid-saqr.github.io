@@ -312,6 +312,24 @@
       "label": "الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟",
       "type": "book",
       "url": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/"
+    },
+    {
+      "id": "tohoku-university-appointment",
+      "label": "Tohoku University — Visiting Associate Professor (documented 2018–2019)",
+      "url": "https://www.ifs.tohoku.ac.jp/mito/eng/organization.html",
+      "type": "institution"
+    },
+    {
+      "id": "zerocodelabs-role",
+      "label": "ZeroCodeLabs OÜ — Chief Tokenomics Officer",
+      "url": "https://www.linkedin.com/posts/zerocodelabs_mechanicalengineering-energy-presenceprotocol-activity-7242100120379441153-6OcY",
+      "type": "website"
+    },
+    {
+      "id": "presence-protocol",
+      "label": "Presence Protocol Light Paper",
+      "url": "https://zero-code-io.notion.site/Presence-Protocol-Light-Paper-cf4bee15f40c4d52b3a5c797ed5bc313",
+      "type": "website"
     }
   ],
   "edges": [
@@ -591,6 +609,21 @@
       "source": "author",
       "target": "book-al-alat-al-mutakallima",
       "relationship": "authored"
+    },
+    {
+      "source": "scholarly",
+      "target": "tohoku-university-appointment",
+      "relationship": "historical_appointment"
+    },
+    {
+      "source": "builder",
+      "target": "zerocodelabs-role",
+      "relationship": "documented_historical_role"
+    },
+    {
+      "source": "zerocodelabs-role",
+      "target": "presence-protocol",
+      "relationship": "project_document"
     }
   ],
   "lastUpdated": "2027-01-02"

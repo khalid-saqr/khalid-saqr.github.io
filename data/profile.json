@@ -25,5 +25,31 @@
     "privateGitHubActivity": "not used"
   },
   "lastUpdated": "2027-01-02",
-  "identityDescription": "Khalid Saqr is a computational scientist, systems engineer, author and founder. His research spans fluid dynamics, turbulence, neurovascular haemodynamics, mechanobiology and scientific knowledge systems."
+  "identityDescription": "Khalid Saqr is a computational scientist, systems engineer, author and founder, formerly Visiting Associate Professor at the Institute of Fluid Science, Tohoku University, Japan. His expertise includes computational fluid dynamics, neurovascular haemodynamics, turbulence, mechanobiology, scientific knowledge systems and computational economic modelling.",
+  "academicAppointment": {
+    "institution": "Tohoku University",
+    "unit": "Institute of Fluid Science",
+    "role": "Visiting Associate Professor",
+    "verifiedStart": "2018-10-11",
+    "verifiedEnd": "2019-01-31",
+    "reportedResearchPeriod": "2017–2022",
+    "evidence": [
+      "https://www.ifs.tohoku.ac.jp/mito/eng/organization.html",
+      "https://www.ifs.tohoku.ac.jp/bfc/html/English/Article2020.html",
+      "https://www.neurosci.med.tohoku.ac.jp/en/2020/",
+      "https://doi.org/10.1177/0271678X19854640",
+      "https://doi.org/10.1038/s41598-020-60683-2",
+      "https://doi.org/10.1002/jcp.29436"
+    ]
+  },
+  "industryRole": {
+    "organization": "ZeroCodeLabs OÜ",
+    "role": "Chief Tokenomics Officer",
+    "project": "Presence Protocol",
+    "evidence": [
+      "https://www.linkedin.com/posts/zerocodelabs_mechanicalengineering-energy-presenceprotocol-activity-7242100120379441153-6OcY",
+      "https://adjointthinking.com/about/"
+    ],
+    "projectDocument": "https://zero-code-io.notion.site/Presence-Protocol-Light-Paper-cf4bee15f40c4d52b3a5c797ed5bc313"
+  }
 }
