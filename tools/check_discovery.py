@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 ROOT=Path(__file__).resolve().parents[1]
 BASE="https://khalid-saqr.github.io/"
 def urls(name):
-    return [n.text for n in ET.parse(ROOT/name).findall(".//{*}loc")]
+    return [n.text for n in ET.parse(ROOT/name).findall("{*}url/{*}loc")]
 def main():
     pages=urls("sitemap.xml")
     resources=urls("sitemap-resources.xml")
@@ -15,6 +15,21 @@ def main():
     assert set(pages)==expected, (set(pages)-expected,expected-set(pages))
     assert len(pages)==len(set(pages)) and not set(pages)&set(resources)
     assert all(u.startswith(BASE) and (ROOT/u[len(BASE):]).is_file() for u in resources)
+    books=load("data/books.json")
+    assert len(books)==12 and len({b["canonicalUrl"] for b in books})==12
+    sm=ET.parse(ROOT/"sitemap.xml")
+    image_ns="http://www.google.com/schemas/sitemap-image/1.1"
+    images={n.findtext("{*}loc"):n.findtext(f"{{{image_ns}}}image/{{{image_ns}}}loc") for n in sm.findall("{*}url")}
+    graph={n["@id"]:n for n in load("graph/knowledge.json")["@graph"]}
+    for b in books:
+        assert images.get(b["canonicalUrl"])==b["cover"],b["title"]
+        assert (ROOT/b["cover"][len(BASE):]).read_bytes()[:4]==b"RIFF",b["title"]
+        assert graph[b["canonicalUrl"]+"#book"]["image"]["contentUrl"]==b["cover"]
+        page=(ROOT/b["canonicalUrl"][len(BASE):]/"index.html").read_text(encoding="utf-8")
+        assert b["cover"][len(BASE)-1:] in page and b["currentListing"] in page
+    for p in ("index.html","ar/index.html","works/index.html"):
+        html=(ROOT/p).read_text(encoding="utf-8")
+        assert all(b["cover"][len(BASE)-1:] in html for b in books),p
     guide=(ROOT/"llms.txt").read_text(encoding="utf-8")
     for u in pages:
         if re.search(r"/(?:knowledge|connections)/[^/]+/$",u): assert u in guide,u

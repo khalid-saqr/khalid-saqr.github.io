@@ -75,7 +75,7 @@ def main():
                 if lang!="x-default":check(target.lang==lang,name+": alternate language mismatch")
                 check(target.alt.get(p.lang)==p.url,name+": nonreciprocal hreflang "+str(url))
     sm=ET.parse(ROOT/"sitemap.xml")
-    locs=[x.text for x in sm.findall(".//{*}loc")]
+    locs=[x.text for x in sm.findall("{*}url/{*}loc")]
     check(len(locs)==len(set(locs)),"duplicate sitemap locations")
     for p in pages.values():check(p.url in locs,"missing sitemap "+p.url)
     g=load("graph/knowledge.json")["@graph"];ids={n["@id"] for n in g}

@@ -51,8 +51,8 @@
     "scope": "Selected bibliography, not the full Scopus export or a complete author bibliography."
   },
   "bookRecord": {
-    "knownTitlesAcrossPublicRecords": 7,
-    "scope": "Seven historical indexed book titles; see the books page for additional titles and editions. Unresolved publisher and edition dates are marked."
+    "knownTitlesAcrossPublicRecords": 12,
+    "scope": "Twelve distinct catalogue titles, including the Arabic book and jointly authored Vertical Wind; historical editions retained."
   },
   "researchImpact": {
     "googleScholar": {

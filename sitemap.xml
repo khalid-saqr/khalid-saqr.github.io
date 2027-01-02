@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://khalid-saqr.github.io/</loc>
     <lastmod>2027-01-02</lastmod>
@@ -830,34 +830,66 @@
   </url>
   <url>
     <loc>https://khalid-saqr.github.io/works/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://khalid-saqr.github.io/works/adjoint-thinking/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/adjoint-thinking-khalid-saqr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://khalid-saqr.github.io/works/allmind-society/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/allmind-society-khalid-saqr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://khalid-saqr.github.io/works/innovation-fast-forward/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/innovation-fast-forward-khalid-saqr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://khalid-saqr.github.io/works/kinetic-markets/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/kinetic-markets-khalid-saqr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://khalid-saqr.github.io/works/knowledge-sentinels/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/knowledge-sentinels-khalid-saqr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://khalid-saqr.github.io/works/self-debug-your-mind/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/self-debug-your-mind-khalid-saqr.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://khalid-saqr.github.io/works/turbulent-vortex-flames/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/turbulent-vortex-flames-khalid-saqr.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://khalid-saqr.github.io/works/trusted-lies/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/trusted-lies-khalid-saqr.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://khalid-saqr.github.io/works/universal-fluid-mechanics/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/universal-fluid-mechanics-khalid-saqr.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://khalid-saqr.github.io/works/vertical-wind/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/vertical-wind-khalid-saqr.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://khalid-saqr.github.io/works/aerodynamics/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/aerodynamics-khalid-saqr.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://khalid-saqr.github.io/works/al-alat-al-mutakallima/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://khalid-saqr.github.io/assets/images/books/al-alat-al-mutakallima-khalid-saqr.webp</image:loc></image:image>
   </url>
 </urlset>

@@ -5,11 +5,24 @@
   <link rel="self" href="https://khalid-saqr.github.io/feed.xml" />
   <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" href="https://khalid-saqr.github.io/" />
-  <updated>2027-01-01T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <author>
     <name>Khalid Saqr research website</name>
     <uri>https://khalid-saqr.github.io/</uri>
   </author>
+  <entry><title>Books by Khalid Saqr — twelve illustrated bibliographic records</title><id>https://khalid-saqr.github.io/works/</id><updated>2027-01-02T00:00:00Z</updated><summary>English and Arabic book catalogue with original cover images and edition listings.</summary><link href="https://khalid-saqr.github.io/works/" /></entry>
+  <entry><title>Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital</title><id>https://khalid-saqr.github.io/works/innovation-fast-forward/</id><updated>2027-01-02T00:00:00Z</updated><summary>Innovation and knowledge capital.</summary><link href="https://khalid-saqr.github.io/works/innovation-fast-forward/" /></entry>
+  <entry><title>Knowledge Sentinels: Intellectual Property Guide for Academics</title><id>https://khalid-saqr.github.io/works/knowledge-sentinels/</id><updated>2027-01-02T00:00:00Z</updated><summary>Intellectual property for academics.</summary><link href="https://khalid-saqr.github.io/works/knowledge-sentinels/" /></entry>
+  <entry><title>Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames</title><id>https://khalid-saqr.github.io/works/turbulent-vortex-flames/</id><updated>2027-01-02T00:00:00Z</updated><summary>Aerodynamics and thermochemistry of turbulent confined vortex flames.</summary><link href="https://khalid-saqr.github.io/works/turbulent-vortex-flames/" /></entry>
+  <entry><title>Self-debug Your Mind: It Takes Courage and AI</title><id>https://khalid-saqr.github.io/works/self-debug-your-mind/</id><updated>2027-01-02T00:00:00Z</updated><summary>Critical thinking and AI-assisted reasoning.</summary><link href="https://khalid-saqr.github.io/works/self-debug-your-mind/" /></entry>
+  <entry><title>AllMind Society</title><id>https://khalid-saqr.github.io/works/allmind-society/</id><updated>2027-01-02T00:00:00Z</updated><summary>Collective intelligence and society.</summary><link href="https://khalid-saqr.github.io/works/allmind-society/" /></entry>
+  <entry><title>Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread</title><id>https://khalid-saqr.github.io/works/kinetic-markets/</id><updated>2027-01-02T00:00:00Z</updated><summary>Financial mechanics of liquidity, volatility and risk.</summary><link href="https://khalid-saqr.github.io/works/kinetic-markets/" /></entry>
+  <entry><title>Adjoint Thinking: How to Think with Machines Without Losing Your Mind</title><id>https://khalid-saqr.github.io/works/adjoint-thinking/</id><updated>2027-01-02T00:00:00Z</updated><summary>Human judgement and AI-assisted thinking.</summary><link href="https://khalid-saqr.github.io/works/adjoint-thinking/" /></entry>
+  <entry><title>Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions</title><id>https://khalid-saqr.github.io/works/trusted-lies/</id><updated>2027-01-02T00:00:00Z</updated><summary>Engineering simulation, model risk and decision-making.</summary><link href="https://khalid-saqr.github.io/works/trusted-lies/" /></entry>
+  <entry><title>Universal Fluid Mechanics</title><id>https://khalid-saqr.github.io/works/universal-fluid-mechanics/</id><updated>2027-01-02T00:00:00Z</updated><summary>Fluid mechanics and mathematical modelling.</summary><link href="https://khalid-saqr.github.io/works/universal-fluid-mechanics/" /></entry>
+  <entry><title>Vertical Wind: Technology, R&amp;D, and Market of Vertical Axis Wind Turbines</title><id>https://khalid-saqr.github.io/works/vertical-wind/</id><updated>2027-01-02T00:00:00Z</updated><summary>Vertical-axis wind turbine technology, research and markets.</summary><link href="https://khalid-saqr.github.io/works/vertical-wind/" /></entry>
+  <entry><title>Aerodynamics: A Practical Introduction</title><id>https://khalid-saqr.github.io/works/aerodynamics/</id><updated>2027-01-02T00:00:00Z</updated><summary>Practical aerodynamics, solved problems and AI-assisted projects.</summary><link href="https://khalid-saqr.github.io/works/aerodynamics/" /></entry>
+  <entry><title>الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟</title><id>https://khalid-saqr.github.io/works/al-alat-al-mutakallima/</id><updated>2027-01-02T00:00:00Z</updated><summary>كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟</summary><link href="https://khalid-saqr.github.io/works/al-alat-al-mutakallima/" /></entry>
   <entry>
     <title>On non-Kolmogorov turbulence in blood flow and its possible role in mechanobiological stimulation | Khalid Saqr</title>
     <id>https://khalid-saqr.github.io/research/papers/85135267892/</id>
@@ -199,95 +212,17 @@
     <summary>Exergy analysis of Garri “2” 180 MW combined cycle power plant. Renewable and Sustainable Energy Reviews, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
     <link href="https://khalid-saqr.github.io/research/papers/85019608741/" />
   </entry>
-  <entry>
-    <title>Numerical simulation of the flow around a subsea pipeline with different protection methods | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85017518630/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>Numerical simulation of the flow around a subsea pipeline with different protection methods. Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85017518630/" />
-  </entry>
-  <entry>
-    <title>Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/85015370407/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>Passive flow control for aerodynamic performance enhancement of airfoil with its application in Wells turbine – Under oscillating flow condition. Ocean Engineering, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/85015370407/" />
-  </entry>
-  <entry>
-    <title>Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/84991204781/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>Revisiting the lid-driven cavity flow problem: Review and new steady state benchmarking results using GPU accelerated code. Alexandria Engineering Journal, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/84991204781/" />
-  </entry>
-  <entry>
-    <title>Wells turbine for wave energy conversion: a review | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/84978901288/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>Wells turbine for wave energy conversion: a review. International Journal of Energy Research, 2017. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/84978901288/" />
-  </entry>
-  <entry>
-    <title>Optimum operational performance of a new stand-alone agricultural greenhouse with integrated-TPV solar panels | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/84978264424/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>Optimum operational performance of a new stand-alone agricultural greenhouse with integrated-TPV solar panels. Solar Energy, 2016. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/84978264424/" />
-  </entry>
-  <entry>
-    <title>On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/84977139296/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>On the role of surface roughness in the aerodynamic performance and energy conversion of horizontal wind turbine blades: a review. International Journal of Energy Research, 2016. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/84977139296/" />
-  </entry>
-  <entry>
-    <title>CFD modelling of entropy generation in turbulent pipe flow: Effects of temperature difference and swirl intensity | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/84960921677/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>CFD modelling of entropy generation in turbulent pipe flow: Effects of temperature difference and swirl intensity. Applied Thermal Engineering, 2016. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/84960921677/" />
-  </entry>
-  <entry>
-    <title>Performance analysis of wells turbine blades using the entropy generation minimization method | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/84942756725/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>Performance analysis of wells turbine blades using the entropy generation minimization method. Renewable Energy, 2016. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/84942756725/" />
-  </entry>
-  <entry>
-    <title>On rans modeling of unconfined swirl flow | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/84930750675/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>On rans modeling of unconfined swirl flow. CFD Letters, 2014. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/84930750675/" />
-  </entry>
-  <entry>
-    <title>Experimental investigation of erosion-corrosion phenomena in a steel fitting due to plain and slurry seawater flow | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/84921469929/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>Experimental investigation of erosion-corrosion phenomena in a steel fitting due to plain and slurry seawater flow. International Journal of Mechanical and Materials Engineering, 2014. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/84921469929/" />
-  </entry>
-  <entry>
-    <title>A review on the flow structure and pollutant dispersion in urban street canyons for urban planning strategies | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/84905975862/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>This review concerns the interaction between urban street-canyon geometry, flow structure and pollutant dispersion. The topic links fluid mechanics with air quality and urban planning.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/84905975862/" />
-  </entry>
-  <entry>
-    <title>Entropy generation due to viscous dissipation around a wells turbine blade: A preliminary numerical study | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/84905693180/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>Entropy generation due to viscous dissipation around a wells turbine blade: A preliminary numerical study. Energy Procedia, 2014. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/84905693180/" />
-  </entry>
-  <entry>
-    <title>Numerical simulations of the effect of an isotropic heat field on the entropy generation due to natural convection in a square cavity | Khalid Saqr</title>
-    <id>https://khalid-saqr.github.io/research/papers/84903123887/</id>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <summary>Numerical simulations of the effect of an isotropic heat field on the entropy generation due to natural convection in a square cavity. Energy Conversion and Management, 2014. Publication details, research subjects and related work by Khalid Saqr and collaborators.</summary>
-    <link href="https://khalid-saqr.github.io/research/papers/84903123887/" />
-  </entry>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 </feed>

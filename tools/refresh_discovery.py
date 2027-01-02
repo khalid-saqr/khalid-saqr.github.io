@@ -5,6 +5,7 @@ The feed announces newly published or updated pages, not the original dates
 of the research papers described on those pages.
 """
 import subprocess
+import json
 from datetime import datetime,timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -14,6 +15,7 @@ ROOT=Path(__file__).resolve().parents[1]
 BASE="https://khalid-saqr.github.io/"
 SM="http://www.sitemaps.org/schemas/sitemap/0.9"
 ATOM="http://www.w3.org/2005/Atom"
+IMAGE="http://www.google.com/schemas/sitemap-image/1.1"
 
 class Metadata(HTMLParser):
     def __init__(self):
@@ -35,6 +37,7 @@ def date_for(path):
 
 def main():
     sitemap=ROOT/"sitemap.xml";feed=ROOT/"feed.xml"
+    covers={b["canonicalUrl"]:b["cover"] for b in json.loads((ROOT/"data/books.json").read_text(encoding="utf-8")) if b.get("cover")}
     old={x.findtext(f"{{{SM}}}loc"):x.findtext(f"{{{SM}}}lastmod") or "" for x in ET.parse(sitemap).getroot()}
     pages={};changed=[]
     for path in sorted(ROOT.rglob("index.html")):
@@ -48,11 +51,15 @@ def main():
         if stamp>old.get(url,""):changed.append(url)
     if set(old)!=set(pages) or changed:
         ET.register_namespace("",SM)
+        ET.register_namespace("image",IMAGE)
         root=ET.Element(f"{{{SM}}}urlset")
         for url,(stamp,_) in sorted(pages.items()):
             node=ET.SubElement(root,f"{{{SM}}}url")
             ET.SubElement(node,f"{{{SM}}}loc").text=url
             ET.SubElement(node,f"{{{SM}}}lastmod").text=stamp
+            if url in covers:
+                im=ET.SubElement(node,f"{{{IMAGE}}}image")
+                ET.SubElement(im,f"{{{IMAGE}}}loc").text=covers[url]
         ET.indent(root,space="  ")
         ET.ElementTree(root).write(sitemap,encoding="utf-8",xml_declaration=True)
     if changed:

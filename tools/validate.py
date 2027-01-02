@@ -181,7 +181,7 @@ def main():
         check((ROOT / r["path"]).is_file(), f"Missing resource: {r['path']}")
         local_exists(r["url"], r["label"])
     sitemap = ET.fromstring(read("sitemap.xml"))
-    for loc in sitemap.findall(".//{*}loc"):
+    for loc in sitemap.findall("{*}url/{*}loc"):
         local_exists(loc.text, "sitemap")
     check(read("llms.txt") == read("content/llms.md"), "LLM guide mirror differs")
     # Cross-site identity contract (offline).

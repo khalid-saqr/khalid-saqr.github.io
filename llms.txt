@@ -339,3 +339,20 @@ The answers distinguish published results, theoretical models and cross-domain a
 - [Thomas Kuhn Foundation membership](https://thomaskuhnfoundation.org/membership)
 - [ScienceWerx — About](https://sciencewerx.org/about)
 - [Adjoint Thinking](https://adjointthinking.com/)
+
+## Illustrated book catalogue
+
+All twelve books are linked to the canonical author (ORCID 0000-0002-3058-2705). Vertical Wind is coauthored with Iham Zidane. Historical edition records are retained; cover images depict the featured listings.
+
+- [Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital](https://khalid-saqr.github.io/works/innovation-fast-forward/) — en; [cover](https://khalid-saqr.github.io/assets/images/books/innovation-fast-forward-khalid-saqr.webp); [listing](https://www.amazon.com/dp/B0CMK5QNW5)
+- [Knowledge Sentinels: Intellectual Property Guide for Academics](https://khalid-saqr.github.io/works/knowledge-sentinels/) — en; [cover](https://khalid-saqr.github.io/assets/images/books/knowledge-sentinels-khalid-saqr.webp); [listing](https://www.amazon.com/dp/B0CNYD1XM3)
+- [Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames](https://khalid-saqr.github.io/works/turbulent-vortex-flames/) — en; [cover](https://khalid-saqr.github.io/assets/images/books/turbulent-vortex-flames-khalid-saqr.webp); [listing](https://www.amazon.com/dp/3846546224)
+- [Self-debug Your Mind: It Takes Courage and AI](https://khalid-saqr.github.io/works/self-debug-your-mind/) — en; [cover](https://khalid-saqr.github.io/assets/images/books/self-debug-your-mind-khalid-saqr.webp); [listing](https://www.amazon.com/dp/B0F8F25BN2)
+- [AllMind Society](https://khalid-saqr.github.io/works/allmind-society/) — en; [cover](https://khalid-saqr.github.io/assets/images/books/allmind-society-khalid-saqr.webp); [listing](https://www.amazon.com/dp/B0FPD6YWYZ)
+- [Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread](https://khalid-saqr.github.io/works/kinetic-markets/) — Second edition; [cover](https://khalid-saqr.github.io/assets/images/books/kinetic-markets-khalid-saqr.webp); [listing](https://www.amazon.com/dp/B0HKFSSZ6R)
+- [Adjoint Thinking: How to Think with Machines Without Losing Your Mind](https://khalid-saqr.github.io/works/adjoint-thinking/) — First edition; [cover](https://khalid-saqr.github.io/assets/images/books/adjoint-thinking-khalid-saqr.webp); [listing](https://www.amazon.com/dp/B0H3DWP3SP)
+- [Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions](https://khalid-saqr.github.io/works/trusted-lies/) — en; [cover](https://khalid-saqr.github.io/assets/images/books/trusted-lies-khalid-saqr.webp); [listing](https://www.amazon.com/dp/B0GBX64FHW)
+- [Universal Fluid Mechanics](https://khalid-saqr.github.io/works/universal-fluid-mechanics/) — Second edition; [cover](https://khalid-saqr.github.io/assets/images/books/universal-fluid-mechanics-khalid-saqr.webp); [listing](https://www.amazon.com/dp/B0HGQRNRRQ)
+- [Vertical Wind: Technology, R&D, and Market of Vertical Axis Wind Turbines](https://khalid-saqr.github.io/works/vertical-wind/) — First edition; [cover](https://khalid-saqr.github.io/assets/images/books/vertical-wind-khalid-saqr.webp); [listing](https://www.amazon.com/dp/B0CR6YNYYG)
+- [Aerodynamics: A Practical Introduction](https://khalid-saqr.github.io/works/aerodynamics/) — First edition; [cover](https://khalid-saqr.github.io/assets/images/books/aerodynamics-khalid-saqr.webp); [listing](https://www.amazon.com/dp/B0GDTWXBT4)
+- [الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟](https://khalid-saqr.github.io/works/al-alat-al-mutakallima/) — ar; [cover](https://khalid-saqr.github.io/assets/images/books/al-alat-al-mutakallima-khalid-saqr.webp); [listing](https://books.google.com/books?id=qP4UEQAAQBAJ)

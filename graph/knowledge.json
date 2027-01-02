@@ -153,6 +153,42 @@
           "@type": "WebPage",
           "name": "60 Arabia author archive",
           "url": "https://60arabia.com/ar/authors/dr-khalid-saqr"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/innovation-fast-forward/#book"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/knowledge-sentinels/#book"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/turbulent-vortex-flames/#book"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/self-debug-your-mind/#book"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/allmind-society/#book"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/kinetic-markets/#book"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/adjoint-thinking/#book"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/trusted-lies/#book"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/universal-fluid-mechanics/#book"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/vertical-wind/#book"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/aerodynamics/#book"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/#book"
         }
       ]
     },
@@ -439,6 +475,13 @@
         "@type": "PropertyValue",
         "propertyID": "ASIN",
         "value": "B0CMK5QNW5"
+      },
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/innovation-fast-forward/#book"
+      },
+      "inLanguage": "en",
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/innovation-fast-forward-khalid-saqr.webp#image"
       }
     },
     {
@@ -448,7 +491,10 @@
       "author": {
         "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
-      "datePublished": "2023"
+      "datePublished": "2023",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/knowledge-sentinels/#book"
+      }
     },
     {
       "@type": "Book",
@@ -457,7 +503,10 @@
       "author": {
         "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
-      "datePublished": "2011"
+      "datePublished": "2011",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/turbulent-vortex-flames/#book"
+      }
     },
     {
       "@type": "Book",
@@ -473,6 +522,9 @@
         "@type": "PropertyValue",
         "propertyID": "ASIN",
         "value": "B0F8NH9ZSS"
+      },
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/self-debug-your-mind/#book"
       }
     },
     {
@@ -488,6 +540,13 @@
         "@type": "PropertyValue",
         "propertyID": "ASIN",
         "value": "B0FPD6YWYZ"
+      },
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/allmind-society/#book"
+      },
+      "inLanguage": "en",
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/allmind-society-khalid-saqr.webp#image"
       }
     },
     {
@@ -497,13 +556,15 @@
       "author": {
         "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
-      "datePublished": "2025",
       "url": "https://www.amazon.com/dp/B0GCVNS4QR",
       "isbn": "9798241480088",
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "ASIN",
         "value": "B0GCVNS4QR"
+      },
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/kinetic-markets/#book"
       }
     },
     {
@@ -514,7 +575,7 @@
         "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
       "datePublished": "2026",
-      "url": "https://adjointthinking.com/book/",
+      "url": "https://www.amazon.com/dp/B0H3DWP3SP",
       "isbn": "9798199140843",
       "identifier": {
         "@type": "PropertyValue",
@@ -533,7 +594,15 @@
       },
       "subjectOf": {
         "@id": "https://adjointthinking.com/book/#webpage"
-      }
+      },
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/adjoint-thinking/#book"
+      },
+      "inLanguage": "en",
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/adjoint-thinking-khalid-saqr.webp#image"
+      },
+      "bookEdition": "First edition"
     },
     {
       "@type": "Article",
@@ -7176,12 +7245,15 @@
         "@id": "https://khalid-saqr.github.io/#khalid-saqr"
       },
       "exampleOfWork": {
-        "@id": "https://www.amazon.com/dp/B0GCVNS4QR"
+        "@id": "https://khalid-saqr.github.io/works/kinetic-markets/#book"
       },
       "identifier": {
         "@type": "PropertyValue",
         "propertyID": "ASIN",
         "value": "B0HKGJBHQ7"
+      },
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/kinetic-markets-khalid-saqr.webp#image"
       }
     },
     {
@@ -7680,7 +7752,13 @@
       "@type": "Book",
       "@id": "https://books.google.com/books/about/%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D9%84%D9%85%D8%A9.html?id=qP4UEQAAQBAJ",
       "name": "الآلات المتكلمة",
-      "url": "https://books.google.com/books/about/%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D9%84%D9%85%D8%A9.html?id=qP4UEQAAQBAJ"
+      "url": "https://books.google.com/books/about/%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D9%84%D9%85%D8%A9.html?id=qP4UEQAAQBAJ",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/#book"
+      },
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      }
     },
     {
       "@type": "CreativeWork",
@@ -7801,6 +7879,658 @@
         "name": "ScienceWerx",
         "url": "https://sciencewerx.org/"
       }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/innovation-fast-forward/#book",
+      "name": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
+      "url": "https://khalid-saqr.github.io/works/innovation-fast-forward/",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "description": "Innovation and knowledge capital.",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/innovation-fast-forward-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/innovation-fast-forward-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital — Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/innovation-fast-forward/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/innovation-fast-forward/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-knowledge-capital-and-innovation"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://www.amazon.com/dp/B0CMK5QNW5"
+        }
+      ],
+      "contributor": {
+        "@type": "Person",
+        "name": "Ayman S. Ashour",
+        "description": "Foreword contributor"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0CNYD1XM3",
+      "name": "Knowledge Sentinels: Intellectual Property Guide for Academics",
+      "url": "https://www.amazon.com/dp/B0CNYD1XM3",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/knowledge-sentinels/#book"
+      },
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/knowledge-sentinels-khalid-saqr.webp#image"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0CNYD1XM3"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/knowledge-sentinels/#book",
+      "name": "Knowledge Sentinels: Intellectual Property Guide for Academics",
+      "url": "https://khalid-saqr.github.io/works/knowledge-sentinels/",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "description": "Intellectual property for academics.",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/knowledge-sentinels-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/knowledge-sentinels-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "Knowledge Sentinels: Intellectual Property Guide for Academics — Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/knowledge-sentinels/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/knowledge-sentinels/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-knowledge-capital-and-innovation"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://www.amazon.com/dp/B0CNYD1XM3"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/#knowledge-sentinels-intellectual-property-guide-for-academics"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/3846546224",
+      "name": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
+      "url": "https://www.amazon.com/dp/3846546224",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/turbulent-vortex-flames/#book"
+      },
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/turbulent-vortex-flames-khalid-saqr.webp#image"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "3846546224"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/turbulent-vortex-flames/#book",
+      "name": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
+      "url": "https://khalid-saqr.github.io/works/turbulent-vortex-flames/",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "description": "Aerodynamics and thermochemistry of turbulent confined vortex flames.",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/turbulent-vortex-flames-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/turbulent-vortex-flames-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames — Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/turbulent-vortex-flames/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/turbulent-vortex-flames/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-vorticity-and-turbulence"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-combustion-and-emissions"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://www.amazon.com/dp/3846546224"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/works/#turbulent-vortex-flames-aerodynamics-and-thermochemistry-of-turbulent-confined-vortex-flames"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0F8F25BN2",
+      "name": "Self-debug Your Mind: It Takes Courage and AI",
+      "url": "https://www.amazon.com/dp/B0F8F25BN2",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/self-debug-your-mind/#book"
+      },
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/self-debug-your-mind-khalid-saqr.webp#image"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0F8F25BN2"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/self-debug-your-mind/#book",
+      "name": "Self-debug Your Mind: It Takes Courage and AI",
+      "url": "https://khalid-saqr.github.io/works/self-debug-your-mind/",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "description": "Critical thinking and AI-assisted reasoning.",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/self-debug-your-mind-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/self-debug-your-mind-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "Self-debug Your Mind: It Takes Courage and AI — Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/self-debug-your-mind/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/self-debug-your-mind/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-human-agency-and-cognition"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://www.amazon.com/dp/B0F8F25BN2"
+        },
+        {
+          "@id": "https://www.amazon.com/dp/B0F8NH9ZSS"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/allmind-society/#book",
+      "name": "AllMind Society",
+      "url": "https://khalid-saqr.github.io/works/allmind-society/",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "description": "Collective intelligence and society.",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/allmind-society-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/allmind-society-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "AllMind Society — Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/allmind-society/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/allmind-society/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-human-agency-and-cognition"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-machine-learning-and-language-models"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://www.amazon.com/dp/B0FPD6YWYZ"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0HKFSSZ6R",
+      "name": "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread",
+      "url": "https://www.amazon.com/dp/B0HKFSSZ6R",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/kinetic-markets/#book"
+      },
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/kinetic-markets-khalid-saqr.webp#image"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0HKFSSZ6R"
+      },
+      "bookEdition": "Second edition"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/kinetic-markets/#book",
+      "name": "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread",
+      "url": "https://khalid-saqr.github.io/works/kinetic-markets/",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "description": "Financial mechanics of liquidity, volatility and risk.",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/kinetic-markets-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/kinetic-markets-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread — Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/kinetic-markets/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/kinetic-markets/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-financial-dynamics"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://www.amazon.com/dp/B0HKFSSZ6R"
+        },
+        {
+          "@id": "https://www.amazon.com/dp/B0GCVNS4QR"
+        },
+        {
+          "@id": "https://www.amazon.com/gp/product/B0HKGJBHQ7"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/adjoint-thinking/#book",
+      "name": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
+      "url": "https://khalid-saqr.github.io/works/adjoint-thinking/",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "description": "Human judgement and AI-assisted thinking.",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/adjoint-thinking-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/adjoint-thinking-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind — Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/adjoint-thinking/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/adjoint-thinking/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-human-agency-and-cognition"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-machine-learning-and-language-models"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://www.amazon.com/dp/B0H3DWP3SP"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0GBX64FHW",
+      "name": "Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions",
+      "url": "https://www.amazon.com/dp/B0GBX64FHW",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/trusted-lies/#book"
+      },
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/trusted-lies-khalid-saqr.webp#image"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0GBX64FHW"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/trusted-lies/#book",
+      "name": "Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions",
+      "url": "https://khalid-saqr.github.io/works/trusted-lies/",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "description": "Engineering simulation, model risk and decision-making.",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/trusted-lies-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/trusted-lies-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions — Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/trusted-lies/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/trusted-lies/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-verification-and-validation"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-computational-modelling"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://www.amazon.com/dp/B0GBX64FHW"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0HGQRNRRQ",
+      "name": "Universal Fluid Mechanics",
+      "url": "https://www.amazon.com/dp/B0HGQRNRRQ",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/universal-fluid-mechanics/#book"
+      },
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/universal-fluid-mechanics-khalid-saqr.webp#image"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0HGQRNRRQ"
+      },
+      "bookEdition": "Second edition"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/universal-fluid-mechanics/#book",
+      "name": "Universal Fluid Mechanics",
+      "url": "https://khalid-saqr.github.io/works/universal-fluid-mechanics/",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "description": "Fluid mechanics and mathematical modelling.",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/universal-fluid-mechanics-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/universal-fluid-mechanics-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "Universal Fluid Mechanics — Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/universal-fluid-mechanics/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/universal-fluid-mechanics/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-fluid-mechanics"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-computational-modelling"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://www.amazon.com/dp/B0HGQRNRRQ"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0CR6YNYYG",
+      "name": "Vertical Wind: Technology, R&D, and Market of Vertical Axis Wind Turbines",
+      "url": "https://www.amazon.com/dp/B0CR6YNYYG",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Iham Zidane"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+        }
+      ],
+      "inLanguage": "en",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/vertical-wind/#book"
+      },
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/vertical-wind-khalid-saqr.webp#image"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0CR6YNYYG"
+      },
+      "bookEdition": "First edition"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/vertical-wind/#book",
+      "name": "Vertical Wind: Technology, R&D, and Market of Vertical Axis Wind Turbines",
+      "url": "https://khalid-saqr.github.io/works/vertical-wind/",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Iham Zidane"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+        }
+      ],
+      "inLanguage": "en",
+      "description": "Vertical-axis wind turbine technology, research and markets.",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/vertical-wind-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/vertical-wind-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "Vertical Wind: Technology, R&D, and Market of Vertical Axis Wind Turbines — Iham Zidane and Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/vertical-wind/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/vertical-wind/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-wind-and-wave-engineering"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://www.amazon.com/dp/B0CR6YNYYG"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://www.amazon.com/dp/B0GDTWXBT4",
+      "name": "Aerodynamics: A Practical Introduction",
+      "url": "https://www.amazon.com/dp/B0GDTWXBT4",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/aerodynamics/#book"
+      },
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/aerodynamics-khalid-saqr.webp#image"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ASIN",
+        "value": "B0GDTWXBT4"
+      },
+      "bookEdition": "First edition"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/aerodynamics/#book",
+      "name": "Aerodynamics: A Practical Introduction",
+      "url": "https://khalid-saqr.github.io/works/aerodynamics/",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "en",
+      "description": "Practical aerodynamics, solved problems and AI-assisted projects.",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/aerodynamics-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/aerodynamics-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "Aerodynamics: A Practical Introduction — Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/aerodynamics/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/aerodynamics/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-fluid-mechanics"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-computational-modelling"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://www.amazon.com/dp/B0GDTWXBT4"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://books.google.com/books?id=qP4UEQAAQBAJ",
+      "name": "الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟",
+      "url": "https://books.google.com/books?id=qP4UEQAAQBAJ",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "ar",
+      "exampleOfWork": {
+        "@id": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/#book"
+      },
+      "image": {
+        "@id": "https://khalid-saqr.github.io/assets/images/books/al-alat-al-mutakallima-khalid-saqr.webp#image"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/#book",
+      "name": "الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟",
+      "url": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/",
+      "author": {
+        "@id": "https://khalid-saqr.github.io/#khalid-saqr"
+      },
+      "inLanguage": "ar",
+      "description": "كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://khalid-saqr.github.io/assets/images/books/al-alat-al-mutakallima-khalid-saqr.webp#image",
+        "contentUrl": "https://khalid-saqr.github.io/assets/images/books/al-alat-al-mutakallima-khalid-saqr.webp",
+        "encodingFormat": "image/webp",
+        "caption": "الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟ — Khalid Saqr",
+        "about": {
+          "@id": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/#book"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/#page"
+      },
+      "about": [
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-machine-learning-and-language-models"
+        },
+        {
+          "@id": "https://khalid-saqr.github.io/explore/#topic-human-agency-and-cognition"
+        }
+      ],
+      "workExample": [
+        {
+          "@id": "https://books.google.com/books?id=qP4UEQAAQBAJ"
+        },
+        {
+          "@id": "https://books.google.com/books/about/%D8%A7%D9%84%D8%A2%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D9%84%D9%85%D8%A9.html?id=qP4UEQAAQBAJ"
+        }
+      ]
     }
   ]
 }
