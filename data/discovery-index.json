@@ -789,7 +789,7 @@
       "kind": "Book",
       "lang": "en",
       "topics": [
-        "knowledge-economics"
+        "knowledge-capital-and-innovation"
       ],
       "aliases": [
         "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
@@ -800,8 +800,10 @@
         "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital publication",
         "Innovation Fast Forward",
         "9798853630239",
-        "B0CMK5QNW5"
-      ]
+        "B0CMK5QNW5",
+        "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital خالد صقر"
+      ],
+      "description": "Innovation and knowledge capital."
     },
     {
       "title": "Knowledge Sentinels: Intellectual Property Guide for Academics",
@@ -809,7 +811,7 @@
       "kind": "Book",
       "lang": "en",
       "topics": [
-        "knowledge-economics"
+        "knowledge-capital-and-innovation"
       ],
       "aliases": [
         "Knowledge Sentinels: Intellectual Property Guide for Academics",
@@ -819,8 +821,11 @@
         "Knowledge Sentinels: Intellectual Property Guide for Academics ISBN",
         "Knowledge Sentinels: Intellectual Property Guide for Academics publication",
         "Knowledge Sentinels",
-        "9798854297295"
-      ]
+        "9798854297295",
+        "Knowledge Sentinels: Intellectual Property Guide for Academics خالد صقر",
+        "B0CNYD1XM3"
+      ],
+      "description": "Intellectual property for academics."
     },
     {
       "title": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
@@ -828,8 +833,8 @@
       "kind": "Book",
       "lang": "en",
       "topics": [
-        "turbulence",
-        "energy-engineering"
+        "vorticity-and-turbulence",
+        "combustion-and-emissions"
       ],
       "aliases": [
         "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
@@ -838,8 +843,11 @@
         "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames author",
         "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames ISBN",
         "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames publication",
-        "Turbulent Vortex Flames"
-      ]
+        "Turbulent Vortex Flames",
+        "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames خالد صقر",
+        "3846546224"
+      ],
+      "description": "Aerodynamics and thermochemistry of turbulent confined vortex flames."
     },
     {
       "title": "Self-debug Your Mind: It Takes Courage and AI",
@@ -847,7 +855,7 @@
       "kind": "Book",
       "lang": "en",
       "topics": [
-        "artificial-intelligence"
+        "human-agency-and-cognition"
       ],
       "aliases": [
         "Self-debug Your Mind: It Takes Courage and AI",
@@ -858,8 +866,11 @@
         "Self-debug Your Mind: It Takes Courage and AI publication",
         "Self-debug Your Mind",
         "9798283802404",
-        "B0F8NH9ZSS"
-      ]
+        "B0F8NH9ZSS",
+        "Self-debug Your Mind: It Takes Courage and AI خالد صقر",
+        "B0F8F25BN2"
+      ],
+      "description": "Critical thinking and AI-assisted reasoning."
     },
     {
       "title": "AllMind Society",
@@ -867,8 +878,8 @@
       "kind": "Book",
       "lang": "en",
       "topics": [
-        "artificial-intelligence",
-        "knowledge-economics"
+        "human-agency-and-cognition",
+        "machine-learning-and-language-models"
       ],
       "aliases": [
         "AllMind Society",
@@ -877,16 +888,18 @@
         "AllMind Society author",
         "AllMind Society ISBN",
         "AllMind Society publication",
-        "B0FPD6YWYZ"
-      ]
+        "B0FPD6YWYZ",
+        "AllMind Society خالد صقر"
+      ],
+      "description": "Collective intelligence and society."
     },
     {
-      "title": "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk",
+      "title": "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread",
       "url": "https://khalid-saqr.github.io/works/kinetic-markets/",
       "kind": "Book",
       "lang": "en",
       "topics": [
-        "financial-mechanics"
+        "financial-dynamics"
       ],
       "aliases": [
         "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk",
@@ -897,8 +910,13 @@
         "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk publication",
         "Kinetic Markets",
         "9798241480088",
-        "B0GCVNS4QR"
-      ]
+        "B0GCVNS4QR",
+        "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread",
+        "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread Khalid Saqr",
+        "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread خالد صقر",
+        "B0HKFSSZ6R"
+      ],
+      "description": "Financial mechanics of liquidity, volatility and risk."
     },
     {
       "title": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
@@ -906,8 +924,8 @@
       "kind": "Book",
       "lang": "en",
       "topics": [
-        "artificial-intelligence",
-        "computational-science"
+        "human-agency-and-cognition",
+        "machine-learning-and-language-models"
       ],
       "aliases": [
         "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
@@ -918,8 +936,10 @@
         "Adjoint Thinking: How to Think with Machines Without Losing Your Mind publication",
         "Adjoint Thinking",
         "9798199140843",
-        "B0H3DWP3SP"
-      ]
+        "B0H3DWP3SP",
+        "Adjoint Thinking: How to Think with Machines Without Losing Your Mind خالد صقر"
+      ],
+      "description": "Human judgement and AI-assisted thinking."
     },
     {
       "title": "Peak versus mean Reynolds number in pulsatile flow",
@@ -1678,6 +1698,84 @@
         "Sensible and latent heat storage",
         "Sensible and latent heat storage formula",
         "calculate sensible and latent heat storage"
+      ]
+    },
+    {
+      "title": "Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions",
+      "url": "https://khalid-saqr.github.io/works/trusted-lies/",
+      "kind": "Book",
+      "lang": "en",
+      "topics": [
+        "verification-and-validation",
+        "computational-modelling"
+      ],
+      "aliases": [
+        "Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions",
+        "Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions Khalid Saqr",
+        "Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions خالد صقر",
+        "B0GBX64FHW"
+      ]
+    },
+    {
+      "title": "Universal Fluid Mechanics",
+      "url": "https://khalid-saqr.github.io/works/universal-fluid-mechanics/",
+      "kind": "Book",
+      "lang": "en",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling"
+      ],
+      "aliases": [
+        "Universal Fluid Mechanics",
+        "Universal Fluid Mechanics Khalid Saqr",
+        "Universal Fluid Mechanics خالد صقر",
+        "B0HGQRNRRQ"
+      ]
+    },
+    {
+      "title": "Vertical Wind: Technology, R&D, and Market of Vertical Axis Wind Turbines",
+      "url": "https://khalid-saqr.github.io/works/vertical-wind/",
+      "kind": "Book",
+      "lang": "en",
+      "topics": [
+        "wind-and-wave-engineering"
+      ],
+      "aliases": [
+        "Vertical Wind: Technology, R&D, and Market of Vertical Axis Wind Turbines",
+        "Vertical Wind: Technology, R&D, and Market of Vertical Axis Wind Turbines Khalid Saqr",
+        "Vertical Wind: Technology, R&D, and Market of Vertical Axis Wind Turbines خالد صقر",
+        "B0CR6YNYYG"
+      ]
+    },
+    {
+      "title": "Aerodynamics: A Practical Introduction",
+      "url": "https://khalid-saqr.github.io/works/aerodynamics/",
+      "kind": "Book",
+      "lang": "en",
+      "topics": [
+        "fluid-mechanics",
+        "computational-modelling"
+      ],
+      "aliases": [
+        "Aerodynamics: A Practical Introduction",
+        "Aerodynamics: A Practical Introduction Khalid Saqr",
+        "Aerodynamics: A Practical Introduction خالد صقر",
+        "B0GDTWXBT4"
+      ]
+    },
+    {
+      "title": "الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟",
+      "url": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/",
+      "kind": "Book",
+      "lang": "ar",
+      "topics": [
+        "machine-learning-and-language-models",
+        "human-agency-and-cognition"
+      ],
+      "aliases": [
+        "الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟",
+        "الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟ Khalid Saqr",
+        "الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟ خالد صقر"
       ]
     }
   ]

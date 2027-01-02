@@ -240,6 +240,78 @@
       "label": "ScienceWerx — About",
       "url": "https://sciencewerx.org/about",
       "type": "website"
+    },
+    {
+      "id": "book-innovation-fast-forward",
+      "label": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/innovation-fast-forward/"
+    },
+    {
+      "id": "book-knowledge-sentinels",
+      "label": "Knowledge Sentinels: Intellectual Property Guide for Academics",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/knowledge-sentinels/"
+    },
+    {
+      "id": "book-turbulent-vortex-flames",
+      "label": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/turbulent-vortex-flames/"
+    },
+    {
+      "id": "book-self-debug-your-mind",
+      "label": "Self-debug Your Mind: It Takes Courage and AI",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/self-debug-your-mind/"
+    },
+    {
+      "id": "book-allmind-society",
+      "label": "AllMind Society",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/allmind-society/"
+    },
+    {
+      "id": "book-kinetic-markets",
+      "label": "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/kinetic-markets/"
+    },
+    {
+      "id": "book-adjoint-thinking",
+      "label": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/adjoint-thinking/"
+    },
+    {
+      "id": "book-trusted-lies",
+      "label": "Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/trusted-lies/"
+    },
+    {
+      "id": "book-universal-fluid-mechanics",
+      "label": "Universal Fluid Mechanics",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/universal-fluid-mechanics/"
+    },
+    {
+      "id": "book-vertical-wind",
+      "label": "Vertical Wind: Technology, R&D, and Market of Vertical Axis Wind Turbines",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/vertical-wind/"
+    },
+    {
+      "id": "book-aerodynamics",
+      "label": "Aerodynamics: A Practical Introduction",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/aerodynamics/"
+    },
+    {
+      "id": "book-al-alat-al-mutakallima",
+      "label": "الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟",
+      "type": "book",
+      "url": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/"
     }
   ],
   "edges": [
@@ -459,6 +531,66 @@
       "source": "sciencewerx",
       "target": "sciencewerx-about",
       "relationship": "related_page"
+    },
+    {
+      "source": "author",
+      "target": "book-innovation-fast-forward",
+      "relationship": "authored"
+    },
+    {
+      "source": "author",
+      "target": "book-knowledge-sentinels",
+      "relationship": "authored"
+    },
+    {
+      "source": "author",
+      "target": "book-turbulent-vortex-flames",
+      "relationship": "authored"
+    },
+    {
+      "source": "author",
+      "target": "book-self-debug-your-mind",
+      "relationship": "authored"
+    },
+    {
+      "source": "author",
+      "target": "book-allmind-society",
+      "relationship": "authored"
+    },
+    {
+      "source": "author",
+      "target": "book-kinetic-markets",
+      "relationship": "authored"
+    },
+    {
+      "source": "author",
+      "target": "book-adjoint-thinking",
+      "relationship": "authored"
+    },
+    {
+      "source": "author",
+      "target": "book-trusted-lies",
+      "relationship": "authored"
+    },
+    {
+      "source": "author",
+      "target": "book-universal-fluid-mechanics",
+      "relationship": "authored"
+    },
+    {
+      "source": "author",
+      "target": "book-vertical-wind",
+      "relationship": "authored"
+    },
+    {
+      "source": "author",
+      "target": "book-aerodynamics",
+      "relationship": "authored"
+    },
+    {
+      "source": "author",
+      "target": "book-al-alat-al-mutakallima",
+      "relationship": "authored"
     }
   ],
   "lastUpdated": "2027-01-02"

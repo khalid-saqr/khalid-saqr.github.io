@@ -19,7 +19,17 @@
     "publisher_variants": [
       "KNOWDYN Laboratory",
       "Independently published"
-    ]
+    ],
+    "canonicalUrl": "https://khalid-saqr.github.io/works/innovation-fast-forward/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/innovation-fast-forward-khalid-saqr.webp",
+    "language": "en",
+    "currentListing": "https://www.amazon.com/dp/B0CMK5QNW5",
+    "currentAsin": "B0CMK5QNW5",
+    "currentTitle": "Innovation Fast Forward: Mining Human Ingenuity for Knowledge Capital",
+    "topics": [
+      "knowledge-capital-and-innovation"
+    ],
+    "description": "Innovation and knowledge capital."
   },
   {
     "title": "Knowledge Sentinels: Intellectual Property Guide for Academics",
@@ -33,7 +43,17 @@
       "book-knowledge-sentinels-listing"
     ],
     "isbn13": "9798854297295",
-    "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ"
+    "url": "https://books.google.com/books/about/Knowledge_Sentinels.html?id=y8LhEAAAQBAJ",
+    "canonicalUrl": "https://khalid-saqr.github.io/works/knowledge-sentinels/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/knowledge-sentinels-khalid-saqr.webp",
+    "language": "en",
+    "currentListing": "https://www.amazon.com/dp/B0CNYD1XM3",
+    "currentAsin": "B0CNYD1XM3",
+    "currentTitle": "Knowledge Sentinels: Intellectual Property Guide for Academics",
+    "topics": [
+      "knowledge-capital-and-innovation"
+    ],
+    "description": "Intellectual property for academics."
   },
   {
     "title": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
@@ -44,7 +64,18 @@
       "profile-amazon_author_store",
       "profile-amazon_author_us_legacy",
       "profile-amazon_author_japan"
-    ]
+    ],
+    "canonicalUrl": "https://khalid-saqr.github.io/works/turbulent-vortex-flames/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/turbulent-vortex-flames-khalid-saqr.webp",
+    "language": "en",
+    "currentListing": "https://www.amazon.com/dp/3846546224",
+    "currentAsin": "3846546224",
+    "currentTitle": "Turbulent Vortex Flames: Aerodynamics and Thermochemistry of Turbulent Confined Vortex Flames",
+    "topics": [
+      "vorticity-and-turbulence",
+      "combustion-and-emissions"
+    ],
+    "description": "Aerodynamics and thermochemistry of turbulent confined vortex flames."
   },
   {
     "title": "Self-debug Your Mind: It Takes Courage and AI",
@@ -57,7 +88,17 @@
     "bibliography_reference": 84,
     "url": "https://www.amazon.com/dp/B0F8NH9ZSS",
     "asin": "B0F8NH9ZSS",
-    "isbn13": "9798283802404"
+    "isbn13": "9798283802404",
+    "canonicalUrl": "https://khalid-saqr.github.io/works/self-debug-your-mind/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/self-debug-your-mind-khalid-saqr.webp",
+    "language": "en",
+    "currentListing": "https://www.amazon.com/dp/B0F8F25BN2",
+    "currentAsin": "B0F8F25BN2",
+    "currentTitle": "Self-debug Your Mind: It Takes Courage and AI",
+    "topics": [
+      "human-agency-and-cognition"
+    ],
+    "description": "Critical thinking and AI-assisted reasoning."
   },
   {
     "title": "AllMind Society",
@@ -69,7 +110,18 @@
     ],
     "bibliography_reference": 85,
     "url": "https://www.amazon.com/dp/B0FPD6YWYZ",
-    "asin": "B0FPD6YWYZ"
+    "asin": "B0FPD6YWYZ",
+    "canonicalUrl": "https://khalid-saqr.github.io/works/allmind-society/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/allmind-society-khalid-saqr.webp",
+    "language": "en",
+    "currentListing": "https://www.amazon.com/dp/B0FPD6YWYZ",
+    "currentAsin": "B0FPD6YWYZ",
+    "currentTitle": "AllMind Society",
+    "topics": [
+      "human-agency-and-cognition",
+      "machine-learning-and-language-models"
+    ],
+    "description": "Collective intelligence and society."
   },
   {
     "title": "Kinetic Markets: Financial Mechanics of Liquidity, Volatility, and Risk",
@@ -83,7 +135,18 @@
     "url": "https://www.amazon.com/dp/B0GCVNS4QR",
     "asin": "B0GCVNS4QR",
     "isbn13": "9798241480088",
-    "publicationDateNote": "The bibliographic listing records 2025; the accessible first-edition title page specifies 2026. Edition date not reconciled."
+    "publicationDateNote": "The bibliographic listing records 2025; the accessible first-edition title page specifies 2026. Edition date not reconciled.",
+    "canonicalUrl": "https://khalid-saqr.github.io/works/kinetic-markets/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/kinetic-markets-khalid-saqr.webp",
+    "language": "en",
+    "currentListing": "https://www.amazon.com/dp/B0HKFSSZ6R",
+    "currentAsin": "B0HKFSSZ6R",
+    "currentTitle": "Kinetic Markets: Why Prices Move, Liquidity Vanishes, and Crashes Spread",
+    "topics": [
+      "financial-dynamics"
+    ],
+    "description": "Financial mechanics of liquidity, volatility and risk.",
+    "currentEdition": "Second edition"
   },
   {
     "title": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
@@ -100,6 +163,100 @@
     "official_website": "https://adjointthinking.com/",
     "official_book_page": "https://adjointthinking.com/book/",
     "publisher_note": "KNOWDYN LTD is identified in the supplied 2026 first-edition source. The retailer previously listed Independently published.",
-    "publisher_as_listed_by_retailer": "Independently published"
+    "publisher_as_listed_by_retailer": "Independently published",
+    "canonicalUrl": "https://khalid-saqr.github.io/works/adjoint-thinking/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/adjoint-thinking-khalid-saqr.webp",
+    "language": "en",
+    "currentListing": "https://www.amazon.com/dp/B0H3DWP3SP",
+    "currentAsin": "B0H3DWP3SP",
+    "currentTitle": "Adjoint Thinking: How to Think with Machines Without Losing Your Mind",
+    "topics": [
+      "human-agency-and-cognition",
+      "machine-learning-and-language-models"
+    ],
+    "description": "Human judgement and AI-assisted thinking.",
+    "currentEdition": "First edition"
+  },
+  {
+    "title": "Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions",
+    "author": "Khalid Saqr",
+    "evidence": [],
+    "canonicalUrl": "https://khalid-saqr.github.io/works/trusted-lies/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/trusted-lies-khalid-saqr.webp",
+    "language": "en",
+    "currentListing": "https://www.amazon.com/dp/B0GBX64FHW",
+    "currentAsin": "B0GBX64FHW",
+    "currentTitle": "Trusted Lies: How Engineering Simulations Hide Risk and Compromise Decisions",
+    "topics": [
+      "verification-and-validation",
+      "computational-modelling"
+    ],
+    "description": "Engineering simulation, model risk and decision-making."
+  },
+  {
+    "title": "Universal Fluid Mechanics",
+    "author": "Khalid Saqr",
+    "evidence": [],
+    "canonicalUrl": "https://khalid-saqr.github.io/works/universal-fluid-mechanics/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/universal-fluid-mechanics-khalid-saqr.webp",
+    "language": "en",
+    "currentListing": "https://www.amazon.com/dp/B0HGQRNRRQ",
+    "currentAsin": "B0HGQRNRRQ",
+    "currentTitle": "Universal Fluid Mechanics",
+    "topics": [
+      "fluid-mechanics",
+      "computational-modelling"
+    ],
+    "description": "Fluid mechanics and mathematical modelling.",
+    "currentEdition": "Second edition"
+  },
+  {
+    "title": "Vertical Wind: Technology, R&D, and Market of Vertical Axis Wind Turbines",
+    "author": "Iham Zidane; Khalid Saqr",
+    "evidence": [],
+    "canonicalUrl": "https://khalid-saqr.github.io/works/vertical-wind/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/vertical-wind-khalid-saqr.webp",
+    "language": "en",
+    "currentListing": "https://www.amazon.com/dp/B0CR6YNYYG",
+    "currentAsin": "B0CR6YNYYG",
+    "currentTitle": "Vertical Wind: Technology, R&D, and Market of Vertical Axis Wind Turbines",
+    "topics": [
+      "wind-and-wave-engineering"
+    ],
+    "description": "Vertical-axis wind turbine technology, research and markets.",
+    "currentEdition": "First edition"
+  },
+  {
+    "title": "Aerodynamics: A Practical Introduction",
+    "author": "Khalid Saqr",
+    "evidence": [],
+    "canonicalUrl": "https://khalid-saqr.github.io/works/aerodynamics/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/aerodynamics-khalid-saqr.webp",
+    "language": "en",
+    "currentListing": "https://www.amazon.com/dp/B0GDTWXBT4",
+    "currentAsin": "B0GDTWXBT4",
+    "currentTitle": "Aerodynamics: A Practical Introduction",
+    "topics": [
+      "fluid-mechanics",
+      "computational-modelling"
+    ],
+    "description": "Practical aerodynamics, solved problems and AI-assisted projects.",
+    "currentEdition": "First edition"
+  },
+  {
+    "title": "الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟",
+    "author": "Khalid Saqr",
+    "evidence": [],
+    "canonicalUrl": "https://khalid-saqr.github.io/works/al-alat-al-mutakallima/",
+    "cover": "https://khalid-saqr.github.io/assets/images/books/al-alat-al-mutakallima-khalid-saqr.webp",
+    "language": "ar",
+    "currentListing": "https://books.google.com/books?id=qP4UEQAAQBAJ",
+    "currentAsin": null,
+    "currentTitle": "الآلات المتكلمة: كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟",
+    "topics": [
+      "machine-learning-and-language-models",
+      "human-agency-and-cognition"
+    ],
+    "description": "كيف يصنع الذكاء الاصطناعي مستقبل الحضارة؟"
   }
 ]
