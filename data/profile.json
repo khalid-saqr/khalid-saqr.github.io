@@ -39,8 +39,15 @@
       "https://www.neurosci.med.tohoku.ac.jp/en/2020/",
       "https://doi.org/10.1177/0271678X19854640",
       "https://doi.org/10.1038/s41598-020-60683-2",
-      "https://doi.org/10.1002/jcp.29436"
-    ]
+      "https://doi.org/10.1002/jcp.29436",
+      "https://blogs.mtu.edu/icc/2022/10/khalid-saqr-to-present-icc-distinguished-lecture-on-november-18/",
+      "https://pubmed.ncbi.nlm.nih.gov/31213162/"
+    ],
+    "additionalCorroboration": {
+      "date": "2022-10",
+      "source": "https://blogs.mtu.edu/icc/2022/10/khalid-saqr-to-present-icc-distinguished-lecture-on-november-18/",
+      "description": "Michigan Tech announcement describes Saqr as a visiting associate professor at Tohoku; continuous appointment is not established."
+    }
   },
   "industryRole": {
     "organization": "ZeroCodeLabs OÜ",

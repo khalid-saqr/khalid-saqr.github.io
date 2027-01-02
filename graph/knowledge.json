@@ -83,20 +83,31 @@
           "startDate": "2018-10-11",
           "endDate": "2019-01-31",
           "affiliation": {
-            "@id": "https://khalid-saqr.github.io/collaborations/#institution-tohoku-university"
+            "@type": "CollegeOrUniversity",
+            "@id": "https://khalid-saqr.github.io/collaborations/#institution-tohoku-university",
+            "name": "Tohoku University",
+            "url": "https://www.tohoku.ac.jp/en/"
           },
-          "description": "Appointment dates independently documented in the university roster; the author's CV reports broader visiting academic and research activity during 2017–2022.",
-          "subjectOf": {
-            "@type": "WebPage",
-            "url": "https://www.ifs.tohoku.ac.jp/mito/eng/organization.html"
-          }
+          "description": "Official roster documents 11 October 2018–31 January 2019. Michigan Tech's October 2022 lecture announcement also identifies Saqr as a visiting associate professor at Tohoku; continuity between dates is not established.",
+          "subjectOf": [
+            {
+              "@type": "WebPage",
+              "url": "https://www.ifs.tohoku.ac.jp/mito/eng/organization.html"
+            },
+            {
+              "@type": "WebPage",
+              "url": "https://blogs.mtu.edu/icc/2022/10/khalid-saqr-to-present-icc-distinguished-lecture-on-november-18/"
+            }
+          ]
         },
         {
           "@type": "OrganizationRole",
           "@id": "https://khalid-saqr.github.io/biography/#zerocodelabs-role",
           "roleName": "Chief Tokenomics Officer",
           "affiliation": {
-            "@id": "https://khalid-saqr.github.io/biography/#zerocodelabs"
+            "@type": "Organization",
+            "@id": "https://khalid-saqr.github.io/biography/#zerocodelabs",
+            "name": "ZeroCodeLabs OÜ"
           },
           "description": "Historical role documented by the company's public announcement; led Presence Protocol tokenomics development. Current employment status and appointment dates are not established.",
           "subjectOf": {
@@ -235,9 +246,19 @@
           "@type": "WebPage",
           "name": "ZeroCodeLabs company announcement",
           "url": "https://www.linkedin.com/posts/zerocodelabs_mechanicalengineering-energy-presenceprotocol-activity-7242100120379441153-6OcY"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Michigan Tech distinguished lecture announcement (October 2022)",
+          "url": "https://blogs.mtu.edu/icc/2022/10/khalid-saqr-to-present-icc-distinguished-lecture-on-november-18/"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Intracranial aneurysm CFD review: Tohoku affiliation and coauthors",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31213162/"
         }
       ],
-      "disambiguatingDescription": "Computational scientist and former visiting associate professor at Tohoku University; ORCID 0000-0002-3058-2705."
+      "disambiguatingDescription": "Computational scientist, engineer and author with documented visiting associate professor appointments at Tohoku University; ORCID 0000-0002-3058-2705."
     },
     {
       "@type": "DefinedTerm",

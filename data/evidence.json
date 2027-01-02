@@ -1942,5 +1942,35 @@
       "claim-publication-corpus",
       "claim-doi-corpus"
     ]
+  },
+  {
+    "id": "institution-mtu-2022",
+    "kind": "external_profile",
+    "label": "Michigan Tech distinguished lecture announcement, October 2022",
+    "url": "https://blogs.mtu.edu/icc/2022/10/khalid-saqr-to-present-icc-distinguished-lecture-on-november-18/",
+    "evidence_level": "external-url",
+    "supports_claim_ids": [
+      "claim-tohoku-2022"
+    ]
+  },
+  {
+    "id": "publication-tohoku-aneurysm-review",
+    "kind": "external_profile",
+    "label": "PubMed and full-text record of aneurysm CFD review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31213162/",
+    "evidence_level": "external-url",
+    "supports_claim_ids": [
+      "claim-tohoku-research"
+    ]
+  },
+  {
+    "id": "company-zerocodelabs-announcement",
+    "kind": "external_profile",
+    "label": "ZeroCodeLabs company announcement",
+    "url": "https://www.linkedin.com/posts/zerocodelabs_mechanicalengineering-energy-presenceprotocol-activity-7242100120379441153-6OcY",
+    "evidence_level": "external-url",
+    "supports_claim_ids": [
+      "claim-zerocodelabs-role"
+    ]
   }
 ]

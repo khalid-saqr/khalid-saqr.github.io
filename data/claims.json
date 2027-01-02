@@ -297,5 +297,35 @@
       "institution-tohoku-roster"
     ],
     "machine_note": "This institutional record corroborates a specific appointment, not the full interval in the public CV."
+  },
+  {
+    "id": "claim-tohoku-2022",
+    "claim": "Michigan Technological University announced a distinguished lecture by Khalid Saqr in October 2022 and described him as a visiting associate professor in the Biomedical Flow Dynamics Laboratory at Tohoku University.",
+    "status": "institutional-source-supported",
+    "category": "academic_role",
+    "evidence_ids": [
+      "institution-mtu-2022"
+    ],
+    "machine_note": "Institutional announcement corroborates the title in 2022; it does not establish continuous appointment from 2018."
+  },
+  {
+    "id": "claim-tohoku-research",
+    "claim": "Khalid M. Saqr's intracranial aneurysm CFD review lists the Biomedical Flow Dynamics Laboratory at Tohoku University as an affiliation and includes Teiji Tominaga and Makoto Ohta as coauthors.",
+    "status": "institutional-source-supported",
+    "category": "scientific_work",
+    "evidence_ids": [
+      "publication-tohoku-aneurysm-review"
+    ],
+    "machine_note": "Publication affiliation and coauthorship, not proof of employment dates."
+  },
+  {
+    "id": "claim-zerocodelabs-role",
+    "claim": "ZeroCodeLabs publicly announced Khalid Saqr as Chief Tokenomics Officer working on Presence Protocol.",
+    "status": "company-source-supported",
+    "category": "industry_role",
+    "evidence_ids": [
+      "company-zerocodelabs-announcement"
+    ],
+    "machine_note": "Historical company-reported role; start and end dates and current status unconfirmed."
   }
 ]
