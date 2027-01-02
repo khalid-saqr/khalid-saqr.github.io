@@ -18,8 +18,8 @@ def main():
             raise SystemExit("Published IndexNow key differs; no URLs submitted.")
     with urllib.request.urlopen(BASE+"sitemap.xml", timeout=20) as r:
         live=ET.fromstring(r.read())
-    urls=[n.text for n in live.findall(".//{*}loc")]
-    local=[n.text for n in ET.parse(ROOT/"sitemap.xml").findall(".//{*}loc")]
+    urls=[n.text for n in live.findall("{*}url/{*}loc")]
+    local=[n.text for n in ET.parse(ROOT/"sitemap.xml").findall("{*}url/{*}loc")]
     if set(urls)!=set(local) or any(not u.startswith(BASE) or not u.endswith("/") for u in urls):
         raise SystemExit("Published sitemap does not match the current public URL set; no URLs submitted.")
     payload={"host":HOST,"key":KEY,"keyLocation":KEY_URL,"urlList":urls}
